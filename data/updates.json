@@ -1,5 +1,25 @@
 [
   {
+    "id": "b252e7c46f8e9525",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Databricks wins five 2026 AWS Partner of the Year awards",
+    "url": "https://www.databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards",
+    "published": "2026-12-01",
+    "first_seen": "2026-12-01",
+    "summary": "Databricks was named a 2026 AWS Partner of the Year winner in five categories and a finalist in eight more. See the wins and where to find us at re:Invent.",
+    "category": "Platform Overview",
+    "tags": [
+      "Company",
+      "News",
+      "Partners",
+      "Energy",
+      "Healthcare & Life Sciences",
+      "Retail & Consumer Goods",
+      "Public Sector"
+    ]
+  },
+  {
     "id": "38c324f55041b249",
     "source": "release_notes",
     "source_label": "Release Notes",
@@ -12,6 +32,49 @@
     "tags": [
       "approx-date"
     ]
+  },
+  {
+    "id": "b900304e6a839edd",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Databricks Ventures invests in Empirical Security to bring exploitation prediction to the security lakehouse",
+    "url": "https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security",
+    "published": "2026-11-30",
+    "first_seen": "2026-12-01",
+    "summary": "Learn how Empirical Security and Databricks bring EPSS scores and AI tools to your security data, helping you prioritize vulnerabilities",
+    "category": "Platform Overview",
+    "tags": [
+      "Company",
+      "Cybersecurity",
+      "News"
+    ]
+  },
+  {
+    "id": "339ad2c780c7934d",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Retention, context, trust: turning observability data into business impact",
+    "url": "https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact",
+    "published": "2026-11-30",
+    "first_seen": "2026-12-01",
+    "summary": "Keep observability data history, tie incidents to revenue and catch broken data first. See how Databricks and partners close retention, context and trust gaps.",
+    "category": "Platform Overview",
+    "tags": [
+      "Platform",
+      "Partners"
+    ]
+  },
+  {
+    "id": "b13d27a0dd3c899e",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Drag and drop files to import them in Lakeflow Designer",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#drag-and-drop-files-to-import-them-in-lakeflow-designer",
+    "published": "2026-11-30",
+    "first_seen": "2026-12-01",
+    "summary": "Drag a .designer.ipynb file or CSV, JSON, Excel, or PDF files from your local device onto the Visual data prep page to import them in Lakeflow Designer. See Export and import a visual data prep file.",
+    "category": "Data Engineering",
+    "tags": []
   },
   {
     "id": "a7f2fedd6ab493d5",
@@ -8003,53 +8066,5 @@
       "Industries",
       "Financial Services"
     ]
-  },
-  {
-    "id": "6851fd82b4deb6f5",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Metastore-level ABAC policies are in Beta",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#metastore-level-abac-policies-are-in-beta",
-    "published": "2026-09-17",
-    "first_seen": "2026-09-18",
-    "summary": "Metastore-level ABAC policies are in Beta in Unity Catalog. You can now attach an ABAC policy (row filter, column mask, GRANT, or DENY) at the metastore level, so a single policy applies across every catalog in the metastore, including catalogs created later. This gives governance teams one place to enforce organization-wide data protection rules without replicating a policy for each catalog.\n\nFor details, see Metastore-level ABAC policies (Beta).",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "5e3307a770fe7983",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Moonshot AI Kimi K2.7 is scheduled for retirement",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#moonshot-ai-kimi-k27-is-scheduled-for-retirement",
-    "published": "2026-09-17",
-    "first_seen": "2026-09-18",
-    "summary": "Moonshot AI Kimi K2.7 will be retired on October 30, 2026. Kimi K3 is the recommended replacement. See Deprecated and retired models for migration guidance.",
-    "category": "Platform Overview",
-    "tags": []
-  },
-  {
-    "id": "cb39ce5f3fd2c3a4",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Unity Gateway support for compliance security profile standards",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#unity-gateway-support-for-compliance-security-profile-standards",
-    "published": "2026-09-17",
-    "first_seen": "2026-09-19",
-    "summary": "Unity Gateway now supports all compliance security profile standards supported by Databricks and is available by default for workspaces with the compliance security profile enabled.\n\nFor a full list of supported compliance standards, see Compliance security profile.",
-    "category": "Security",
-    "tags": []
-  },
-  {
-    "id": "4f244dab20e988bb",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Base environments are now supported on classic compute (Beta)",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#base-environments-are-now-supported-on-classic-compute-beta",
-    "published": "2026-09-17",
-    "first_seen": "2026-09-19",
-    "summary": "You can now use base environments to manage Python dependencies on classic compute. You can use Databricks-provided environments or custom workspace-level environments. See Manage dependencies using environments.",
-    "category": "Platform Overview",
-    "tags": []
   }
 ]
