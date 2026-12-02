@@ -1,5 +1,47 @@
 [
   {
+    "id": "78559cb4269932d7",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/dqx",
+    "title": "databrickslabs/dqx: studio-v0.1.3-rc4",
+    "url": "https://github.com/databrickslabs/dqx/releases/tag/studio-v0.1.3-rc4",
+    "published": "2026-12-02",
+    "first_seen": "2026-12-02",
+    "summary": "DQX Studio 0.1.3 (rc4, bug bash fixes)",
+    "category": "Governance",
+    "tags": [
+      "databrickslabs/dqx"
+    ]
+  },
+  {
+    "id": "c4d74f89de484e72",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/dqx",
+    "title": "databrickslabs/dqx: studio-v0.1.3-rc3",
+    "url": "https://github.com/databrickslabs/dqx/releases/tag/studio-v0.1.3-rc3",
+    "published": "2026-12-02",
+    "first_seen": "2026-12-02",
+    "summary": "DQX Studio 0.1.3 (rc3, bug bash fixes)",
+    "category": "Governance",
+    "tags": [
+      "databrickslabs/dqx"
+    ]
+  },
+  {
+    "id": "4f0119ac493cd49f",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/dqx",
+    "title": "databrickslabs/dqx: studio-v0.1.3-rc2",
+    "url": "https://github.com/databrickslabs/dqx/releases/tag/studio-v0.1.3-rc2",
+    "published": "2026-12-02",
+    "first_seen": "2026-12-02",
+    "summary": "DQX Studio 0.1.3 (rc2, bug bash fixes)",
+    "category": "Governance",
+    "tags": [
+      "databrickslabs/dqx"
+    ]
+  },
+  {
     "id": "b252e7c46f8e9525",
     "source": "databricks_blog",
     "source_label": "Databricks Blog",
@@ -18,6 +60,106 @@
       "Retail & Consumer Goods",
       "Public Sector"
     ]
+  },
+  {
+    "id": "0deebc4f97b9b4d4",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "cellcentric gets more teams building dashboards with Databricks AI/BI",
+    "url": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
+    "published": "2026-12-01",
+    "first_seen": "2026-12-02",
+    "summary": "How cellcentric moved Tableau reporting to Databricks AI/BI, reduced migration work and helped first-time users build dashboards.",
+    "category": "Business Intelligence",
+    "tags": [
+      "Data Strategy",
+      "Customers"
+    ]
+  },
+  {
+    "id": "9a2f097f58883de8",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Make your agents experts with Databricks Marketplace skills",
+    "url": "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills",
+    "published": "2026-12-01",
+    "first_seen": "2026-12-02",
+    "summary": "Unity Gateway Skills are now on Databricks Marketplace. See how providers publish governed skills and how teams use them, starting with NVIDIA.",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "Platform",
+      "Databricks Marketplace"
+    ]
+  },
+  {
+    "id": "3ed871c541a1b5f0",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Aurasell runs millisecond AI sales agents with Lakehouse//RT",
+    "url": "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
+    "published": "2026-12-01",
+    "first_seen": "2026-12-02",
+    "summary": "Learn how Aurasell runs AI sales agents on Lakehouse//RT with 200-300 ms queries, 7x lower serving costs, and no second database.",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "Platform",
+      "Partners"
+    ]
+  },
+  {
+    "id": "5ecc7ca82f989523",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Securing Coding Agents with OpenShell and Databricks Lakewatch",
+    "url": "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch",
+    "published": "2026-12-01",
+    "first_seen": "2026-12-02",
+    "summary": "Explore how OpenShell and Databricks Lakewatch bring local agent controls and security investigation to coding workflows.",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "Engineering",
+      "Data Streaming"
+    ]
+  },
+  {
+    "id": "494e20d5f5b919e9",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/dqx",
+    "title": "databrickslabs/dqx: studio-v0.1.3-rc1",
+    "url": "https://github.com/databrickslabs/dqx/releases/tag/studio-v0.1.3-rc1",
+    "published": "2026-12-01",
+    "first_seen": "2026-12-02",
+    "summary": "DQX Studio 0.1.3 (rc1, upgrade test)",
+    "category": "Governance",
+    "tags": [
+      "databrickslabs/dqx"
+    ]
+  },
+  {
+    "id": "5294b64a2909b7dc",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/ontobricks",
+    "title": "databrickslabs/ontobricks: v0.9.4",
+    "url": "https://github.com/databrickslabs/ontobricks/releases/tag/v0.9.4",
+    "published": "2026-12-01",
+    "first_seen": "2026-12-02",
+    "summary": "OntoBricks — Release Notes V0.9.4\n\nRelease window: November 2026\n\nType: Patch release (v0.9.3 → v0.9.4)\n\nTest status: uv run --frozen pytest -q -m \"not scenario\": 9797 passed, 337 skipped, 8 deselected.\n\nThis release is a patch on v0.9.3. It makes business-rule and OWL-axiom\n\nreasoning actually reach the graph (axiom-driven transitivity and inverse\n\nexpansion, literal-object rule outputs, aggregate result classes), stops\n\nMaterialise from double-writing on Lakehouse, protects the app from the\n\ncohort designer's full-graph previews, and makes Graph Chat respect its Depth\n\nsetting. No registry schema migration and no breaking MCP tool names.\n\nHighlights\n\n- OWL axioms drive scalable graph reasoning — a self owl:propertyChainAxiom\n\n(p ∘ p ⊑ p) marks p transitive and runs the SQL transitive closure;\n\nowl:inverseOf expands to the missing reverse triples (provenance\n\ngraph:inverse). The legacy property-characteristics panel (dead routes) is no\n\nlonger the only source. (#237)\n\n- Rule triples with literal objects are materialised — SWRL, Decision Table\n\nand Aggregate outputs such as greatWine \"true\" were silently dropped by an\n\nall-URI filter; they now land in …_inferred and the graph.\n\n(#236)\n\n- Aggregate rules materialise their result class — a Result entity now\n\ntypes the matching group members. A rule without group-by / aggregate property\n\ncannot classify and is rejected at validation.\n\n(#247)\n\n- No double write on Lakehouse — ticking Write to Delta and Append to graph\n\ndatabase when the Delta target is the graph's own …_inferred table now runs a\n\nsingle replace-write (manual Materialise, scheduled and API paths).\n\n(#246)\n\n- Cohort designer bounded on large graphs — live counters, Trace path and the…",
+    "category": "Platform Overview",
+    "tags": [
+      "databrickslabs/ontobricks"
+    ]
+  },
+  {
+    "id": "1079452c9085b050",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Query templates in the Databricks Excel Add-in",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#query-templates-in-the-databricks-excel-add-in",
+    "published": "2026-12-01",
+    "first_seen": "2026-12-02",
+    "summary": "The Databricks Excel Add-in now lets you save imports as a reusable template, organize templates into groups, and import a template's imports into any workbook, each with your own Unity Catalog permissions. See Templates in Excel.On this page\n- Query templates in the Databricks Excel Add-inPrivacy NoticeÂ·Terms of UseÂ·Modern Slavery StatementÂ·California PrivacyÂ·Your Privacy ChoicesÂ Â© Databricks 2026. All rights reserved. Apache, Apache Spark, Spark and the Spark logo are trademarks of the Apache Software Foundation.</di",
+    "category": "Governance",
+    "tags": []
   },
   {
     "id": "38c324f55041b249",
@@ -77,6 +219,33 @@
     "tags": []
   },
   {
+    "id": "c5cf8ec2f61392d9",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Diagnosing serverless job performance: A practitioner's guide to query performance insights",
+    "url": "https://www.databricks.com/blog/diagnosing-serverless-job-performance-practitioners-guide-query-performance-insights",
+    "published": "2026-11-30",
+    "first_seen": "2026-12-02",
+    "summary": "Query Performance Insights are now GA in the Databricks Jobs UI. A hands-on guide to diagnosing and fixing four common serverless job bottlenecks.",
+    "category": "Platform Overview",
+    "tags": [
+      "Platform",
+      "Product"
+    ]
+  },
+  {
+    "id": "b8e177de5a1e2166",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Publish metric views to Power BI (Beta)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#publish-metric-views-to-power-bi-beta",
+    "published": "2026-11-30",
+    "first_seen": "2026-12-02",
+    "summary": "You can now publish Unity Catalog metric views to Power BI as semantic models. The semantic model references the metric view, so Power BI queries the metric view directly, and eligible metric view measures become Data Analysis Expressions (DAX) measures. This feature is in Beta. Workspace admins can turn on Publish Metric Views To Power BI from the Previews page.\n\nSee Connect metric views to Power BI.",
+    "category": "Business Intelligence",
+    "tags": []
+  },
+  {
     "id": "a7f2fedd6ab493d5",
     "source": "databricks_blog",
     "source_label": "Databricks Blog",
@@ -127,6 +296,18 @@
     "first_seen": "2026-11-26",
     "summary": "Google Gemini 4 Neon is now available on Unity Gateway. Use the model service name system.ai.gemini-4-neon in your requests.\n\nCustomers are responsible for ensuring their compliance with applicable terms.",
     "category": "Security",
+    "tags": []
+  },
+  {
+    "id": "efa5733c9fc53237",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Change the owner of materialized metric views",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#change-the-owner-of-materialized-metric-views",
+    "published": "2026-11-25",
+    "first_seen": "2026-12-02",
+    "summary": "You can now transfer ownership of a metric view that has materializations to yourself or to a service principal or group that you can act as. The materialization pipeline's run-as identity changes with the metric view owner, so refreshes run as the new owner. Group ownership lets all members of the group edit a materialized metric view. See Change the owner of a materialized metric view.",
+    "category": "Business Intelligence",
     "tags": []
   },
   {
@@ -2337,6 +2518,18 @@
     "first_seen": "2026-11-09",
     "summary": "You can now recover a dropped Unity Catalog volume within 7 days. Find its ID with SHOW VOLUMES DROPPED, then run UNDROP VOLUME WITH ID to restore it with its privileges and tags. Requires Databricks Runtime 19 and above. See UNDROP VOLUME.",
     "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "b45dcad4bbf6dca1",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "JAR workloads, shared output, and identity resolution providers are on by default in clean rooms",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#jar-workloads-shared-output-and-identity-resolution-providers-are-on-by-default-in-clean-rooms",
+    "published": "2026-11-07",
+    "first_seen": "2026-12-02",
+    "summary": "JAR analyses, JAR UDFs, shared output, and one-step clean room creation with identity resolution providers are now on by default for accounts on the Enterprise pricing tier. An account admin no longer needs to turn them on from the account console Previews page. See Run JAR workloads in Databricks clean rooms, Share output with all collaborators, and Create a clean room with an identity resolution provider.",
+    "category": "Sharing",
     "tags": []
   },
   {
@@ -7870,201 +8063,5 @@
     "summary": "Back a model provider service's API key with a customer-owned Unity Catalog secret. The service reads it at query time, so rotating the secret takes effect with no service change. See Back a provider credential with a Unity Catalog secret.",
     "category": "Governance",
     "tags": []
-  },
-  {
-    "id": "31b5892246780c25",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "RADAR: Catch gray failures with anomaly detection",
-    "url": "https://www.databricks.com/blog/radar-catch-gray-failures-anomaly-detection",
-    "published": "2026-09-19",
-    "first_seen": "2026-09-19",
-    "summary": "See how anomaly detection catches gray failures — silent, partial outages that slip past green dashboards — in minutes, and how to build it on Databricks.",
-    "category": "Business Intelligence",
-    "tags": [
-      "Industries"
-    ]
-  },
-  {
-    "id": "edc6f8cd056e4cdf",
-    "source": "github_release",
-    "source_label": "GitHub · databricks/databricks-sdk-py",
-    "title": "databricks/databricks-sdk-py: v0.140.0",
-    "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.140.0",
-    "published": "2026-09-19",
-    "first_seen": "2026-09-19",
-    "summary": "## Release v0.140.0 (2026-09-19)\n\n### API Changes\n\n* Add `create_mcp_service_user_mapped_credential()`, `delete_mcp_service_user_mapped_credential()` and `get_mcp_service_user_mapped_credential()` methods for [w.ai_gateway](https://databricks-sdk-py.readthedocs.io/en/latest/workspace/catalog/ai_gateway.html) workspace-level service.\n\n* Add `telemetry_export_destinations` field for `databricks.sdk.service.apps.AppUpdate`.\n\n* Add `options` field for `databricks.sdk.service.catalog.McpServiceConfigSourceConnection`.\n\n* Add `header_auth` field for `databricks.sdk.service.catalog.ModelProviderServiceConfigCustomProviderDirectConfig`.\n\n* Add `on_maintenance_complete` and `on_maintenance_start` fields for `databricks.sdk.service.jobs.JobEmailNotifications`.\n\n* Add `on_maintenance_complete` and `on_maintenance_start` fields for `databricks.sdk.service.jobs.TaskEmailNotifications`.\n\n* Add `on_maintenance_complete` and `on_maintenance_start` fields for `databricks.sdk.service.jobs.WebhookNotifications`.\n\n* Add `budget_policy_id` and `tags` fields for `databricks.sdk.service.ml.BackfillFeaturesRequest`.\n\n* Add `timezone_id` field for `databricks.sdk.service.ml.CronSchedule`.\n\n* Add `budget_policy_id` and `tags` fields for `databricks.sdk.service.ml.PurgeFeatureEntitiesRequest`.\n\n* Add `group_name` field for `databricks.sdk.service.pipelines.RunAs`.\n\n* Add `avro_options` and `protobuf_options` fields for `databricks.sdk.service.pipelines.Transformer`.\n\n* Add `tiktok_ads` enum value for `databricks.sdk.service.catalog.ConnectionType`.\n\n* Add `agent_service` and `skill` enum values for `databricks.sdk.service.catalog.SecurableType`.\n\n* Add `tiktok_ads` and `smartsheet` enum values for `databricks.sdk.service.pipelines.IngestionSourceType`.…",
-    "category": "Application Development",
-    "tags": [
-      "databricks/databricks-sdk-py"
-    ]
-  },
-  {
-    "id": "4f4add3ee8294207",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Configure provider discounts for external model spend",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#configure-provider-discounts-for-external-model-spend",
-    "published": "2026-09-19",
-    "first_seen": "2026-09-23",
-    "summary": "Unity Gateway estimates external model spend using each provider's published list prices. If your organization has negotiated different pricing with a provider, you can now configure a price multiplier on the model provider service so that spend estimates reflect those rates.\n\nPrice multipliers only apply to external models accessed through model provider services, not Databricks-hosted partner models.\n\nSee Configure a price multiplier.",
-    "category": "Platform Overview",
-    "tags": []
-  },
-  {
-    "id": "97dddcbb80baee7b",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Databricks Apps is now on by default for workspaces with the compliance security profile enabled",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#databricks-apps-is-now-on-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
-    "published": "2026-09-18",
-    "first_seen": "2026-09-17",
-    "summary": "Databricks Apps is now on by default for workspaces with the compliance security profile enabled.\n\nSee Databricks Apps.",
-    "category": "Security",
-    "tags": []
-  },
-  {
-    "id": "fd2a49355af9dafa",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Enabling secure, productive work on personal devices",
-    "url": "https://www.databricks.com/blog/enabling-secure-productive-work-personal-devices",
-    "published": "2026-09-18",
-    "first_seen": "2026-09-19",
-    "summary": "This post walks through how we approach mobile security internally. Instead of focusing on just one product, our approach consists of four layers, each serving a specific purpose: device management, authentication, zero trust, and application management.",
-    "category": "Platform Overview",
-    "tags": [
-      "Platform",
-      "Security and Trust",
-      "Industries",
-      "Technology"
-    ]
-  },
-  {
-    "id": "eec6484b9c1ebefe",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/migrate-ip-acls",
-    "title": "databrickslabs/migrate-ip-acls: v0.1.0 — first release",
-    "url": "https://github.com/databrickslabs/migrate-ip-acls/releases/tag/v0.1.0",
-    "published": "2026-09-18",
-    "first_seen": "2026-09-19",
-    "summary": "First release. dbx-migrate-ip-acls recreates a Databricks workspace's existing IP access list as a context-based ingress (CBI) account network policy, verbatim — no traffic analysis, no enrichment.\n\nℹ️ This is a source/tag release; the package is not yet on PyPI. Install from source (see below).\n\nHighlights\n\n- 🔁 Verbatim ACL → CBI migration — ALLOW entries become allow rules, BLOCK entries become deny rules, and the workspace's current egress is carried over unchanged.\n\n- 🛡️ Account-level pre-checks — inspects the currently-assigned policy and PrivateLink posture, and aborts (or warns) rather than silently clobbering an existing policy.\n\n- 🧪 Dry-run-first, review-gated apply — --policy-mode dry_run (log-only) or enforce; an interactive step-through + review gate confirm before any write (bypass with --yes); a propose-only run writes nothing (--no-create-policy --no-auto-assign).\n\n- 🔌 Optional IP-ACL disable — --disable-existing-ip-acls turns off the workspace's IP access lists only after the replacement policy is created and assigned.\n\n- 📤 Export — --export <path> writes the proposed policy as JSON + a sibling Terraform .tf, in propose-only mode.\n\n- 🏷️ --version — dbx-migrate-ip-acls --version reports the tool version.\n\nInstall / run this version\n\ngit clone https://github.com/databrickslabs/migrate-ip-acls && cd migrate-ip-acls\ngit checkout v0.1.0 && uv sync\nuv run dbx-migrate-ip-acls --version # dbx-migrate-ip-acls 0.1.0\nFull details in CHANGELOG.md.",
-    "category": "Application Development",
-    "tags": [
-      "databrickslabs/migrate-ip-acls"
-    ]
-  },
-  {
-    "id": "4d03ebe32627f918",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Databricks Apps telemetry is now generally available",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#databricks-apps-telemetry-is-now-generally-available",
-    "published": "2026-09-18",
-    "first_seen": "2026-09-19",
-    "summary": "Configuring telemetry for your Databricks apps is now generally available. Databricks Apps telemetry collects traces, logs, and metrics and persists them to Unity Catalog tables using the OpenTelemetry (OTel) protocol. After you enable app telemetry, Databricks automatically captures system logs and usage events, and you can add custom instrumentation using the OpenTelemetry SDK for your framework.\n\nSee Configure telemetry for Databricks Apps.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "f36bba4d43dfcc99",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Database Branching: A Developer's Guide to Git-Style Workflows",
-    "url": "https://www.databricks.com/blog/database-branching",
-    "published": "2026-09-18",
-    "first_seen": "2026-09-23",
-    "summary": "Learn how database branching brings Git-style workflows to databases—using copy-on-write to create isolated, disposable environments for developers, CI, and AI agents.",
-    "category": "Application Development",
-    "tags": [
-      "Data + AI Foundations"
-    ]
-  },
-  {
-    "id": "5b1187453bd7cb64",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/databricks-network-policy-helper",
-    "title": "databrickslabs/databricks-network-policy-helper: v0.1.0 — first release",
-    "url": "https://github.com/databrickslabs/databricks-network-policy-helper/releases/tag/v0.1.0",
-    "published": "2026-09-18",
-    "first_seen": "2026-10-13",
-    "summary": "First release. dbx-nwp-helper turns real observed traffic in the Databricks system tables into proposed account network policies, with a dry-run-first, review-gated apply path.\n\nHighlights\n\n- 📥 Ingress (CBI) — propose & apply a context-based ingress allow-list from system.access.audit source IPs, enriched with open threat-intel, cloud-provider and Databricks-owned IP ranges + RDAP; minimal / optimal / maximum CIDR framings; optional scoping by destination (Apps / Lakebase) and identity.\n\n- 📤 Egress (SEG) — propose & apply a serverless egress allow-list from system.access.outbound_network destinations (S3 / GCS / Azure storage + internet FQDNs), with optional threat-intel domain blocking (abuse.ch ThreatFox).\n\n- 🧭 Guided wizard — dbx-nwp-helper guided walks through building either policy interactively.\n\n- 📦 Feed cache — dbx-nwp-helper feeds list / refresh / clear for the local threat-intel / cloud-range cache.\n\n- 🛑 Safety model — nothing is written without --create-policy; dry_run is the default; the target workspace is confirmed first; step-through and review gates guard every stage; pre-checks abort rather than clobber an existing PrivateLink / enforced policy.\n\n- 📤 Export — --export writes REST-ready AccountNetworkPolicy JSON + a best-effort Terraform .tf, in propose-only mode.\n\n- 🏷️ --version — tag-driven versioning via hatch-vcs.\n\nInstall / run this version\n\ngit checkout v0.1.0 && uv sync\nuv run dbx-nwp-helper --version # dbx-nwp-helper 0.1.0\nFull details in CHANGELOG.md.",
-    "category": "Governance",
-    "tags": [
-      "databrickslabs/databricks-network-policy-helper"
-    ]
-  },
-  {
-    "id": "fa57b7201ca9bca0",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "The Web Search Your Agent Inherited Isn't Good Enough",
-    "url": "https://www.databricks.com/blog/web-search-your-agent-inherited-isnt-good-enough",
-    "published": "2026-09-17",
-    "first_seen": "2026-09-17",
-    "summary": "Build agents on Databricks with Omnigent and Nimble. One config, any harness, and expert web search that grounds every model in live external data.",
-    "category": "Artificial Intelligence",
-    "tags": [
-      "Platform",
-      "Product",
-      "Databricks AI"
-    ]
-  },
-  {
-    "id": "ec0cc9c249278a95",
-    "source": "github_release",
-    "source_label": "GitHub · mlflow/mlflow",
-    "title": "mlflow/mlflow: MLflow 3.16.1",
-    "url": "https://github.com/mlflow/mlflow/releases/tag/v3.16.1",
-    "published": "2026-09-17",
-    "first_seen": "2026-09-17",
-    "summary": "MLflow 3.16.1 is a patch release that includes bug fixes and documentation updates.\n\nBreaking changes:\n\n- [Docs / Tracking] Remove the default basic-auth admin password shipped in basic_auth.ini (GHSA-gq3w-7jj3-x7gr) (#25751, @tanghaoji)\n\nFeatures:\n\n- [Evaluation] Add a timeout option to the @scorer decorator (#25720, @smoorjani)\n\n- [Evaluation] Propagate scorer version to assessment metadata (#25570, @B-Step62)\n\n- [Tracing] Support span links for Unity Catalog traces (#25597, @B-Step62)\n\nBug fixes:\n\n- [Tracing] Resolve Unity Catalog trace locations in Databricks Model Serving without local-store validation (#25884, @james-fletcher-db)\n\n- [Model Registry] Fix S3 multipart upload encryption arguments (#25772, @james-fletcher-db)\n\n- [Tracking / UI] basic-auth: serve the web UI to non-admins under fail-closed authorization (#25672, @mkBGD)",
-    "category": "Artificial Intelligence",
-    "tags": [
-      "mlflow/mlflow"
-    ]
-  },
-  {
-    "id": "99646313ef7327a4",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Database for AI Agents: 5 Evaluation Criteria",
-    "url": "https://www.databricks.com/blog/database-for-ai-agents",
-    "published": "2026-09-17",
-    "first_seen": "2026-09-18",
-    "summary": "Learn the 5 criteria for evaluating a database for AI agents — branch isolation, serverless scaling, hybrid search, ACID guarantees, and unified access.",
-    "category": "Artificial Intelligence",
-    "tags": [
-      "Data + AI Foundations"
-    ]
-  },
-  {
-    "id": "493bde431a9e3f72",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "What is AIOps?",
-    "url": "https://www.databricks.com/blog/what-is-aiops",
-    "published": "2026-09-17",
-    "first_seen": "2026-09-18",
-    "summary": "Discover what AIOps is, its core components, benefits, use cases, and how it transforms IT operations by combining AI and machine learning with observability.",
-    "category": "Platform Overview",
-    "tags": [
-      "Data + AI Foundations"
-    ]
-  },
-  {
-    "id": "00c643b326732274",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Modernizing the Trade Lifecycle With Governed Data and AI",
-    "url": "https://www.databricks.com/blog/modernizing-trade-lifecycle-governed-data-and-ai",
-    "published": "2026-09-17",
-    "first_seen": "2026-09-18",
-    "summary": "Learn how capital-markets firms use governed data and AI to improve trade lifecycle decisions, resilience, and controls across workflows.",
-    "category": "Platform Overview",
-    "tags": [
-      "Industries",
-      "Financial Services"
-    ]
   }
 ]
