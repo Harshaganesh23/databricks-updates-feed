@@ -1,5 +1,136 @@
 [
   {
+    "id": "a5cfe496ed6a53fe",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Fair and adaptive admission control for multi-tenant systems",
+    "url": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
+    "published": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "summary": "Learn how Databricks built Adaptive Admission Control to protect multi-tenant services from overload, ensure tenant fairness, and improve overall platform availability.",
+    "category": "Platform Overview",
+    "tags": [
+      "Engineering",
+      "Infrastructure"
+    ]
+  },
+  {
+    "id": "03a1bf7f2d50e6ba",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "How to read Unity Catalog Iceberg tables on GCP",
+    "url": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
+    "published": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "summary": "Open source Spark on GCP Dataproc reads and writes Unity Catalog Iceberg tables via the REST API — no Databricks libraries. Includes Hive registration",
+    "category": "Governance",
+    "tags": [
+      "Platform",
+      "Data Engineering",
+      "Unity Catalog"
+    ]
+  },
+  {
+    "id": "7b65940a0e830758",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "How partners use Lakebase Postgres branching on Azure Databricks",
+    "url": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
+    "published": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "summary": "See how partners use Lakebase branching on Azure Databricks to debug AI agents on real data with GitHub Copilot and Genie Code, without production access.",
+    "category": "AI Assistant",
+    "tags": [
+      "Platform",
+      "Product",
+      "Lakebase",
+      "Genie Code",
+      "Unity Catalog"
+    ]
+  },
+  {
+    "id": "ff96c3f98136ffff",
+    "source": "github_release",
+    "source_label": "GitHub · delta-io/delta",
+    "title": "delta-io/delta: dbi-20261204-dc7a18dd0",
+    "url": "https://github.com/delta-io/delta/releases/tag/dbi-20261204-dc7a18dd0",
+    "published": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "summary": "Delta Kernel 4.5.0-4e3645da0-dbi",
+    "category": "Data Engineering",
+    "tags": [
+      "delta-io/delta"
+    ]
+  },
+  {
+    "id": "9eae6e3e15662ae9",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/dqx",
+    "title": "databrickslabs/dqx: studio-v0.1.3-rc11",
+    "url": "https://github.com/databrickslabs/dqx/releases/tag/studio-v0.1.3-rc11",
+    "published": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "summary": "DQX Studio 0.1.3 (rc11, #1805 at 19a38c2)",
+    "category": "Governance",
+    "tags": [
+      "databrickslabs/dqx"
+    ]
+  },
+  {
+    "id": "9537444c75534c02",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/dqx",
+    "title": "databrickslabs/dqx: studio-v0.1.3-rc10",
+    "url": "https://github.com/databrickslabs/dqx/releases/tag/studio-v0.1.3-rc10",
+    "published": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "summary": "DQX Studio 0.1.3 (rc10, #1805 with main merged, incl. #1806)",
+    "category": "Governance",
+    "tags": [
+      "databrickslabs/dqx"
+    ]
+  },
+  {
+    "id": "0766949f29bbdbb6",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/dqx",
+    "title": "databrickslabs/dqx: studio-v0.1.3-rc9",
+    "url": "https://github.com/databrickslabs/dqx/releases/tag/studio-v0.1.3-rc9",
+    "published": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "summary": "DQX Studio 0.1.3 (rc9, bug bash PR #1805)",
+    "category": "Governance",
+    "tags": [
+      "databrickslabs/dqx"
+    ]
+  },
+  {
+    "id": "1be4af8984d7615b",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/impulse",
+    "title": "databrickslabs/impulse: adhoc-reporting-v1.0.1",
+    "url": "https://github.com/databrickslabs/impulse/releases/tag/adhoc-reporting-v1.0.1",
+    "published": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "summary": "Merge pull request #158 from databrickslabs/fix/docs-dependency-advis…",
+    "category": "Platform Overview",
+    "tags": [
+      "databrickslabs/impulse"
+    ]
+  },
+  {
+    "id": "b6934d91bae0c994",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Choose models and reasoning effort across Genie",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#choose-models-and-reasoning-effort-across-genie",
+    "published": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "summary": "You can now choose a specific model and reasoning effort level in Genie Code, Genie One, and Genie Agents. Auto remains the recommended setting for the best quality and value.\n\nAn upcoming change affects how requests that use a specific model count toward the free monthly Genie allowance. See What's coming?.",
+    "category": "AI Assistant",
+    "tags": []
+  },
+  {
     "id": "cdea9565d203f4cd",
     "source": "databricks_blog",
     "source_label": "Databricks Blog",
@@ -102,6 +233,139 @@
     "tags": [
       "databrickslabs/impulse"
     ]
+  },
+  {
+    "id": "cc6b6e642de2c959",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Reaching for the right tool: A practitioner's guide to ad-tech data collaboration",
+    "url": "https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration",
+    "published": "2026-12-03",
+    "first_seen": "2026-12-04",
+    "summary": "A practitioner's guide to ad-tech data collaboration: when to default to a governed share, when a clean room is truly needed, and when to leverage the Marketplace.",
+    "category": "Sharing",
+    "tags": [
+      "Platform",
+      "Solutions",
+      "Best Practices"
+    ]
+  },
+  {
+    "id": "2482717a7d7255b9",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Beyond the semantic model: composable metrics for AI agents",
+    "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
+    "published": "2026-12-03",
+    "first_seen": "2026-12-04",
+    "summary": "Query-time joins and relationship constraints let AI agents compose governed metrics across metric views in SQL, without anticipating every question in advance.",
+    "category": "Business Intelligence",
+    "tags": [
+      "Platform"
+    ]
+  },
+  {
+    "id": "4751d7bcd7e34619",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Build end-to-end ML workflows with Genie Code",
+    "url": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code",
+    "published": "2026-12-03",
+    "first_seen": "2026-12-04",
+    "summary": "Production ML requires more than model training. Teams must also manage features, deployment, automation and monitoring.",
+    "category": "AI Assistant",
+    "tags": [
+      "Engineering",
+      "Data Science and ML"
+    ]
+  },
+  {
+    "id": "67c837bd66105ed1",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
+    "url": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
+    "published": "2026-12-03",
+    "first_seen": "2026-12-04",
+    "summary": "OpenAlex replaced a Postgres-and-Python pipeline with Databricks. It now processes all 445 million research works in its catalog every night, ships around a dozen changes a day, and answers single-record lookups from Lakebase Postgres, keeping that load off its search cluster.",
+    "category": "Governance",
+    "tags": [
+      "Company",
+      "Lakebase",
+      "Customers"
+    ]
+  },
+  {
+    "id": "91d92aa2e9a0fcf4",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "UNDROP CATALOG and UNDROP SCHEMA are generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#undrop-catalog-and-undrop-schema-are-generally-available",
+    "published": "2026-12-03",
+    "first_seen": "2026-12-04",
+    "summary": "Recover a dropped Unity Catalog catalog or schema with UNDROP CATALOG or UNDROP SCHEMA in Databricks SQL and Databricks Runtime 19 and above. To find dropped objects, use SHOW CATALOGS DROPPED or SHOW SCHEMAS DROPPED.\n\nSee UNDROP CATALOG.",
+    "category": "Data Warehousing",
+    "tags": []
+  },
+  {
+    "id": "28ba58242c0b104f",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Store your own Unity Gateway Skills in My Skills (Beta)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#store-your-own-unity-gateway-skills-in-my-skills-beta",
+    "published": "2026-12-03",
+    "first_seen": "2026-12-04",
+    "summary": "You can now create private Unity Gateway Skills in My Skills, your own location in Unity Catalog. You don't need to set up a catalog, schema, or permissions first. Find My Skills in Catalog Explorer under My Data. To use My Skills, a workspace admin must turn on the Enable Per-user Home Volume preview, and an account admin must turn on the Enhanced Unity AI Gateway preview. See Store skills in My Skills.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "e6d647220c60ff64",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Slack and Microsoft Teams Genie app notification destinations are generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#slack-and-microsoft-teams-genie-app-notification-destinations-are-generally-available",
+    "published": "2026-12-03",
+    "first_seen": "2026-12-04",
+    "summary": "Slack and Microsoft Teams notification destinations using the Databricks Genie app are now generally available. Workspace admins can connect the app and choose a channel. See Slack and Microsoft Teams Genie app destinations.",
+    "category": "Platform Overview",
+    "tags": []
+  },
+  {
+    "id": "f5c255ec1708c9e4",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "External knowledge sources are now generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#external-knowledge-sources-are-now-generally-available",
+    "published": "2026-12-03",
+    "first_seen": "2026-12-04",
+    "summary": "External knowledge sources are now generally available. Power BI connections now support lineage, and you turn ontology and lineage on or off for each connection instead of from the Previews page. See Connect Power BI as an external knowledge source.",
+    "category": "Platform Overview",
+    "tags": []
+  },
+  {
+    "id": "b82ac723c5e14d24",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Use GitHub Copilot subscriptions and the Copilot app with Unity Gateway",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#use-github-copilot-subscriptions-and-the-copilot-app-with-unity-gateway",
+    "published": "2026-12-03",
+    "first_seen": "2026-12-04",
+    "summary": "Bring your own GitHub Copilot subscription to Unity Gateway. Connect the Copilot app to governed models, Model Context Protocol (MCP) tools, and skills. See GitHub Copilot subscription support and Connect GitHub Copilot.",
+    "category": "Application Development",
+    "tags": []
+  },
+  {
+    "id": "d6b1473b4dfdc0b7",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Configure native Claude Code and Codex settings (Beta)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#configure-native-claude-code-and-codex-settings-beta",
+    "published": "2026-12-03",
+    "first_seen": "2026-12-04",
+    "summary": "Workspace admins can publish native Claude Code and Codex settings, including Codex requirements and defaults, through managed coding agent configurations. See Agent native managed configuration.",
+    "category": "Artificial Intelligence",
+    "tags": []
   },
   {
     "id": "78559cb4269932d7",
@@ -272,6 +536,42 @@
     "published": "2026-12-02",
     "first_seen": "2026-12-03",
     "summary": "AI Runtime supports the 1xRTX6000 accelerator, a single NVIDIA RTX PRO 6000 GPU with 96 GB of GPU memory. Select 1xRTX6000 from the Serverless GPU menu in a notebook, set accelerator_type: GPU_1xRTX6000 in a workload YAML file, or set hardware_accelerator: GPU_1xRTX6000 for a bundle task. Notebooks on 1xRTX6000 require environment version 5 and above. See Hardware.",
+    "category": "Application Development",
+    "tags": []
+  },
+  {
+    "id": "889705dca7653f16",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Data Storage in Governance Hub (Beta)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#data-storage-in-governance-hub-beta",
+    "published": "2026-12-02",
+    "first_seen": "2026-12-04",
+    "summary": "The Data page in Governance Hub now includes Data Storage, which shows how much storage your Unity Catalog tables use across your account. Drill down from metastores to catalogs, schemas, and tables to find your largest tables, see how their storage has grown over the last 30 days, and identify tables with high storage but little usage that are candidates for cleanup. See View data storage.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "096581c0bee90584",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Genie Agents can now use other Genie Agents as subagents (Beta)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-agents-can-now-use-other-genie-agents-as-subagents-beta",
+    "published": "2026-12-02",
+    "first_seen": "2026-12-04",
+    "summary": "You can now attach other Genie Agents to a Genie Agent as subagents, so one agent can answer questions across several data domains. In Agent mode, the parent agent decides which subagents can help, asks them questions, and includes their answers, tables, and charts in its response. Workspace admins can turn on the Subagents in Genie Agents preview from the Previews page. This feature is in Beta.\n\nSee Add Genie Agents as subagents.",
+    "category": "Business Intelligence",
+    "tags": []
+  },
+  {
+    "id": "7883fb19c30ceb10",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Log in with the Databricks CLI from a machine without a browser (Beta)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#log-in-with-the-databricks-cli-from-a-machine-without-a-browser-beta",
+    "published": "2026-12-02",
+    "first_seen": "2026-12-04",
+    "summary": "You can now log in with the Databricks CLI on a machine without a browser. Run databricks auth login --use-device-code and approve the login on another device. Requires Databricks CLI 1.29.0 or above and an admin to turn on the preview. See Log in with the Databricks CLI.",
     "category": "Application Development",
     "tags": []
   },
@@ -846,6 +1146,30 @@
     "published": "2026-11-23",
     "first_seen": "2026-12-03",
     "summary": "Protobuf requests to custom model serving endpoints can now carry tensor data in KServe v2 typed lists, such as fp32_contents, instead of raw_input_contents. Models can also return a pandas DataFrame with text and numeric columns. Each column becomes an output tensor.\n\nThis feature is in Public Preview and is only available on endpoints deployed after November 23, 2026. See Protobuf tensor input.",
+    "category": "Artificial Intelligence",
+    "tags": []
+  },
+  {
+    "id": "c150f5ca64be277c",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Gemini 3.7 Flash will be retired on January 14, 2027",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#gemini-37-flash-will-be-retired-on-january-14-2027",
+    "published": "2026-11-23",
+    "first_seen": "2026-12-04",
+    "summary": "Google Gemini 3.7 Flash will be retired on January 14, 2027. Google Gemini 4 Hydrogen is the recommended replacement. See Legacy, deprecated, and retired models for migration guidance.",
+    "category": "Artificial Intelligence",
+    "tags": []
+  },
+  {
+    "id": "b9a89e627843005c",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Claude Sonnet 4.5 will be retired on March 15, 2027",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#claude-sonnet-45-will-be-retired-on-march-15-2027",
+    "published": "2026-11-23",
+    "first_seen": "2026-12-04",
+    "summary": "Anthropic Claude Sonnet 4.5 will be retired on March 15, 2027. Anthropic Claude Sonnet 5.5 is the recommended replacement. See Legacy, deprecated, and retired models for migration guidance.",
     "category": "Artificial Intelligence",
     "tags": []
   },
@@ -7747,327 +8071,6 @@
     "published": "2026-09-29",
     "first_seen": "2026-11-25",
     "summary": "Attribute-based access control (ABAC) row filters and column masks now extend to views, in addition to tables. This lets you use ABAC policies to control access to sensitive data exposed through views.\n\nWorkspace admins can enable the ABAC on Views preview from the workspace settings Previews page. This feature requires Databricks Runtime 19 or above.\n\nSee Attribute-based access control in Unity Catalog.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "5fca8d7babdc63f0",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Manufacturing data and AI: Connecting the product value chain",
-    "url": "https://www.databricks.com/blog/manufacturing-data-and-ai-connecting-product-value-chain",
-    "published": "2026-09-28",
-    "first_seen": "2026-09-28",
-    "summary": "Learn how manufacturers connect value-chain data, trace defects across systems and give teams governed, natural-language access to answers.",
-    "category": "Platform Overview",
-    "tags": [
-      "Industries"
-    ]
-  },
-  {
-    "id": "26f8d7081d07bfdf",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "How to roll out Genie One: A step-by-step enterprise playbook",
-    "url": "https://www.databricks.com/blog/how-roll-out-genie-one-step-step-enterprise-playbook",
-    "published": "2026-09-28",
-    "first_seen": "2026-09-28",
-    "summary": "A re",
-    "category": "Business Intelligence",
-    "tags": [
-      "All",
-      "Data Strategy",
-      "Best Practices"
-    ]
-  },
-  {
-    "id": "3ae70186f32f2aa3",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "The 24 most commonly misunderstood marketing data terms",
-    "url": "https://www.databricks.com/blog/helping-marketing-data-engineering-same-word-different-meaning",
-    "published": "2026-09-28",
-    "first_seen": "2026-09-28",
-    "summary": "Align on 24 terms marketing and data engineering interpret differently to reduce campaign rework and clarify audience readiness, freshness and ownership.",
-    "category": "Platform Overview",
-    "tags": [
-      "Marketing"
-    ]
-  },
-  {
-    "id": "fa4b12d725b055aa",
-    "source": "github_release",
-    "source_label": "GitHub · apache/spark",
-    "title": "apache/spark: v4.2.1-rc1",
-    "url": "https://github.com/apache/spark/releases/tag/v4.2.1-rc1",
-    "published": "2026-09-28",
-    "first_seen": "2026-09-28",
-    "summary": "Preparing Spark release v4.2.1-rc1",
-    "category": "Data Engineering",
-    "tags": [
-      "apache/spark"
-    ]
-  },
-  {
-    "id": "ddc379ad2f03f4d1",
-    "source": "github_release",
-    "source_label": "GitHub · apache/spark",
-    "title": "apache/spark: v4.1.4-rc1",
-    "url": "https://github.com/apache/spark/releases/tag/v4.1.4-rc1",
-    "published": "2026-09-28",
-    "first_seen": "2026-09-28",
-    "summary": "Preparing Spark release v4.1.4-rc1",
-    "category": "Data Engineering",
-    "tags": [
-      "apache/spark"
-    ]
-  },
-  {
-    "id": "716ab307d9a3b3b2",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Workday Activity Logging connector (Beta)",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#workday-activity-logging-connector-beta",
-    "published": "2026-09-28",
-    "first_seen": "2026-09-28",
-    "summary": "The Workday Activity Logging connector is now available in Lakeflow Connect in Beta. Workspace admins can control access to this feature from the Previews page.\n\nThe connector incrementally ingests Workday user activity log events into Databricks. Authentication uses an OAuth refresh token.\n\nSee Workday Activity Logging connector.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "3b82f567511d959e",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Okta System Logs connector is available in Beta",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#okta-system-logs-connector-is-available-in-beta",
-    "published": "2026-09-28",
-    "first_seen": "2026-09-28",
-    "summary": "The managed Okta System Logs connector is now available in Beta in Databricks Lakeflow Connect.\n\nUse the connector to incrementally ingest audit and security events from the Okta System Log into Databricks. The connector uses SSWS API token authentication and supports Declarative Automation Bundles and API-based pipeline authoring.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "357f6376cccc7e8d",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Microsoft 365 Unified Audit Logs connector is available in Beta",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#microsoft-365-unified-audit-logs-connector-is-available-in-beta",
-    "published": "2026-09-28",
-    "first_seen": "2026-09-28",
-    "summary": "The managed Microsoft 365 Unified Audit Logs connector is now available in Beta in Databricks Lakeflow Connect.\n\nUse the connector to ingest unified audit events from Microsoft Entra ID, Exchange, SharePoint, and other Microsoft 365 workloads into Databricks. The connector uses OAuth machine-to-machine authentication and supports incremental ingestion.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "dc6982670b747399",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "CrowdStrike Falcon Event Stream connector (Beta)",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#crowdstrike-falcon-event-stream-connector-beta",
-    "published": "2026-09-28",
-    "first_seen": "2026-09-28",
-    "summary": "The CrowdStrike Falcon Event Stream connector is now available in Lakeflow Connect in Beta. Workspace admins can control access to this feature from the Previews page.\n\nThe connector ingests Falcon Event Stream events from CrowdStrike Falcon into Databricks. Authentication uses OAuth 2.0 client credentials from a CrowdStrike API client with Event streams Read permission.\n\nSee CrowdStrike Falcon Event Stream connector.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "a878bde6854bdea5",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Akamai WAF connector (Beta)",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#akamai-waf-connector-beta",
-    "published": "2026-09-28",
-    "first_seen": "2026-09-28",
-    "summary": "The Akamai WAF connector is now available in Lakeflow Connect in Beta. Workspace admins can control access to this feature from the Previews page.\n\nThe connector ingests web application firewall (WAF) security events from Akamai into Databricks. Authentication uses Akamai EdgeGrid API client credentials.\n\nSee Akamai WAF connector.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "3a4246f8f0f13ea6",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "1Password Event Logs connector (Beta)",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#1password-event-logs-connector-beta",
-    "published": "2026-09-28",
-    "first_seen": "2026-09-28",
-    "summary": "The 1Password Event Logs connector is now available in Lakeflow Connect in Beta. Workspace admins can control access to this feature from the Previews page.\n\nThe connector uses the 1Password Events API to ingest audit events, item usages, and sign-in attempts into Databricks. Authentication uses an Events Reporting bearer token.\n\nSee 1Password Event Logs connector.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "107f1a0fdf4198ae",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "How Databricks rolls out frontier models to 12,000 employees on Day 1",
-    "url": "https://www.databricks.com/blog/how-databricks-rolls-out-frontier-models-14000-employees-day-1",
-    "published": "2026-09-28",
-    "first_seen": "2026-09-29",
-    "summary": "Prov",
-    "category": "Platform Overview",
-    "tags": [
-      "Platform",
-      "Unity Gateway",
-      "Engineering",
-      "AI Engineering"
-    ]
-  },
-  {
-    "id": "542e54a122530032",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Lakebase Search: State-of-the-art full text and vector search for Postgres",
-    "url": "https://www.databricks.com/blog/lakebase-search-state-art-full-text-and-vector-search-postgres",
-    "published": "2026-09-28",
-    "first_seen": "2026-09-29",
-    "summary": "Traditional OLTP sys",
-    "category": "Database",
-    "tags": [
-      "Lakebase",
-      "Database"
-    ]
-  },
-  {
-    "id": "9ae3758d7abd360e",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Thinking Machine Labs Inkling is scheduled for retirement",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#thinking-machine-labs-inkling-is-scheduled-for-retirement",
-    "published": "2026-09-28",
-    "first_seen": "2026-09-29",
-    "summary": "Thinking Machine Labs Inkling will be retired on October 30, 2026. GLM 5.3 and Kimi K3 are the recommended replacements. See Deprecated and retired models for migration guidance.",
-    "category": "Artificial Intelligence",
-    "tags": []
-  },
-  {
-    "id": "53648bd69b1ef2af",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "xAI Grok 4.7 is now available on Unity Gateway",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#xai-grok-47-is-now-available-on-unity-gateway",
-    "published": "2026-09-28",
-    "first_seen": "2026-09-29",
-    "summary": "xAI Grok 4.7 is now available on Unity Gateway. You can access this model using Foundation Model APIs pay-per-token.\n\nCustomers are responsible for ensuring their compliance with applicable terms.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "8bfa6ceb29297692",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "How Databricks rolls out frontier models to 12,000 employees on Day 1",
-    "url": "https://www.databricks.com/blog/how-databricks-rolls-out-frontier-models-12000-employees-day-1",
-    "published": "2026-09-28",
-    "first_seen": "2026-09-30",
-    "summary": "Prov",
-    "category": "Platform Overview",
-    "tags": [
-      "Platform",
-      "Unity Gateway",
-      "Engineering",
-      "AI Engineering"
-    ]
-  },
-  {
-    "id": "bdb2c1c12fcca2f6",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Usage tracking adds session metadata and token details (Public Preview)",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#usage-tracking-adds-session-metadata-and-token-details-public-preview",
-    "published": "2026-09-27",
-    "first_seen": "2026-09-29",
-    "summary": "The system.ai_gateway.usage system table now includes coding-agent session metadata and invocation source. New token-detail fields capture tokens written to the 5-minute and 1-hour prompt caches, along with file and web search counts. See Track model usage.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "dc4cd9daed241f8e",
-    "source": "github_release",
-    "source_label": "GitHub · databricks/databricks-sdk-py",
-    "title": "databricks/databricks-sdk-py: v0.143.0",
-    "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.143.0",
-    "published": "2026-09-26",
-    "first_seen": "2026-09-26",
-    "summary": "## Release v0.143.0 (2026-09-26)\n\n### API Changes\n\n* Add `job_id` and `pipeline_id` fields for `databricks.sdk.service.ml.MaterializedFeature`.\n\n### Bug Fixes\n\n* Don't configure the root logger when importing `databricks.sdk.runtime`. Its import-time notebook-globals initialization logged through root-level `logging` helpers, which install a handler on the root logger when it has none. This also happened transitively through `WorkspaceClient` and `dbutils`, and made a later `logging.basicConfig()` a silent no-op. These messages now go through the SDK's `databricks.sdk` logger.",
-    "category": "Application Development",
-    "tags": [
-      "databricks/databricks-sdk-py"
-    ]
-  },
-  {
-    "id": "c31193ad015a692d",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "The Genie One MCP server is now generally available",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#the-genie-one-mcp-server-is-now-generally-available",
-    "published": "2026-09-25",
-    "first_seen": "2026-09-22",
-    "summary": "The Genie One MCP server is now generally available as a Databricks-provided MCP Service, system.ai.genie_one_mcp, in Unity Gateway. It exposes Genie as a conversational tool over the Model Context Protocol (MCP), so any MCP client or agent, such as Claude, ChatGPT, or Cursor, can ground its data questions in Genie's trusted insights, with Unity Catalog permissions enforced on every request. See Genie One MCP server.\n\nThe previous Beta endpoint, https://<workspace-hostname>/api/2.0/mcp/genie, is deprecated and will be sunset on October 31, 2026. Move all workloads to the system.ai.genie_one_mcp MCP Service before then.",
-    "category": "Business Intelligence",
-    "tags": []
-  },
-  {
-    "id": "783a143116879cfb",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "From Data to Dialogue: How S&P Global Energy Made Its Structured Data Estate Conversational with Databricks Genie Agents and MCP",
-    "url": "https://www.databricks.com/blog/data-dialogue-how-sp-global-energy-made-its-structured-data-estate-conversational-databricks",
-    "published": "2026-09-25",
-    "first_seen": "2026-09-25",
-    "summary": "S&P Global's goal was to fundamentally improve how customers discover and consume...",
-    "category": "Business Intelligence",
-    "tags": [
-      "All",
-      "Company",
-      "Customers"
-    ]
-  },
-  {
-    "id": "3c176bcd5283f9d9",
-    "source": "github_release",
-    "source_label": "GitHub · databricks/databricks-sdk-py",
-    "title": "databricks/databricks-sdk-py: v0.142.0",
-    "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.142.0",
-    "published": "2026-09-25",
-    "first_seen": "2026-09-25",
-    "summary": "## Release v0.142.0 (2026-09-25)\n\n### API Changes\n\n* Add `create_skill()`, `delete_skill()`, `finalize_skill()`, `get_skill()`, `list_skills()` and `update_skill()` methods for [w.ai_gateway](https://databricks-sdk-py.readthedocs.io/en/latest/workspace/catalog/ai_gateway.html) workspace-level service.",
-    "category": "Application Development",
-    "tags": [
-      "databricks/databricks-sdk-py"
-    ]
-  },
-  {
-    "id": "d385aef0d990a8cd",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Tags for dashboards, notebooks, Databricks apps, and Genie Agents are now generally available",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#tags-for-dashboards-notebooks-databricks-apps-and-genie-agents-are-now-generally-available",
-    "published": "2026-09-25",
-    "first_seen": "2026-09-25",
-    "summary": "You can now apply tags to dashboards, notebooks, Databricks apps, and Genie Agents to organize and categorize your workspace assets. This capability is now generally available. Both governed and ungoverned key-value tags are supported. See Apply tags to Unity Catalog securable objects.",
-    "category": "Business Intelligence",
-    "tags": []
-  },
-  {
-    "id": "6f55220028ba5126",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Genie Code can now build intelligent document processing pipelines",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#genie-code-can-now-build-intelligent-document-processing-pipelines",
-    "published": "2026-09-25",
-    "first_seen": "2026-09-26",
-    "summary": "Genie Code can now build end-to-end document processing pipelines by orchestrating parsing, classification, extraction, and validation. Point it at unstructured PDFs, contracts, or invoices, and it evaluates extraction quality against labeled data and iterates to improve it. See Use Genie Code for intelligent document processing.",
-    "category": "AI Assistant",
-    "tags": []
-  },
-  {
-    "id": "43b861c20542aac3",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Deleting a Unity Catalog pipeline now retains tables by default",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#deleting-a-unity-catalog-pipeline-now-retains-tables-by-default",
-    "published": "2026-09-25",
-    "first_seen": "2026-09-29",
-    "summary": "When you delete a Unity Catalog pipeline that uses the default publishing mode, the UI and the Pipelines DELETE API retain associated materialized views, streaming tables, and views by default. The retained tables can be queried but cannot be updated until moved into an active pipeline. To delete a pipeline and its tables together, set the cascade field to true in the API request. This change does not affect Hive metastore pipelines.\n\nSee Delete a pipeline and Delete a pipeline.",
     "category": "Governance",
     "tags": []
   }
