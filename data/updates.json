@@ -131,6 +131,20 @@
     "tags": []
   },
   {
+    "id": "2c2eaf117d89ee52",
+    "source": "github_release",
+    "source_label": "GitHub · delta-io/delta",
+    "title": "delta-io/delta: v4.5.0rc1",
+    "url": "https://github.com/delta-io/delta/releases/tag/v4.5.0rc1",
+    "published": "2026-12-04",
+    "first_seen": "2026-12-05",
+    "summary": "[Spark] VACUUM LITE reads only the staged commits the catalog accepte…",
+    "category": "Data Engineering",
+    "tags": [
+      "delta-io/delta"
+    ]
+  },
+  {
     "id": "cdea9565d203f4cd",
     "source": "databricks_blog",
     "source_label": "Databricks Blog",
@@ -8061,17 +8075,5 @@
     "tags": [
       "databrickslabs/databricks-network-policy-helper"
     ]
-  },
-  {
-    "id": "ddc61e4c70ded462",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "ABAC on views is in Beta",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september#abac-on-views-is-in-beta",
-    "published": "2026-09-29",
-    "first_seen": "2026-11-25",
-    "summary": "Attribute-based access control (ABAC) row filters and column masks now extend to views, in addition to tables. This lets you use ABAC policies to control access to sensitive data exposed through views.\n\nWorkspace admins can enable the ABAC on Views preview from the workspace settings Previews page. This feature requires Databricks Runtime 19 or above.\n\nSee Attribute-based access control in Unity Catalog.",
-    "category": "Governance",
-    "tags": []
   }
 ]
