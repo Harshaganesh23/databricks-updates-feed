@@ -1,5 +1,19 @@
 [
   {
+    "id": "fd2356173715445b",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/impulse",
+    "title": "databrickslabs/impulse: v0.13.0",
+    "url": "https://github.com/databrickslabs/impulse/releases/tag/v0.13.0",
+    "published": "2026-12-05",
+    "first_seen": "2026-12-06",
+    "summary": "What's Changed\n\n- feat(app): list selected units first and search in the Units step header by @manuelb-db in #145\n\n- perf(reporting): replace chained when() metadata columns with constant map lookups (#140) by @tombonfert in #149\n\n- chore(tests): raise the local Spark driver heap to 2 GB by @tombonfert in #151\n\n- feat(query-engine): push channel comparisons down to Spark and solve them without the pandas UDF by @tombonfert in #146\n\n- feat(apps): prepare the Impulse App for Databricks Marketplace by @MaximHammer in #154\n\n- fix(apps): bump the app's dependencies with security advisories by @MaximHammer in #156\n\n- feat(benchmark): collect executed plan facts and gate pushdown plan invariants by @tombonfert in #155\n\n- fix(apps): keep the shared data model in the app's own folder by @MaximHammer in #157\n\n- chore(docs): clear the security advisories in the docs site's dependencies by @MaximHammer in #158\n\n- chore(deps): update the framework's dev dependencies with security advisories by @MaximHammer in #159\n\n- feat(benchmark): add the results dashboard with plan invariants and all pushdown pairs by @tombonfert in #160\n\n- chore(release): bump version to 0.13.0 by @tombonfert in #162\n\nNew Contributors\n\n- @manuelb-db made their first contribution in #145\n\nFull Changelog: v0.12.0...v0.13.0\n\nWhat's Changed\n\n- feat(app): list selected units first and search in the Units step header by @manuelb-db in #145\n\n- perf(reporting): replace chained when() metadata columns with constant map lookups (#140) by @tombonfert in #149\n\n- chore(tests): raise the local Spark driver heap to 2 GB by @tombonfert in #151\n\n- feat(query-engine): push channel comparisons down to Spark and solve them without the pandas UDF by @tombonfert in #146…",
+    "category": "Business Intelligence",
+    "tags": [
+      "databrickslabs/impulse"
+    ]
+  },
+  {
     "id": "a5cfe496ed6a53fe",
     "source": "databricks_blog",
     "source_label": "Databricks Blog",
@@ -8061,19 +8075,5 @@
     "summary": "The Agent Bricks CLI (databricks-agentbricks) is a command-line tool for building and deploying custom code agents on Databricks. Scaffold a project from a bundled framework template, run it locally, and deploy it to the Databricks agent runtime, with managed memory, sessions, tools, and MLflow tracing wired up from one authenticated command.\n\nSee Agent Bricks CLI.",
     "category": "Application Development",
     "tags": []
-  },
-  {
-    "id": "83d38bad74470ab6",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/databricks-network-policy-helper",
-    "title": "databrickslabs/databricks-network-policy-helper: v0.2.0",
-    "url": "https://github.com/databrickslabs/databricks-network-policy-helper/releases/tag/v0.2.0",
-    "published": "2026-09-29",
-    "first_seen": "2026-10-13",
-    "summary": "Added\n\n- Interactive companion guide. dbx-nwp-helper guide opens a self-contained, offline HTML\n\ncompanion (packaged with the tool): step-by-step ingress and egress walkthroughs that mirror\n\nthe tool's actual flow, a collapsible CLI options reference (a readable version of --help),\n\nand \"learn more\" expanders (including what RDAP is and to treat it as a signal, not a source of\n\ntruth). A one-line hint at the start of a run points new users to it. --print-path prints the\n\nfile path instead of opening a browser, and --pdf <path> renders the whole guide to a PDF with\n\nevery section expanded (via a headless Chrome / Chromium / Edge, with an on-page \"Save as PDF\"\n\nbutton as a fallback).\n\n- CBI-policy denials in the \"recently denied\" view. Ingress now also reads\n\nsystem.access.inbound_network (when the table is available), so recently-blocked inbound\n\nrequests are flagged whether they were denied by an IP access list (403) or a CBI network\n\npolicy — merged into one view by source IP. Degrades gracefully when the table is absent.\n\n- Automatic IP access list detection. When a workspace has enabled IP access lists, ingress\n\ndetects them, shows their actual IP entries, and (interactively) offers a pre-checked checkbox to\n\npick exactly which entries to migrate into the CBI policy (alongside the enriched observed-traffic\n\nrules). Scripted / --yes runs migrate them all.\n\nChanged\n\n- Rule selection is on by default. The --select-rules checkbox now runs by default in\n\ninteractive runs; pass --no-select-rules to keep everything. Scripted / --yes runs are\n\nunaffected (the selector is skipped, as before). The egress selector runs as two distinct prompts\n\n— one for internet FQDNs, one for storage destinations (S3 / GCS / Azure) — so each kind is\n\ncurated separately.…",
-    "category": "Application Development",
-    "tags": [
-      "databrickslabs/databricks-network-policy-helper"
-    ]
   }
 ]
