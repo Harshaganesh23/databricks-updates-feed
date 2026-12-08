@@ -12,6 +12,117 @@
     "tags": []
   },
   {
+    "id": "e5c82b3517c83770",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Databricks Expands Middle East Presence with New Office in the UAE",
+    "url": "https://www.databricks.com/blog/databricks-expands-middle-east-presence-new-office-uae",
+    "published": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "summary": "Databricks is expanding its Middle East presence with a new office in Abu Dhabi Global Market and a branch in Dubai, bringing local sales, field engineering and support teams closer to organizations across the UAE as they build and scale data and AI.",
+    "category": "Platform Overview",
+    "tags": [
+      "Company",
+      "News",
+      "Announcements"
+    ]
+  },
+  {
+    "id": "6abb87c74f6e330a",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "SQL: The Supply Chain Scanner Gets a Sequel",
+    "url": "https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel",
+    "published": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "summary": "Last time I wrote about building an npm malware scanner on AWS: a fetcher, a few queues, some Lambdas, an ECS fleet running static analysis, and an LLM at the end deciding what a human should look at. It scanned about 20,000 packages a day and funneled them down to roughly 20 candidates. It worked.",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "Research",
+      "Cybersecurity",
+      "Security and Trust",
+      "Security Threat Research"
+    ]
+  },
+  {
+    "id": "5a47b3d1bfc9d5b7",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Your Next Growth Channel: Bring Your App to Databricks Marketplace",
+    "url": "https://www.databricks.com/blog/your-next-growth-channel-bring-your-app-databricks-marketplace",
+    "published": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "summary": "With Apps in Databricks Marketplace, partners can turn their technology and expertise into enterprise-ready applications, including AI-powered and agentic apps that leverage Genie, Unity Gateway, and Lakebase, and that customers can deploy directly into their own Databricks environments.",
+    "category": "Database",
+    "tags": [
+      "Platform",
+      "Databricks Marketplace",
+      "Databricks Apps"
+    ]
+  },
+  {
+    "id": "f4edf3bdeac937e5",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/lakebridge",
+    "title": "databrickslabs/lakebridge: Release v0.17.0",
+    "url": "https://github.com/databrickslabs/lakebridge/releases/tag/v0.17.0",
+    "published": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "summary": "Release v0.17.0\n\nHighlights\n\n- Convert with Genie Migrate from transpile. Add --genie-migrate true (or --transpiler genie-migrate) to run the conversion with Genie Migrate in your workspace. It uses the same command, settings, output folder and summary table, so existing automation can switch with one flag.\n\n- More accurate Redshift workload classification. The Redshift profiler now sorts queries by the statement type Redshift records. CTAS, SELECT INTO, MERGE, CALL and materialized view refreshes are no longer counted as BI queries or Unknown.\n\n- Simpler Snowflake profiler docs. The page is now organized around three prerequisites: authentication, permissions and network access.\n\nConverters\n\nGenie Migrate\n\n- Add Genie Migrate to transpile (#2708)\n\ndatabricks labs lakebridge transpile --genie-migrate true uploads your sources to your workspace, converts them with Genie Migrate and writes the results to --output-folder. It supports the mssql, synapse, snowflake, teradata, redshift, bigquery and oracle dialects, with SPARKSQL and PYSPARK targets. You can pass your own conversion skills with --skills. Settings that don't apply to Genie Migrate (--transpiler-config-path, --overrides-file, --skip-validation, --catalog-name, --schema-name) are ignored with a warning, so stored configurations keep working. Files that fail to convert are reported and appended to --error-file-path. The command exits non-zero if the conversion doesn't run to completion. Without the flag, transpile works as before.\n\nProfilers\n\nRedshift\n\n- Classify Redshift queries by the statement type Redshift records (#2710)…",
+    "category": "Governance",
+    "tags": [
+      "databrickslabs/lakebridge"
+    ]
+  },
+  {
+    "id": "34ec6744bd8fc485",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Lakewatch MITRE ATT&CK coverage",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-mitre-attck-coverage",
+    "published": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "summary": "Lakewatch now has a MITRE ATT&CK page that maps your enabled detection rules to the MITRE ATT&CK Enterprise matrix. Use it to find techniques with few or no enabled rules, import content library rules that cover them, and compare alert volume by technique over a lookback window. See Assess MITRE ATT&CK detection coverage.",
+    "category": "Platform Overview",
+    "tags": []
+  },
+  {
+    "id": "ce768f26c31a816a",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Attributed cost system table is in Beta",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#attributed-cost-system-table-is-in-beta",
+    "published": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "summary": "The attributed cost system table (system.billing.attributed_cost) is in Beta. When many workloads share one billed resource, the bill alone can't tell you what each workload cost. This table estimates each workload's share, so you can identify cost drivers and charge back or show back shared costs.\n\nDuring Beta, the table includes only SQL warehouse queries. Each query gets its estimated share of the warehouse's usage, in DBUs and in dollars at list price, along with who ran it and the dashboard, job, notebook, alert, or Genie space it ran from.\n\nSee Attributed cost system table reference.",
+    "category": "Business Intelligence",
+    "tags": []
+  },
+  {
+    "id": "e2651512636016bb",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Agent Memory History",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#agent-memory-history",
+    "published": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "summary": "You can trace a change to an agent memory entry back to the agent session, API request, or memory pipeline run that made it, and compare the entry's recorded versions. Use the REST API or the Agent Bricks CLI to list and inspect changes. Memory history records new memories written to managed memory stores created after December 8, 2026. See Memory history.",
+    "category": "Application Development",
+    "tags": []
+  },
+  {
+    "id": "c5966a29ba1e957c",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "ABAC on views is generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#abac-on-views-is-generally-available",
+    "published": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "summary": "Attribute-based access control (ABAC) row filters and column masks on views are now generally available. Use ABAC policies to control access to sensitive data exposed through views, in addition to tables. This feature requires Databricks Runtime 19 or above.\n\nABAC on views is on by default for most workspaces. If it isn't enabled for your workspace, a workspace admin can enable the ABAC on Views preview from the Previews page, and the CREATE OR REPLACE VIEW preserves grants, tags and comments preview so that CREATE OR REPLACE VIEW keeps the governed tags and policies on your views. See Manage workspace-level previews.\n\nSee Attribute-based access control in Unity Catalog.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
     "id": "477c553dce2935ca",
     "source": "databricks_blog",
     "source_label": "Databricks Blog",
@@ -178,6 +289,18 @@
     "published": "2026-12-07",
     "first_seen": "2026-12-08",
     "summary": "You can now grant CAN VIEW for read-only access to compute configurations, the Spark UI, and metrics. CAN VIEW does not grant permission to run code on compute. See Compute ACLs.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "12cc0bd18e7ac221",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Unity Catalog secrets in Unity Catalog connections are generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#unity-catalog-secrets-in-unity-catalog-connections-are-generally-available",
+    "published": "2026-12-07",
+    "first_seen": "2026-12-08",
+    "summary": "You can now use Unity Catalog secrets in Unity Catalog connections for Lakehouse Federation, Lakeflow Connect, and more. Secrets can be Databricks-managed or backed by your cloud secret manager. See Use secrets in connections and AWS Secrets Manager secrets in Unity Catalog.",
     "category": "Governance",
     "tags": []
   },
@@ -626,6 +749,18 @@
     "tags": []
   },
   {
+    "id": "de3bd2135ae4801f",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Kafka-compatible APIs for Zerobus Ingest are now generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#kafka-compatible-apis-for-zerobus-ingest-are-now-generally-available",
+    "published": "2026-12-03",
+    "first_seen": "2026-12-08",
+    "summary": "The Kafka-compatible producer APIs for Zerobus Ingest in Lakeflow Connect are now generally available. You can use any Apache Kafka producer client to ingest records into Unity Catalog Delta tables. See Use Kafka-compatible APIs with Zerobus Ingest.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
     "id": "78559cb4269932d7",
     "source": "github_release",
     "source_label": "GitHub · databrickslabs/dqx",
@@ -831,6 +966,18 @@
     "first_seen": "2026-12-04",
     "summary": "You can now log in with the Databricks CLI on a machine without a browser. Run databricks auth login --use-device-code and approve the login on another device. Requires Databricks CLI 1.29.0 or above and an admin to turn on the preview. See Log in with the Databricks CLI.",
     "category": "Application Development",
+    "tags": []
+  },
+  {
+    "id": "2781a2ca963f73e4",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Genie Code agentic capabilities are available with Databricks-hosted models",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-code-agentic-capabilities-are-available-with-databricks-hosted-models",
+    "published": "2026-12-02",
+    "first_seen": "2026-12-08",
+    "summary": "When partner-powered AI features are disabled, Genie Code now uses a Databricks-hosted model for its agentic capabilities, replacing the chat-only experience. This change is rolling out gradually. See Requirements.",
+    "category": "AI Assistant",
     "tags": []
   },
   {
@@ -7741,6 +7888,20 @@
     "tags": []
   },
   {
+    "id": "d5c9596ed7605b54",
+    "source": "github_release",
+    "source_label": "GitHub · delta-io/delta",
+    "title": "delta-io/delta: Delta Lake 4.4.1",
+    "url": "https://github.com/delta-io/delta/releases/tag/v4.4.1",
+    "published": "2026-10-05",
+    "first_seen": "2026-12-08",
+    "summary": "We are pleased to announce the release of Delta Lake 4.4.1, a patch release on top of Delta Lake 4.4.0. This release improves maintenance safety for catalog-managed tables and fixes snapshot construction for tables that use coordinated commits.\n\nBug Fixes\n\n- [Spark] Safer maintenance for catalog-managed tables: Delta extends existing safeguards on catalog-managed tables to prevent dangerous data and metadata cleanup operations. Automatic maintenance operations are skipped so writes can complete successfully without failure.\n\n- [Spark] S3A Fast Listing: Fixed an issue that could produce incorrect snapshots. Users can enable fast listing with delta.enableFastS3AListFrom again.\n\nDelta Spark\n\nDelta Spark 4.4.1 is built for Apache Spark 4.2.0, Apache Spark 4.1.0, and Apache Spark 4.0.1. As with Apache Spark, Maven artifacts are published for Scala 2.13.\n\n- Maven artifacts for Spark 4.2.0:\n\n- delta-spark_4.2_2.13\n\n- delta-connect-client_4.2_2.13\n\n- delta-connect-common_4.2_2.13\n\n- delta-connect-server_4.2_2.13\n\n- Maven artifacts for Spark 4.1.0:\n\n- delta-spark_4.1_2.13\n\n- delta-connect-client_4.1_2.13\n\n- delta-connect-common_4.1_2.13\n\n- delta-connect-server_4.1_2.13\n\n- Maven artifacts for Spark 4.0.1:\n\n- delta-spark_4.0_2.13\n\n- delta-connect-client_4.0_2.13\n\n- delta-connect-common_4.0_2.13\n\n- delta-connect-server_4.0_2.13\n\n- Backward-compatibility artifacts without a Spark version in the name default to Spark 4.2.0:\n\n- delta-spark_2.13\n\n- delta-connect-client_2.13\n\n- delta-connect-common_2.13\n\n- delta-connect-server_2.13\n\n- Other Maven artifacts:\n\n- delta-contribs_2.13\n\n- delta-storage\n\n- delta-storage-s3-dynamodb\n\n- Python artifact:\n\n- delta-spark\n\nThe fixes and behavior changes in this release are:…",
+    "category": "Data Engineering",
+    "tags": [
+      "delta-io/delta"
+    ]
+  },
+  {
     "id": "a35ecd50094e8ee9",
     "source": "release_notes",
     "source_label": "Release Notes",
@@ -7898,170 +8059,6 @@
     "first_seen": "2026-10-06",
     "summary": "Google Gemini 2.5 Flash is no longer available. The recommended replacement models are Gemini 3.1 Pro or Gemini 3.5 Flash. See Deprecated and retired models for migration guidance.",
     "category": "Artificial Intelligence",
-    "tags": []
-  },
-  {
-    "id": "8d0f95e2ed71f025",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Customer-managed keys for query history are now generally available",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#customer-managed-keys-for-query-history-are-now-generally-available",
-    "published": "2026-10-02",
-    "first_seen": "2026-10-06",
-    "summary": "You can now use a customer-managed key on the system catalog to decrypt statement_text and error_message in the query history system table. See Reading encrypted fields.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "898da12462506412",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Save reusable query templates in Google Sheets",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#save-reusable-query-templates-in-google-sheets",
-    "published": "2026-10-02",
-    "first_seen": "2026-10-07",
-    "summary": "The Databricks Connector for Google Sheets now lets you save imports as a reusable template that you and your team can run in one step, each with your own Unity Catalog permissions. See Templates in Google Sheets and Query Databricks data in Google Sheets.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "82ffe0e1ed6bb3e2",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Connecting customer context to measurable ROI with agentic marketing",
-    "url": "https://www.databricks.com/blog/connecting-customer-context-measurable-roi-agentic-marketing",
-    "published": "2026-10-01",
-    "first_seen": "2026-10-01",
-    "summary": "Learn how agentic marketing connects identity, customer context, and measurement so every marketing decision improves the next.",
-    "category": "Artificial Intelligence",
-    "tags": [
-      "Marketing",
-      "Media & Entertainment",
-      "Best Practices"
-    ]
-  },
-  {
-    "id": "a48e6a8f4e9bc5bc",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "IP Functions are Generally Available, bringing high-performance network analytics to the Lakehouse",
-    "url": "https://www.databricks.com/blog/ip-functions-are-generally-available-bringing-high-performance-network-analytics-lakehouse",
-    "published": "2026-10-01",
-    "first_seen": "2026-10-01",
-    "summary": "IP Functions are Generally Available, bringing high-performance network analytics to the Lakehouse",
-    "category": "Platform Overview",
-    "tags": [
-      "Lakehouse"
-    ]
-  },
-  {
-    "id": "1a65a43619d676d1",
-    "source": "github_release",
-    "source_label": "GitHub · apache/spark",
-    "title": "apache/spark: v4.0.5-rc1",
-    "url": "https://github.com/apache/spark/releases/tag/v4.0.5-rc1",
-    "published": "2026-10-01",
-    "first_seen": "2026-10-01",
-    "summary": "Preparing Spark release v4.0.5-rc1",
-    "category": "Data Engineering",
-    "tags": [
-      "apache/spark"
-    ]
-  },
-  {
-    "id": "16c323f71e5084c2",
-    "source": "github_release",
-    "source_label": "GitHub · databricks/databricks-sdk-py",
-    "title": "databricks/databricks-sdk-py: v0.145.0",
-    "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.145.0",
-    "published": "2026-10-01",
-    "first_seen": "2026-10-01",
-    "summary": "## Release v0.145.0 (2026-10-01)\n\n### API Changes\n\n* Add `list_commands()` method for [w.sandbox](https://databricks-sdk-py.readthedocs.io/en/latest/workspace/sandbox/sandbox.html) workspace-level service.",
-    "category": "Application Development",
-    "tags": [
-      "databricks/databricks-sdk-py"
-    ]
-  },
-  {
-    "id": "2823db2bb0922a54",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/ontobricks",
-    "title": "databrickslabs/ontobricks: v0.8.1",
-    "url": "https://github.com/databrickslabs/ontobricks/releases/tag/v0.8.1",
-    "published": "2026-10-01",
-    "first_seen": "2026-10-01",
-    "summary": "OntoBricks — Release Notes V0.8.1\n\nRelease window: September 2026\n\nType: Patch release (v0.8.0 → v0.8.1)\n\nTest status: all changes shipped with the non-scenario suite green: 5939 passed, 304 skipped, 6 deselected, 32 warnings.\n\nHighlights\n\n- Fail-closed Spark SPARQL (#167) — Explorer warehouse SPARQL is validated before translation. Unsupported algebra is rejected with a capability error instead of a silent or misleading SQL mapping.\n\n- Faster describe_entity / /triples/find (#182) — BFS traversal, distinct payload fetch, ordering, and pagination run in one backend query. Type-wide scans no longer materialize hundreds of thousands of triples in Python. Responses keep exact total / entity_count and add has_more.\n\n- MCP session isolation (#183) — concurrent MCP clients on one server process keep their own selected domain and label/action caches. Resource reads use the same session scope as tool calls.\n\n- Admin-only domain creation — only Databricks App administrators (CAN_MANAGE) can create a new domain. Editors and Builders still save and work on assigned domains.\n\n- SWRL inference filters — rules that use string built-ins such as swrlb:contains now apply SQL predicates during Run Inference. Active-contract “owns meter” style rules return inferred triples instead of empty results.\n\n- Data Quality condition builder (#186) — selecting a property after the target entity is chosen no longer clears the property list or drops the selected value. Guarding a conformance/consistency rule with an IF condition can be completed and saved.\n\n- License alignment (#169) — product, API, and OntoViz surfaces state the Databricks License as the first-party license.…",
-    "category": "Data Warehousing",
-    "tags": [
-      "databrickslabs/ontobricks"
-    ]
-  },
-  {
-    "id": "e79eb7ef5d76bb28",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Lakebase Postgres branch-based restores for fast recovery at scale",
-    "url": "https://www.databricks.com/blog/lakebase-postgres-branch-based-restores-fast-recovery-scale",
-    "published": "2026-10-01",
-    "first_seen": "2026-10-02",
-    "summary": "Learn how Lakebase Postgres replaces slow database restores with near-instant, branch-based recovery so you can recover 100 TB in seconds.",
-    "category": "Database",
-    "tags": [
-      "Lakebase",
-      "Engineering",
-      "Database"
-    ]
-  },
-  {
-    "id": "341c7f39df8406b3",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Schedule automatic data refresh in the Databricks Excel Add-in (Public Preview)",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#schedule-automatic-data-refresh-in-the-databricks-excel-add-in-public-preview",
-    "published": "2026-10-01",
-    "first_seen": "2026-10-02",
-    "summary": "You can now schedule automatic refreshes of Databricks data imported into Microsoft Excel. Choose an interval or calendar schedule and the SQL warehouse that runs each refresh, then review recent runs from the Databricks Excel Add-in. See Schedule automatic data refresh in the Databricks Excel Add-in.",
-    "category": "Data Warehousing",
-    "tags": []
-  },
-  {
-    "id": "eb7a744b39aa0ecf",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Cross-engine attribute-based access controls (ABAC) is now generally available",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#cross-engine-attribute-based-access-controls-abac-is-now-generally-available",
-    "published": "2026-10-01",
-    "first_seen": "2026-10-02",
-    "summary": "Cross-engine attribute-based access controls (ABAC) is now generally available. Supported external engines can read Unity Catalog managed tables with ABAC policies, row filters, and column masks enforced by Databricks serverless compute.\n\nSee Cross-engine attribute-based access controls (ABAC) for requirements, supported clients, and serverless compute costs.On this page\n- Run Lakeflow pipelines as a group\n- OpenJev (Qwen3.5 4B) is now available on Unity Gateway\n- JDBC Unity Catalog connections are now generally available\n- Schedule automatic data refresh in the Databricks Excel Add-in (Public Preview)\n- Cross-engine attribute-based access controls (ABAC) is now generally availablePrivacy NoticeÂ·Terms of UseÂ·Modern Slavery StatementÂ·<a h",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "8df4814de428f299",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "How Genie One reshapes work for finance teams",
-    "url": "https://www.databricks.com/blog/how-genie-one-reshapes-work-finance-teams",
-    "published": "2026-10-01",
-    "first_seen": "2026-10-03",
-    "summary": "A fi",
-    "category": "Business Intelligence",
-    "tags": [
-      "All",
-      "Data Strategy",
-      "Best Practices"
-    ]
-  },
-  {
-    "id": "0a1e3afbd913d838",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "GitLab connector is available in Beta",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#gitlab-connector-is-available-in-beta",
-    "published": "2026-10-01",
-    "first_seen": "2026-10-07",
-    "summary": "The managed GitLab connector is now available in Lakeflow Connect in Beta. Workspace admins can control access to this feature from the Previews page.\n\nUse the connector to ingest repository, project, group, CI/CD, and security data from GitLab into Databricks. The connector uses OAuth U2M authentication and supports incremental ingestion, UI-based pipeline authoring, Declarative Automation Bundles, and API-based pipeline authoring.",
-    "category": "Application Development",
     "tags": []
   }
 ]
