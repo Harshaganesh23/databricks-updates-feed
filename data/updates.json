@@ -1,5 +1,119 @@
 [
   {
+    "id": "081fdcacc1d3ef32",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Running real-time analytics directly on Postgres storage",
+    "url": "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
+    "published": "2026-12-09",
+    "first_seen": "2026-12-10",
+    "summary": "Lakehouse//RT now reads Lakebase Postgres storage directly, so you can run real-time analytics on live application data without a pipeline, without a second copy, and without adding load to the database your application runs on.",
+    "category": "Database",
+    "tags": [
+      "Engineering",
+      "Lakebase"
+    ]
+  },
+  {
+    "id": "638a6408c98f982f",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Rows and columns, one lake: choosing between Lakebase Postgres and Lakehouse",
+    "url": "https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse",
+    "published": "2026-12-09",
+    "first_seen": "2026-12-10",
+    "summary": "Lakebase Postgres or Lakehouse? Learn which Databricks engine fits your transactional, analytical, and real-time workloads, all on one governed copy of data.",
+    "category": "Database",
+    "tags": [
+      "Platform",
+      "Lakehouse",
+      "Lakebase",
+      "LTAP"
+    ]
+  },
+  {
+    "id": "d0e7202d93e3851e",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "How we cut our coding agent costs by 50% in production with Unity Gateway Smart Router",
+    "url": "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router",
+    "published": "2026-12-09",
+    "first_seen": "2026-12-10",
+    "summary": "Unity Gateway Smart Router sets a new Pareto frontier for coding agent quality and cost. On coding benchmarks including Terminal-Bench 4.1 and SWE Atlas Q&A, it scores 30.2 points above the frontier at 71% lower cost than Opus 5.5, outperforming all models and competing routers we tested.",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "Platform",
+      "Unity Gateway"
+    ]
+  },
+  {
+    "id": "7365ce29d4b73e34",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Spark is now the best engine for batch and real-time processing",
+    "url": "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
+    "published": "2026-12-09",
+    "first_seen": "2026-12-10",
+    "summary": "Spark 4.3 Real-Time Mode hits ~6 ms median and ~30 ms P99, matching Flink on stateless pipelines, and now runs stateful queries. See the benchmarks.",
+    "category": "Data Engineering",
+    "tags": [
+      "Engineering",
+      "Data Streaming"
+    ]
+  },
+  {
+    "id": "417790b212e0a17b",
+    "source": "github_release",
+    "source_label": "GitHub · mlflow/mlflow",
+    "title": "mlflow/mlflow: MLflow 3.18.1",
+    "url": "https://github.com/mlflow/mlflow/releases/tag/v3.18.1",
+    "published": "2026-12-09",
+    "first_seen": "2026-12-10",
+    "summary": "MLflow 3.18.1 is a patch release that contains a minor feature enhancement, security and dependency compatibility fixes, and bug fixes.\n\nFeatures:\n\n- [Docs / Models] Add experimental inference argument to log_model to record whether a model can be batched (inference.batchable) (#28415, @shutingwang-db)\n\nBug fixes:\n\n- [UI] Bump probe-image-size to 7.5.0 to fix CVE-2026-134164 (#28514, @hbelmiro)\n\n- [UI] Bump papaparse to ^5.7.1 to fix CVE-2026-127056 (#28513, @hbelmiro)\n\n- [Gateway / Scoring] Disable FastAPI native log telemetry in the pyfunc scoring server to fix 500s with opentelemetry-api 1.46.0 (#28445, @mlflow-app)\n\n- [Tracing] Insert new traces in request_id order in log_spans() to avoid trace_info_pk deadlocks (#28426, @mlflow-app)\n\n- [Gateway] Apply cross-origin request blocking to AI Gateway routes (#28388, @mlflow-app)\n\n- [Server-infra] Keep the Assistant session directory private to the server user (#28411, @mlflow-app)\n\n- [Evaluation / Gateway / Tracking] Improve gateway parsing and error-redaction efficiency (#28305, @HumairAK)\n\n- [Evaluation / Tracking] Refuse trace DENY on the issues/invoke and genai/evaluate/invoke endpoints (#28291, @mlflow-app)\n\n- [Scoring] Run conda env create without a shell when installing container model dependencies (#28286, @mlflow-app)\n\n- [Tracing] Fix OTLP export dropping tagged root spans with opentelemetry-sdk >= 1.43 (#28166, @mlflow-app)\n\n- [Model Registry] Reject backslashes in the host part of webhook URLs (#28150, @mlflow-app)\n\n- [Docs / Evaluation] Validate serialized scorers in job API submit_job like the scorer invoke handlers (#28156, @mlflow-app)\n\n- [Models / Scoring] Fix _enforce_array truncating strings with None elements on pandas 3 (#28114, @mlflow-app)…",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "mlflow/mlflow"
+    ]
+  },
+  {
+    "id": "d93d9ed0a2ec5c91",
+    "source": "github_release",
+    "source_label": "GitHub · databricks/databricks-sdk-py",
+    "title": "databricks/databricks-sdk-py: v0.174.0",
+    "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.174.0",
+    "published": "2026-12-09",
+    "first_seen": "2026-12-10",
+    "summary": "## Release v0.174.0 (2026-12-09)\n\n### API Changes\n\n* Add `client_secret_expire_time` and `principal_id` fields for `databricks.sdk.service.oauth2.CreateCustomAppIntegrationOutput`.\n\n* Add `principal_id` field for `databricks.sdk.service.oauth2.GetCustomAppIntegrationOutput`.\n\n* Add `can_edit` enum value for `databricks.sdk.service.jobs.JobPermissionLevel`.\n\n* Add `can_edit` enum value for `databricks.sdk.service.pipelines.PipelinePermissionLevel`.\n\n* [Breaking] Remove `step` field for `databricks.sdk.service.ml.SawtoothWindow`.\n\n### Bug Fixes\n\n* Reject values with a trailing newline in `useragent.with_product()`, `useragent.with_extra()`, `SemVer.parse()`, and error `retry_delay` durations, which were previously accepted.",
+    "category": "Application Development",
+    "tags": [
+      "databricks/databricks-sdk-py"
+    ]
+  },
+  {
+    "id": "c2d065ae5885a8a1",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "DeepSeek V4.1 Flash 1017 Fast is now available on Unity Gateway",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1017-fast-is-now-available-on-unity-gateway",
+    "published": "2026-12-09",
+    "first_seen": "2026-12-10",
+    "summary": "DeepSeek V4.1 Flash 1017 Fast is now available on Unity Gateway. It serves the same model as DeepSeek V4.1 Flash (1017) on a separate endpoint, with text and image inputs and reasoning for coding and agentic tool use. It's available on pay-per-token endpoints in us-east-1.\n\nTo query the model and see supported regions, see Use foundation models.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "9d769d105262e1eb",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Account-level URLs for your Databricks account (Public Preview)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#account-level-urls-for-your-databricks-account-public-preview",
+    "published": "2026-12-09",
+    "first_seen": "2026-12-10",
+    "summary": "Databricks is provisioning a system-generated account-level URL for each account, with the same functionality as a custom URL. Databricks isn't provisioning new custom URLs, and enabled custom URLs continue to work. See Give your Databricks account a custom URL.",
+    "category": "Platform Overview",
+    "tags": []
+  },
+  {
     "id": "58ea4b889527ccb3",
     "source": "release_notes",
     "source_label": "Release Notes",
@@ -119,6 +233,30 @@
     "published": "2026-12-08",
     "first_seen": "2026-12-08",
     "summary": "Attribute-based access control (ABAC) row filters and column masks on views are now generally available. Use ABAC policies to control access to sensitive data exposed through views, in addition to tables. This feature requires Databricks Runtime 19 or above.\n\nABAC on views is on by default for most workspaces. If it isn't enabled for your workspace, a workspace admin can enable the ABAC on Views preview from the Previews page, and the CREATE OR REPLACE VIEW preserves grants, tags and comments preview so that CREATE OR REPLACE VIEW keeps the governed tags and policies on your views. See Manage workspace-level previews.\n\nSee Attribute-based access control in Unity Catalog.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "ad915369fc9e155d",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Publishing metric views to Power BI is generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#publishing-metric-views-to-power-bi-is-generally-available",
+    "published": "2026-12-08",
+    "first_seen": "2026-12-10",
+    "summary": "You can now publish Unity Catalog metric views to Power BI as semantic models that query the metric view directly, with eligible measures converted to Data Analysis Expressions (DAX). See Connect metric views to Power BI.",
+    "category": "Business Intelligence",
+    "tags": []
+  },
+  {
+    "id": "daceb2210df1dc76",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Data Classification processes Japan workspace data within Japan",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#data-classification-processes-japan-workspace-data-within-japan",
+    "published": "2026-12-08",
+    "first_seen": "2026-12-10",
+    "summary": "Data Classification now processes data from workspaces in Japan within Japan, so you can use it with cross-Geo processing disabled. See Databricks Designated Services.",
     "category": "Governance",
     "tags": []
   },
@@ -305,6 +443,66 @@
     "tags": []
   },
   {
+    "id": "2dd8b4f5721a0708",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Scoped OAuth secrets for service principals are generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#scoped-oauth-secrets-for-service-principals-are-generally-available",
+    "published": "2026-12-07",
+    "first_seen": "2026-12-10",
+    "summary": "Restricting a service principal's OAuth secret to specific API scopes, such as sql or jobs, is now generally available. A scoped secret can't access APIs outside its scopes, and a token minted from it can't exceed those scopes, which limits the impact of a leaked secret. See Scoped OAuth secrets.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "bae370134f73464d",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Nest groups on the Lakeflow Designer canvas",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#nest-groups-on-the-lakeflow-designer-canvas",
+    "published": "2026-12-07",
+    "first_seen": "2026-12-10",
+    "summary": "Create a group inside another group on the Lakeflow Designer canvas, or drag a group into another group. Disabling a group also disables the operators in its nested groups. See Group.",
+    "category": "Data Engineering",
+    "tags": []
+  },
+  {
+    "id": "2961f7f89334bfc9",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Open Lakeflow Designer schedule jobs in Genie One tabs",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#open-lakeflow-designer-schedule-jobs-in-genie-one-tabs",
+    "published": "2026-12-07",
+    "first_seen": "2026-12-10",
+    "summary": "When a Lakeflow Designer file is open in Genie One, job and run links from Schedule open in tabs beside the file. See Schedule as a job.",
+    "category": "Business Intelligence",
+    "tags": []
+  },
+  {
+    "id": "67f4a63ede52f9bf",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Create and edit Lakeflow Designer files with consumer access (Beta)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#create-and-edit-lakeflow-designer-files-with-consumer-access-beta",
+    "published": "2026-12-07",
+    "first_seen": "2026-12-10",
+    "summary": "Users with consumer access can create and edit Lakeflow Designer files when a workspace admin turns on the Expanded Consumer Entitlement Policy For Workspace preview. This feature is in Beta. Existing file, compute, and data permissions still apply. See Use Lakeflow Designer with consumer access.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "f6758241b42afa88",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Profile the full dataset in the background in Lakeflow Designer",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#profile-the-full-dataset-in-the-background-in-lakeflow-designer",
+    "published": "2026-12-07",
+    "first_seen": "2026-12-10",
+    "summary": "Full-dataset column profiles in Lakeflow Designer keep running when you close the preview, and you can cancel or rerun them from the preview toolbar. Drag a column's profile chart onto the canvas to create a Visualization operator. See Profile the full dataset.",
+    "category": "Business Intelligence",
+    "tags": []
+  },
+  {
     "id": "fd2356173715445b",
     "source": "github_release",
     "source_label": "GitHub · databrickslabs/impulse",
@@ -485,6 +683,30 @@
     "first_seen": "2026-12-08",
     "summary": "AI guardrails on Unity Gateway model services, model provider services, and MCP services are Unity Catalog attribute-based access control (ABAC) policies. You can attach one guardrail to a catalog, schema, metastore, or single service to cover every service of its type in that scope, choose the principals it checks, and manage it with the UI or the REST API. Guardrails attached to a single service before this release are read-only legacy guardrails, which Databricks enforces. To use guardrails, a workspace admin turns on the Unity Gateway Service Policies preview. See Before you begin and Create and manage guardrails. To migrate legacy guardrails with Genie Code or manually, see Migrate legacy guardrails.",
     "category": "AI Assistant",
+    "tags": []
+  },
+  {
+    "id": "2be121dd16c3ab7b",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Lakewatch enrichments",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-enrichments",
+    "published": "2026-12-04",
+    "first_seen": "2026-12-10",
+    "summary": "Lakewatch now supports enrichments, which add reference data to security events, such as an account's department or the network that an IP address belongs to. Create an enrichment from an existing Unity Catalog table, then call system.lakewatch.lookup in a Lakewatch query or scheduled detection rule to return the matching row by exact value or by classless inter-domain routing (CIDR) range. See Add context with Lakewatch enrichments.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "ff9208951b3423e4",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Query the cost of your usage with the cost system table (Beta)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#query-the-cost-of-your-usage-with-the-cost-system-table-beta",
+    "published": "2026-12-04",
+    "first_seen": "2026-12-10",
+    "summary": "You can now query the cost system table (system.billing.cost), which shows the pre-computed cost of your account's usage in US dollars, including add-on charges. See Cost system table reference.\n\nThe table also shows the discounts that apply to your usage and the effective cost after discounts.",
+    "category": "Platform Overview",
     "tags": []
   },
   {
@@ -981,6 +1203,30 @@
     "tags": []
   },
   {
+    "id": "4c680af5d0a8a80b",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "OAuth M2M authentication for JDBC Unity Catalog connections is now generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#oauth-m2m-authentication-for-jdbc-unity-catalog-connections-is-now-generally-available",
+    "published": "2026-12-02",
+    "first_seen": "2026-12-10",
+    "summary": "OAuth machine-to-machine (M2M) authentication for JDBC Unity Catalog connections is now generally available. Unity Catalog exchanges the connection's client credentials for a short-lived access token and passes only the token to the JDBC driver. See Authentication methods.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "9a7bed6e151ddf3b",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Zhipu AI GLM 5.4 is now available on Unity Gateway",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#zhipu-ai-glm-54-is-now-available-on-unity-gateway",
+    "published": "2026-12-02",
+    "first_seen": "2026-12-10",
+    "summary": "Zhipu AI GLM 5.4 is now available on Unity Gateway as a Databricks-hosted model in supported US and Americas regions. This natively multimodal mixture of experts (MoE) model accepts text and image input and supports a context window of up to 1,048,576 tokens, up to 262,144 output tokens, function calling, structured output, coding, agentic tool use, and always-on reasoning. You can access this model using Foundation Model APIs.\n\nCustomers are responsible for ensuring their compliance with applicable terms.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
     "id": "b252e7c46f8e9525",
     "source": "databricks_blog",
     "source_label": "Databricks Blog",
@@ -1121,6 +1367,18 @@
     "published": "2026-12-01",
     "first_seen": "2026-12-03",
     "summary": "Lakewatch now supports investigations, which collect one or more alerts so that Genie can triage them together. Genie plans the work as tasks, queries your security data, records findings with supporting evidence, and proposes a verdict. You can then review the work that Genie did, correct findings, and close the investigation with a final verdict. On alerts, Create investigation replaces Triage with Genie. Investigations are an experimental feature. See Investigations.",
+    "category": "Platform Overview",
+    "tags": []
+  },
+  {
+    "id": "7146a68d09398a8f",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Lakewatch investigations",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-investigations",
+    "published": "2026-12-01",
+    "first_seen": "2026-12-10",
+    "summary": "Lakewatch now supports investigations, which collect one or more alerts so that Genie can triage them together. Genie plans the work as tasks, queries your security data, records findings with supporting evidence, and proposes a verdict. You can then review the work that Genie did, correct findings, and close the investigation with a final verdict. On alerts, Create investigation replaces Triage with Genie. See Investigations.",
     "category": "Platform Overview",
     "tags": []
   },
@@ -1462,6 +1720,18 @@
     "first_seen": "2026-12-03",
     "summary": "For a two-input join in the Lakeflow Designer Join operator, set Right column prefix under Advanced options to replace the default right_ prefix on conflicting column names from the right input. See Join.",
     "category": "Data Engineering",
+    "tags": []
+  },
+  {
+    "id": "d0510205ba6bd1d8",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Lakewatch streaming detection rules",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#lakewatch-streaming-detection-rules",
+    "published": "2026-11-24",
+    "first_seen": "2026-12-10",
+    "summary": "Lakewatch now supports streaming detection rules, which evaluate each new row of a source table as it arrives and create a signal for every row that matches a SQL predicate. Use them for low-latency signature, indicator of compromise (IOC), and atomic-signal detections. Lakewatch manages the compute, so you don't select a SQL warehouse or a schedule. See Streaming detection rules.",
+    "category": "Data Warehousing",
     "tags": []
   },
   {
@@ -7776,289 +8046,6 @@
     "first_seen": "2026-10-01",
     "summary": "You can now set a pipeline's run-as identity to an account group, in addition to a user or a service principal. Pipeline updates run with the group's permissions, so a team can own an automated pipeline without tying it to one person's account. See Set the run-as identity to a group.On this page\n- Run Lakeflow pipelines as a groupPrivacy NoticeÂ·Terms of UseÂ·Modern Slavery StatementÂ·California PrivacyÂ·Your Privacy ChoicesÂ Â© Databricks 2026. All rights reserved. Apache, Apache Spark, Spark and the Spark logo are trademarks of the Apache Software Foundation.</",
     "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "ae0435475eeac5d3",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "NEAREST BY Join: Scaling Vector Search in Databricks Runtime",
-    "url": "https://www.databricks.com/blog/nearest-join-scaling-vector-search-databricks-runtime",
-    "published": "2026-10-05",
-    "first_seen": "2026-10-06",
-    "summary": "How Databricks built batch vector search as a native SQL join: NEAREST BY syntax, Photon GEMM kernels, and an IVF Vector Index built on Liquid Clustered Delta tables.",
-    "category": "Artificial Intelligence",
-    "tags": [
-      "Engineering",
-      "AI Engineering",
-      "Data Engineering"
-    ]
-  },
-  {
-    "id": "a8c0638d220ffccd",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Unlocking Data Portability: Preventing Catalog Lock-in with REGISTER and UNREGISTER APIs",
-    "url": "https://www.databricks.com/blog/unlocking-data-portability-preventing-catalog-lock-register-and-unregister-apis",
-    "published": "2026-10-05",
-    "first_seen": "2026-10-06",
-    "summary": "As organizations emb",
-    "category": "Governance",
-    "tags": [
-      "Platform",
-      "Product"
-    ]
-  },
-  {
-    "id": "8518910180a48e70",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "How Genie Ontology powers product development at Databricks",
-    "url": "https://www.databricks.com/blog/how-genie-ontology-powers-product-development-databricks",
-    "published": "2026-10-05",
-    "first_seen": "2026-10-06",
-    "summary": "Gene",
-    "category": "Platform Overview",
-    "tags": [
-      "All",
-      "Data Strategy",
-      "Best Practices"
-    ]
-  },
-  {
-    "id": "182ecb4cf625306c",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/dqx",
-    "title": "databrickslabs/dqx: studio-v0.1.0-rc.4",
-    "url": "https://github.com/databrickslabs/dqx/releases/tag/studio-v0.1.0-rc.4",
-    "published": "2026-10-05",
-    "first_seen": "2026-10-06",
-    "summary": "DQX Studio 0.1.0 RC 4 built from main b645540 with Marketplace assets",
-    "category": "Governance",
-    "tags": [
-      "databrickslabs/dqx"
-    ]
-  },
-  {
-    "id": "0b4be8f79418d853",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Use multiple triggers for Lakeflow Jobs (Beta)",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#use-multiple-triggers-for-lakeflow-jobs-beta",
-    "published": "2026-10-05",
-    "first_seen": "2026-10-06",
-    "summary": "Lakeflow Jobs can now use up to five triggers. You can combine trigger types, add multiple triggers of the same type, and pause each trigger independently. See Add multiple triggers to a job.",
-    "category": "Data Engineering",
-    "tags": []
-  },
-  {
-    "id": "48c0b59bacea3785",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Genie Code scheduled tasks are now available by default for workspaces with the compliance security profile enabled",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#genie-code-scheduled-tasks-are-now-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
-    "published": "2026-10-05",
-    "first_seen": "2026-10-06",
-    "summary": "Genie Code scheduled tasks are now available by default for workspaces with the compliance security profile enabled.\n\nSee Genie Code scheduled tasks.",
-    "category": "AI Assistant",
-    "tags": []
-  },
-  {
-    "id": "025b0edfc7e78f80",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Agent Bricks documentation for code-first agent development",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#agent-bricks-documentation-for-code-first-agent-development",
-    "published": "2026-10-05",
-    "first_seen": "2026-10-06",
-    "summary": "The Agent Bricks documentation now centers on building, deploying, and running custom agents in code. See Develop agents on Databricks:\n\n- Agent compute stack: New pages describe how a deployed agent's framework or harness, agent server, and agent runtime fit together. See Deploy agents on Databricks.\n\n- DurableAgentServer and Agent Runtime: DurableAgentServer serves agents through the invocation API, with synchronous, streaming, and background runs, persistent run state, and crash recovery. Agent Runtime runs it on Databricks Apps. See Agent Server and Agent Runtime.\n\n- Querying agents: The query guide is organized by agent server, starting with the invocation API. See Query agents deployed on Databricks.\n\n- Legacy offerings: Offerings that are no longer recommended for new agents, including the MLflow AgentServer, LongRunningAgentServer, and agents deployed to Model Serving, are now in a Legacy section that maps each one to its replacement. See Legacy agent offerings.",
-    "category": "Application Development",
-    "tags": []
-  },
-  {
-    "id": "24ece739db39672b",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "ai_parse_document now extracts chart data as JSON",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#ai",
-    "published": "2026-10-05",
-    "first_seen": "2026-10-08",
-    "summary": "ai_parse_document now extracts chart values as structured JSON and describes their series, legends, and axes. Search and agents can use these values in answers. See ai_parse_document function.",
-    "category": "Artificial Intelligence",
-    "tags": []
-  },
-  {
-    "id": "d5c9596ed7605b54",
-    "source": "github_release",
-    "source_label": "GitHub · delta-io/delta",
-    "title": "delta-io/delta: Delta Lake 4.4.1",
-    "url": "https://github.com/delta-io/delta/releases/tag/v4.4.1",
-    "published": "2026-10-05",
-    "first_seen": "2026-12-08",
-    "summary": "We are pleased to announce the release of Delta Lake 4.4.1, a patch release on top of Delta Lake 4.4.0. This release improves maintenance safety for catalog-managed tables and fixes snapshot construction for tables that use coordinated commits.\n\nBug Fixes\n\n- [Spark] Safer maintenance for catalog-managed tables: Delta extends existing safeguards on catalog-managed tables to prevent dangerous data and metadata cleanup operations. Automatic maintenance operations are skipped so writes can complete successfully without failure.\n\n- [Spark] S3A Fast Listing: Fixed an issue that could produce incorrect snapshots. Users can enable fast listing with delta.enableFastS3AListFrom again.\n\nDelta Spark\n\nDelta Spark 4.4.1 is built for Apache Spark 4.2.0, Apache Spark 4.1.0, and Apache Spark 4.0.1. As with Apache Spark, Maven artifacts are published for Scala 2.13.\n\n- Maven artifacts for Spark 4.2.0:\n\n- delta-spark_4.2_2.13\n\n- delta-connect-client_4.2_2.13\n\n- delta-connect-common_4.2_2.13\n\n- delta-connect-server_4.2_2.13\n\n- Maven artifacts for Spark 4.1.0:\n\n- delta-spark_4.1_2.13\n\n- delta-connect-client_4.1_2.13\n\n- delta-connect-common_4.1_2.13\n\n- delta-connect-server_4.1_2.13\n\n- Maven artifacts for Spark 4.0.1:\n\n- delta-spark_4.0_2.13\n\n- delta-connect-client_4.0_2.13\n\n- delta-connect-common_4.0_2.13\n\n- delta-connect-server_4.0_2.13\n\n- Backward-compatibility artifacts without a Spark version in the name default to Spark 4.2.0:\n\n- delta-spark_2.13\n\n- delta-connect-client_2.13\n\n- delta-connect-common_2.13\n\n- delta-connect-server_2.13\n\n- Other Maven artifacts:\n\n- delta-contribs_2.13\n\n- delta-storage\n\n- delta-storage-s3-dynamodb\n\n- Python artifact:\n\n- delta-spark\n\nThe fixes and behavior changes in this release are:…",
-    "category": "Data Engineering",
-    "tags": [
-      "delta-io/delta"
-    ]
-  },
-  {
-    "id": "a35ecd50094e8ee9",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Custom trace views in the MLflow trace explorer are now generally available",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#custom-trace-views-in-the-mlflow-trace-explorer-are-now-generally-available",
-    "published": "2026-10-03",
-    "first_seen": "2026-11-16",
-    "summary": "Custom trace views in the Databricks MLflow trace explorer are now generally available. Describe the layout you want in plain language, and Genie generates a reusable view that surfaces the trace fields, metrics, and feedback controls most relevant to your review workflow. See Build a custom trace view.",
-    "category": "Artificial Intelligence",
-    "tags": []
-  },
-  {
-    "id": "4d35a34035eccb5e",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "In Capital Markets, the Buy Side Runs on NAV. Finance Protects the Fee.",
-    "url": "https://www.databricks.com/blog/capital-markets-buy-side-runs-nav-finance-protects-fee",
-    "published": "2026-10-02",
-    "first_seen": "2026-10-02",
-    "summary": "[What the blog will cover and what’s in it for readers, 160 characters max]",
-    "category": "Platform Overview",
-    "tags": [
-      "Industries",
-      "Financial Services"
-    ]
-  },
-  {
-    "id": "cfb7986dd65fa6b8",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "How to choose your first Genie Agents for maximum impact",
-    "url": "https://www.databricks.com/blog/how-choose-your-first-genie-agents-maximum-impact",
-    "published": "2026-10-02",
-    "first_seen": "2026-10-02",
-    "summary": "With",
-    "category": "Business Intelligence",
-    "tags": [
-      "All",
-      "Data Strategy",
-      "Best Practices"
-    ]
-  },
-  {
-    "id": "baf7e7666686595e",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Real-Time Retail Intelligence: Building E-Commerce Recommendations with Lakebase and AI Search on Databricks",
-    "url": "https://www.databricks.com/blog/real-time-retail-intelligence-building-e-commerce-recommendations-lakebase-and-ai-search",
-    "published": "2026-10-02",
-    "first_seen": "2026-10-02",
-    "summary": "Learn how to architect a production-grade recommendation and ranking system on Databricks — from real-time clickstream ingestion with Zerobus, to multi-stage ML scoring with Model Serving, to sub-50ms personalized responses powered by Lakebase and AI Search.",
-    "category": "Database",
-    "tags": [
-      "Industries",
-      "Retail & Consumer Goods"
-    ]
-  },
-  {
-    "id": "25b46e989d06e8b4",
-    "source": "github_release",
-    "source_label": "GitHub · databricks/databricks-sdk-py",
-    "title": "databricks/databricks-sdk-py: v0.146.0",
-    "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.146.0",
-    "published": "2026-10-02",
-    "first_seen": "2026-10-02",
-    "summary": "## Release v0.146.0 (2026-10-02)\n\n### API Changes\n\n* Add `environment` field for `databricks.sdk.service.sandbox.SandboxSpec`.\n\n* Add `table_foreign_delta_deltasharing` enum value for `databricks.sdk.service.catalog.SecurableKind`.\n\n* [Breaking] Change `environment_variables_key` field for `databricks.sdk.service.jobs.JobEnvironmentVariables` to be required.\n\n* Change `environment_variables_key` field for `databricks.sdk.service.jobs.JobEnvironmentVariables` to be required.",
-    "category": "Application Development",
-    "tags": [
-      "databricks/databricks-sdk-py"
-    ]
-  },
-  {
-    "id": "17d3d1b0bf0d8ab5",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/dqx",
-    "title": "databrickslabs/dqx: studio-v0.1.0-rc.3",
-    "url": "https://github.com/databrickslabs/dqx/releases/tag/studio-v0.1.0-rc.3",
-    "published": "2026-10-02",
-    "first_seen": "2026-10-02",
-    "summary": "DQX Studio 0.1.0 RC 3 rebuilt from main afffc72",
-    "category": "Governance",
-    "tags": [
-      "databrickslabs/dqx"
-    ]
-  },
-  {
-    "id": "f92f3ca0aaec511a",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "OpenJev (Qwen3.5 4B) is now available on Unity Gateway",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#openjev-qwen35-4b-is-now-available-on-unity-gateway",
-    "published": "2026-10-02",
-    "first_seen": "2026-10-02",
-    "summary": "OpenJev (Qwen3.5 4B) is available as a pay-per-token model service. Use the TypeSafe System One API to evaluate yes or no, choice, and scoring questions and get structured answers and probabilities. See model availability by region.\n\nCustomers are responsible for ensuring their compliance with applicable model terms.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "a563a95459ee20d3",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "JDBC Unity Catalog connections are now generally available",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#jdbc-unity-catalog-connections-are-now-generally-available",
-    "published": "2026-10-02",
-    "first_seen": "2026-10-02",
-    "summary": "JDBC Unity Catalog connections are now generally available on serverless compute, Databricks Runtime 19 and above, and SQL warehouses 2025.40 and above, including support for SSL certificates. OAuth M2M authentication remains in Beta. See JDBC connection.",
-    "category": "Data Warehousing",
-    "tags": []
-  },
-  {
-    "id": "8719c94f02dcd478",
-    "source": "github_release",
-    "source_label": "GitHub · mlflow/mlflow",
-    "title": "mlflow/mlflow: ts/typesafe/v0.4.0",
-    "url": "https://github.com/mlflow/mlflow/releases/tag/ts%2Ftypesafe%2Fv0.4.0",
-    "published": "2026-10-02",
-    "first_seen": "2026-10-03",
-    "summary": "MLflow TypeSafe SDK 0.4.0",
-    "category": "Artificial Intelligence",
-    "tags": [
-      "mlflow/mlflow"
-    ]
-  },
-  {
-    "id": "2b9d5db98b1678a0",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Standard ai_extract now delivers higher-quality extraction",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#standard-ai",
-    "published": "2026-10-02",
-    "first_seen": "2026-10-03",
-    "summary": "The standard (default) mode for ai_extract now uses a new model checkpoint that is 2.3x faster while improving overall quality at no additional cost. See the ai_extract documentation.",
-    "category": "Artificial Intelligence",
-    "tags": []
-  },
-  {
-    "id": "07dac5ed10e8990e",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Google Gemini 2.5 Pro is retired",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#google-gemini-25-pro-is-retired",
-    "published": "2026-10-02",
-    "first_seen": "2026-10-06",
-    "summary": "Google Gemini 2.5 Pro is no longer available. The recommended replacement models are Gemini 3.1 Pro or Gemini 3.5 Flash. See Deprecated and retired models for migration guidance.",
-    "category": "Artificial Intelligence",
-    "tags": []
-  },
-  {
-    "id": "5d5a2f77223c0ee9",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Google Gemini 2.5 Flash is retired",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#google-gemini-25-flash-is-retired",
-    "published": "2026-10-02",
-    "first_seen": "2026-10-06",
-    "summary": "Google Gemini 2.5 Flash is no longer available. The recommended replacement models are Gemini 3.1 Pro or Gemini 3.5 Flash. See Deprecated and retired models for migration guidance.",
-    "category": "Artificial Intelligence",
     "tags": []
   }
 ]
