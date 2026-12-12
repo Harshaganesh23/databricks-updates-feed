@@ -1,5 +1,19 @@
 [
   {
+    "id": "04fdf86109f972e7",
+    "source": "github_release",
+    "source_label": "GitHub · delta-io/delta",
+    "title": "delta-io/delta: Delta Lake 4.5.0",
+    "url": "https://github.com/delta-io/delta/releases/tag/v4.5.0",
+    "published": "2026-12-12",
+    "first_seen": "2026-12-12",
+    "summary": "We are excited to announce the release of Delta Lake 4.5.0. This release adds Apache Spark 4.3.0 support, introduces native Amazon S3 conditional writes for multi-driver concurrent commits, and upgrades Delta UniForm and Delta Sharing.\n\nHighlights\n\n- [Spark] Apache Spark 4.3.0 support (and Spark 4.0 removal): Delta Spark, Delta Connect, and Delta Sharing now support Apache Spark 4.3.0 alongside Spark 4.2.0 and Spark 4.1.0. Support for Spark 4.0 has been removed.\n\n- [Spark] Native S3 conditional writes: Delta Spark can now use Amazon S3 conditional writes (put-if-absent) to safely coordinate concurrent commits across multiple drivers without requiring DynamoDB. Requires a Hadoop 3.4.2+ runtime with matching hadoop-aws (such as Spark 4.2+).\n\n- [UniForm] Apache Iceberg 1.12.0 support: Delta UniForm upgrades its Iceberg integration to Apache Iceberg 1.12.0.\n\n- [Sharing] Delta Sharing client 1.5.0: Delta Sharing upgrades to client 1.5.0 and adds versionless Change Data Feed (CDF) support in Delta format responses.\n\nDelta Spark\n\nDelta Spark 4.5.0 is built for Apache Spark 4.3.0, Apache Spark 4.2.0, and Apache Spark 4.1.0. As with Apache Spark, Maven artifacts are published for Scala 2.13.\n\n- Maven artifacts for Spark 4.3.0:\n\n- delta-spark_4.3_2.13\n\n- delta-connect-client_4.3_2.13\n\n- delta-connect-common_4.3_2.13\n\n- delta-connect-server_4.3_2.13\n\n- Maven artifacts for Spark 4.2.0:\n\n- delta-spark_4.2_2.13\n\n- delta-connect-client_4.2_2.13\n\n- delta-connect-common_4.2_2.13\n\n- delta-connect-server_4.2_2.13\n\n- Maven artifacts for Spark 4.1.0:\n\n- delta-spark_4.1_2.13\n\n- delta-connect-client_4.1_2.13\n\n- delta-connect-common_4.1_2.13\n\n- delta-connect-server_4.1_2.13\n\n- Backward-compatibility artifacts without a Spark version in the name default to Spark 4.3.0:\n\n- delta-spark_2.13…",
+    "category": "Data Engineering",
+    "tags": [
+      "delta-io/delta"
+    ]
+  },
+  {
     "id": "b17017743642ab22",
     "source": "github_release",
     "source_label": "GitHub · mlflow/mlflow",
@@ -12,6 +26,102 @@
     "tags": [
       "mlflow/mlflow"
     ]
+  },
+  {
+    "id": "abf85b9d9b4db20c",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "How Traackr built AI-native creator marketing on Databricks",
+    "url": "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
+    "published": "2026-12-11",
+    "first_seen": "2026-12-12",
+    "summary": "See how Traackr rebuilt its data and AI foundation on Databricks to power Abigail, its AI creator marketing strategist.",
+    "category": "Platform Overview",
+    "tags": [
+      "Industries",
+      "Technology",
+      "Partners",
+      "Customers"
+    ]
+  },
+  {
+    "id": "cc0938cb37ac4e01",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Bosch and Databricks: Shaping the intelligent manufacturing value chain",
+    "url": "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
+    "published": "2026-12-11",
+    "first_seen": "2026-12-12",
+    "summary": "A partnership combining Bosch’s Manufacturing Co-Intelligence® semantic layer and digital twins with Databricks’ governed Data + AI Platform.",
+    "category": "Platform Overview",
+    "tags": [
+      "Industries",
+      "Manufacturing"
+    ]
+  },
+  {
+    "id": "195c84f719c2ba68",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Instructed-Retriever-2: frontier-quality search across enterprise data",
+    "url": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
+    "published": "2026-12-11",
+    "first_seen": "2026-12-12",
+    "summary": "Meet Instructed-Retriever-2: one search model for workspace assets, documents and enterprise apps, with frontier-quality retrieval up to 2x faster.",
+    "category": "Platform Overview",
+    "tags": [
+      "Platform",
+      "Product",
+      "AI Research"
+    ]
+  },
+  {
+    "id": "db5efce59d740a6e",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Genie Code tasks in Lakeflow Jobs are now available by default for workspaces with the compliance security profile enabled",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-code-tasks-in-lakeflow-jobs-are-now-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+    "published": "2026-12-11",
+    "first_seen": "2026-12-12",
+    "summary": "Genie Code tasks in Lakeflow Jobs are now available by default for workspaces with the compliance security profile enabled.\n\nSee Genie Code task for jobs.",
+    "category": "AI Assistant",
+    "tags": []
+  },
+  {
+    "id": "b63b91e84877f76b",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Serverless Private Git is now generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#serverless-private-git-is-now-generally-available",
+    "published": "2026-12-11",
+    "first_seen": "2026-12-12",
+    "summary": "Serverless Private Git is now generally available. It connects Git folders to a private Git server using serverless compute and private connectivity, so you don't need to run a Git proxy cluster. Serverless Private Git is off by default. A workspace admin must turn it on, and workspaces that turned it on during the preview keep that choice. See Configure Databricks Serverless Private Git.",
+    "category": "Application Development",
+    "tags": []
+  },
+  {
+    "id": "6e6ab56b9fcac880",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Send Lakewatch alerts to Slack",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#send-lakewatch-alerts-to-slack",
+    "published": "2026-12-11",
+    "first_seen": "2026-12-12",
+    "summary": "Lakewatch can now post alerts and system errors to a Slack channel through a workspace notification destination. In Lakewatch Settings > Alerts, set Alert destination to Databricks notification destination, and then choose a Slack or Genie app for Slack notification destination. Lakewatch posts at most one message for each new alert. See Slack.",
+    "category": "Platform Overview",
+    "tags": []
+  },
+  {
+    "id": "0e91c514fb59f517",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Set parameters for Lakewatch Content library rules",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#set-parameters-for-lakewatch-content-library-rules",
+    "published": "2026-12-11",
+    "first_seen": "2026-12-12",
+    "summary": "You can now set parameters, such as a table or a threshold, when you install a Lakewatch Content library rule. A Content library rule's SQL is now read-only. To edit it, clone the rule as a custom rule. See Set parameter values.",
+    "category": "Platform Overview",
+    "tags": []
   },
   {
     "id": "ff713eef564d3dac",
@@ -194,6 +304,18 @@
     "tags": []
   },
   {
+    "id": "bef10fd0a270a0c3",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Get notifications for feature materialization jobs",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#get-notifications-for-feature-materialization-jobs",
+    "published": "2026-12-10",
+    "first_seen": "2026-12-12",
+    "summary": "You can now get notified by email or through workspace notification destinations when a feature materialization job fails, succeeds, or runs longer than a duration you set. See Configure notifications for materialization jobs.",
+    "category": "Platform Overview",
+    "tags": []
+  },
+  {
     "id": "081fdcacc1d3ef32",
     "source": "databricks_blog",
     "source_label": "Databricks Blog",
@@ -329,6 +451,18 @@
     "first_seen": "2026-12-11",
     "summary": "You can now manage Python dependencies with base environments in notebooks and jobs on classic compute using standard access mode and Databricks Runtime 19 or above. See Manage dependencies using environments.",
     "category": "Application Development",
+    "tags": []
+  },
+  {
+    "id": "21ef8bcc1c1c988c",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Limit Genie Search to specific users and groups",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#limit-genie-search-to-specific-users-and-groups",
+    "published": "2026-12-09",
+    "first_seen": "2026-12-12",
+    "summary": "By default, all account users can use Genie Search. Account admins can now limit access to specific users and groups, for example, to pilot Genie Search with one team. Users still see only documents and tickets they can already open in the source.",
+    "category": "Platform Overview",
     "tags": []
   },
   {
@@ -2193,6 +2327,18 @@
     "tags": []
   },
   {
+    "id": "2da161be43e422a6",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Supervisor Agent code execution requires approval",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#supervisor-agent-code-execution-requires-approval",
+    "published": "2026-11-20",
+    "first_seen": "2026-12-12",
+    "summary": "Supervisor Agent now requires approval for sandbox code execution by default to help protect against prompt-injection driven writes. Update custom clients, including background workflows, to handle approval requests.",
+    "category": "Application Development",
+    "tags": []
+  },
+  {
     "id": "85941d8cfdca2267",
     "source": "release_notes",
     "source_label": "Release Notes",
@@ -2853,6 +2999,20 @@
     "summary": "Data Classification now reduces ongoing scan costs for catalogs with tables that are frequently dropped and recreated or tables that exist only briefly.\n\nThis change is automatic and requires no configuration. See How recreated and temporary tables are scanned.",
     "category": "Governance",
     "tags": []
+  },
+  {
+    "id": "a0e29dbff11ad102",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/geobrix",
+    "title": "databrickslabs/geobrix: GeoBrix v0.5.2",
+    "url": "https://github.com/databrickslabs/geobrix/releases/tag/v0.5.2",
+    "published": "2026-11-17",
+    "first_seen": "2026-12-12",
+    "summary": "GeoBrix v0.5.2\n\nGeoBrix 0.5.2 brings LiDAR and photogrammetry to the library: a lidar_gbx LAS/LAZ reader and writer, point-cloud DSM / CHM surface functions, an exif_gbx image-telemetry reader, raster and distributed H3 viewshed pipelines, and a new model-backed gbx.models package whose first capability is GeoSAM GPU object segmentation. It also ships a new end-to-end Wireless Coverage example (LiDAR → surfaces → H3 → tower siting) in both notebook and Lakeflow-pipeline flavors, preserves ESRI/OGC CRS authority end-to-end, and brings the light tier's ZSTD compression to parity with heavy. Full change list: Release Notes → What's new in v0.5.2.\n\nHighlights\n\n- LiDAR point clouds — lidar_gbx reader and writer. A Spark DataSource reads LAS/LAZ into a DataFrame (metadata one-row-per-file or points one-row-per-point, with classFilter / returnFilter / decimate / dimensions options), and the matching writer outputs sharded .laz (one per partition, optional singleFile / merge). Lightweight and Serverless-safe; full-density (decimate=1) reads don't stall. See LiDAR Reader · LiDAR Writer.\n\n- Point-cloud surface modelling — DSM / CHM / isobands. gbx_rst_binpoints (plus the streaming _agg and the bounded rx.bin_points_tiled helper) bins x/y/z points into a Float32 DSM; gbx_rst_chm warps a DSM onto a DEM and subtracts for a Canopy Height Model; gbx_rst_isoband reclassifies a band into one WKB polygon per contiguous patch. Both tiers. See Raster Functions.…",
+    "category": "Application Development",
+    "tags": [
+      "databrickslabs/geobrix"
+    ]
   },
   {
     "id": "ea83950bc17561ab",
@@ -7892,180 +8052,6 @@
     "tags": [
       "Platform",
       "Partners"
-    ]
-  },
-  {
-    "id": "0e90885fa681a1e0",
-    "source": "github_release",
-    "source_label": "GitHub · databricks/databricks-sdk-py",
-    "title": "databricks/databricks-sdk-py: v0.149.0",
-    "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.149.0",
-    "published": "2026-10-08",
-    "first_seen": "2026-10-08",
-    "summary": "## Release v0.149.0 (2026-10-08)\n\n### API Changes\n\n* Add `databricks.sdk.service.agentkit` package.\n\n* Add [w.agent_kit](https://databricks-sdk-py.readthedocs.io/en/latest/workspace/agentkit/agent_kit.html) workspace-level service.\n\n* Add `create_identity_visibility_filter()`, `delete_identity_visibility_filter()`, `get_identity_visibility_filter()` and `list_identity_visibility_filters()` methods for [a.account_iam_v2](https://databricks-sdk-py.readthedocs.io/en/latest/account/iamv2/account_iam_v2.html) account-level service.\n\n* Add `endpoint_route` field for `databricks.sdk.service.catalog.ModelProviderServiceConfigModelTargetConfig`.\n\n* Add `notifications` field for `databricks.sdk.service.ml.MaterializedFeature`.\n\n* Add `shuffle_partitions` field for `databricks.sdk.service.ml.StreamingMode`.\n\n* Add `parent_path` field for `databricks.sdk.service.pipelines.ClonePipelineRequest`.\n\n* Add `parent_path` field for `databricks.sdk.service.pipelines.CreatePipeline`.\n\n* Add `parent_path` field for `databricks.sdk.service.pipelines.EditPipeline`.\n\n* Add `parent_path` field for `databricks.sdk.service.pipelines.PipelineSpec`.\n\n* Add `custom_template_format` field for `databricks.sdk.service.sql.AlertV2`.\n\n* Add `statement_timeout` field for `databricks.sdk.service.sql.CreateWarehouseRequest`.\n\n* Add `statement_timeout` field for `databricks.sdk.service.sql.EditWarehouseRequest`.\n\n* Add `statement_timeout` field for `databricks.sdk.service.sql.EndpointInfo`.\n\n* Add `statement_timeout` field for `databricks.sdk.service.sql.GetWarehouseResponse`.\n\n* [Breaking] Remove `databricks.sdk.service.mason` package.\n\n* [Breaking] Remove [w.mason](https://databricks-sdk-py.readthedocs.io/en/latest/workspace/mason/mason.html) workspace-level service.",
-    "category": "Application Development",
-    "tags": [
-      "databricks/databricks-sdk-py"
-    ]
-  },
-  {
-    "id": "2d1aa5a888cd2434",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "The Discover page and domains are now GA",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#the-discover-page-and-domains-are-now-ga",
-    "published": "2026-10-08",
-    "first_seen": "2026-10-08",
-    "summary": "The Discover page and domains are now generally available. Discover is a curated browsing experience that helps users find assets across Databricks without requiring deep knowledge of catalog hierarchies. Use domains and subdomains to organize assets such as tables, dashboards, notebooks, and Genie Agents by business area, highlight key assets with custom curation, and explore AI-recommended assets.",
-    "category": "Business Intelligence",
-    "tags": []
-  },
-  {
-    "id": "714c79df7b98ebfd",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Introducing Funke: Native HL7v2 Parsing on Databricks",
-    "url": "https://www.databricks.com/blog/introducing-funke-native-hl7v2-parsing-databricks",
-    "published": "2026-10-08",
-    "first_seen": "2026-10-09",
-    "summary": "The HL7v2 problem i",
-    "category": "Platform Overview",
-    "tags": [
-      "Industries",
-      "Healthcare & Life Sciences"
-    ]
-  },
-  {
-    "id": "d953dbc7e61c0c7c",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Lakebase and Agentic SDLC: Branching Databases for Coding Agents",
-    "url": "https://www.databricks.com/blog/lakebase-and-agentic-sdlc-branching-databases-coding-agents",
-    "published": "2026-10-08",
-    "first_seen": "2026-10-09",
-    "summary": "Learn how Lakebase database branching powers the agentic SDLC, giving coding agents isolated databases for parallel development, testing, and CI/CD.",
-    "category": "Database",
-    "tags": [
-      "Platform",
-      "Lakebase",
-      "Product"
-    ]
-  },
-  {
-    "id": "20268ddf9c0fe5ec",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Biomedical Imaging's Real Bottleneck Is the Data, Not the Model",
-    "url": "https://www.databricks.com/blog/biomedical-imagings-real-bottleneck-data-not-model",
-    "published": "2026-10-08",
-    "first_seen": "2026-10-09",
-    "summary": "In medical imaging and across R&D, the bottleneck is the data, not the model. A data-first case for governing, querying, and linking imaging before chasing AI.",
-    "category": "Platform Overview",
-    "tags": [
-      "Platform",
-      "Solutions",
-      "Engineering",
-      "Open Source",
-      "Industries",
-      "Healthcare & Life Sciences",
-      "Data Strategy",
-      "Best Practices"
-    ]
-  },
-  {
-    "id": "4ef67c426724308a",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Load terabytes of data in minutes into Lakebase Postgres",
-    "url": "https://www.databricks.com/blog/load-terabytes-data-minutes-lakebase-postgres",
-    "published": "2026-10-08",
-    "first_seen": "2026-10-09",
-    "summary": "Operational database",
-    "category": "Database",
-    "tags": [
-      "Lakebase",
-      "Database"
-    ]
-  },
-  {
-    "id": "711a541969b0301e",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Productboard connector is available in Beta",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#productboard-connector-is-available-in-beta",
-    "published": "2026-10-08",
-    "first_seen": "2026-10-14",
-    "summary": "The managed Productboard connector is now available in Lakeflow Connect in Beta. Workspace admins can control access to this feature from the Previews page.\n\nUse the connector to ingest product hierarchy, roadmap, objectives, customer feedback notes, and workspace member data from Productboard into Databricks. The connector uses Server-to-Server OAuth authentication and supports incremental ingestion for notes, UI-based pipeline authoring, Declarative Automation Bundles, and API-based pipeline authoring.",
-    "category": "Application Development",
-    "tags": []
-  },
-  {
-    "id": "687599c6b3eb696e",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Azure DevOps connector is available in Beta",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#azure-devops-connector-is-available-in-beta",
-    "published": "2026-10-08",
-    "first_seen": "2026-10-22",
-    "summary": "The managed Azure DevOps connector is now available in Beta in Databricks Lakeflow Connect.\n\nUse the connector to ingest project, repository, work item, build, release, and identity data from Azure DevOps into Databricks. The connector authenticates with a Microsoft Entra service principal and supports incremental ingestion of commits.",
-    "category": "Data Engineering",
-    "tags": []
-  },
-  {
-    "id": "b9bad5ef7a031f6d",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Now GA: Building permission-aware Databricks Apps with on-behalf-of-user authorization",
-    "url": "https://www.databricks.com/blog/now-ga-building-permission-aware-databricks-apps-behalf-user-authorization",
-    "published": "2026-10-07",
-    "first_seen": "2026-10-07",
-    "summary": "Data",
-    "category": "Governance",
-    "tags": [
-      "Databricks Apps",
-      "Best Practices"
-    ]
-  },
-  {
-    "id": "e01271a955927457",
-    "source": "github_release",
-    "source_label": "GitHub · mlflow/mlflow",
-    "title": "mlflow/mlflow: MLflow 3.17.0",
-    "url": "https://github.com/mlflow/mlflow/releases/tag/v3.17.0",
-    "published": "2026-10-07",
-    "first_seen": "2026-10-07",
-    "summary": "MLflow 3.17.0 includes several major features and improvements.\n\nMajor New Features\n\n- Jev Decisions Across Evaluation, Gateway, and Tracing: Use TypeSafe models in built-in scorers and custom judges with typed Boolean or categorical feedback. (#26100, @B-Step62)\n\n- Fine-Grained Permissions for Shared Resources: Control access to contained resource types, including runs, traces, and versions, with wildcard grants and explicit DENY. (#26157, @rrrkharse)\n\n- Faster Analytics for Large Trace Datasets: Reduce SQL analytics query overhead with opt-in daily summaries and raw-query fallback. (#25991, @HumairAK)\n\n- Clearer Evaluation Results: Associate aggregate logged-model evaluation metrics with the managed dataset that produced them. (#25927, @joshuawong-db)\n\n- Assistant Improvements for Shared Servers: Keep saved conversations scoped to the signed-in user and reset the active session when accounts change. (#26009, @kriscon-db)\n\nDatabase upgrade: SQL-backed servers require a coordinated schema upgrade with all writers stopped and a restorable backup, even when daily rollups remain disabled. Run mlflow db upgrade <database-url> before restarting all replicas on the new MLflow version. Mixed-version rolling upgrades are not supported. Follow the database upgrade instructions.\n\nOther Assorted Features & Improvements:\n\n- [Tracing / UI] Add rich rendering for TypeSafe System One traces (#26276, @B-Step62)\n\n- [Build] Show issue-triage progress in a GitHub issue comment (#26454, @copilot-swe-agent)\n\n- [Docs / Evaluation] Allow custom base_url for direct TypeSafe judges (#26445, @B-Step62)\n\n- [Docs / Gateway] Allow custom typesafe_api_base for TypeSafe Gateway endpoints (#26442, @B-Step62)…",
-    "category": "Artificial Intelligence",
-    "tags": [
-      "mlflow/mlflow"
-    ]
-  },
-  {
-    "id": "8586334739b6384c",
-    "source": "github_release",
-    "source_label": "GitHub · databricks/databricks-sdk-py",
-    "title": "databricks/databricks-sdk-py: v0.148.0",
-    "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.148.0",
-    "published": "2026-10-07",
-    "first_seen": "2026-10-07",
-    "summary": "## Release v0.148.0 (2026-10-07)\n\n### API Changes\n\n* Add `health_check` field for `databricks.sdk.service.apps.AppDeployment`.",
-    "category": "Application Development",
-    "tags": [
-      "databricks/databricks-sdk-py"
-    ]
-  },
-  {
-    "id": "ad35097cea2734e7",
-    "source": "github_release",
-    "source_label": "GitHub · databricks/cli",
-    "title": "databricks/cli: v1.20.0",
-    "url": "https://github.com/databricks/cli/releases/tag/v1.20.0",
-    "published": "2026-10-07",
-    "first_seen": "2026-10-07",
-    "summary": "Release v1.20.0\n\nNotable Changes\n\n- Remove the Terraform deployment engine. bundle.engine: terraform and DATABRICKS_BUNDLE_ENGINE=terraform now error, and a failed migration of existing Terraform state is reported as an error instead of falling back to Terraform. To keep deploying with Terraform, use Databricks CLI v1.19.x. (#6888, #6889)\n\nCLI\n\n- databricks aitools install now supports Kiro, installing Databricks agent skills into its skills directory. (#6908)\n\n- Fixed databricks api corrupting integers larger than 2^53 (such as job and pipeline ids) — request bodies and responses now preserve them exactly. (#6884)\n\n- Added --auth-mode and --set <plugin>.<resourceKey>.authMode=obo|sp|both to databricks apps init so AppKit resources can be accessed on behalf of the user, by the service principal, or both. The default stays service principal. (#6886)\n\n- databricks apps init now requires a value for every field a service principal resource binding references, prompting for missing values in an interactive terminal and otherwise failing with the --set key to use, instead of creating a project with unset variables. (#6903)\n\n- Add databricks apps init --package-manager <npm|pnpm> to select the package manager for Node.js templates. Infer the default quietly from template lockfiles and AppKit version, check prerequisites before creating files, and preserve template formatting and pnpm version pins. (#6902)\n\n- Select npm or pnpm from packageManager declarations and lockfiles for apps validate and project validation during apps deploy. (#6892)\n\n- Fix auth docker host reporting the credential helper as configured when its executable is missing from PATH. (#6880)\n\n- Warn when the CLI binary was built more than 6 months ago and recommend updating. (#6898)\n\nAI Runtime…",
-    "category": "Application Development",
-    "tags": [
-      "databricks/cli"
     ]
   }
 ]
