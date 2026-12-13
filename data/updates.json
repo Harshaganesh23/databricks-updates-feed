@@ -14,6 +14,20 @@
     ]
   },
   {
+    "id": "8b20ad7bb0160780",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/ontobricks",
+    "title": "databrickslabs/ontobricks: v0.9.5",
+    "url": "https://github.com/databrickslabs/ontobricks/releases/tag/v0.9.5",
+    "published": "2026-12-12",
+    "first_seen": "2026-12-13",
+    "summary": "OntoBricks — Release Notes V0.9.5\n\nRelease window: December 2026\n\nType: Patch release (v0.9.4 → v0.9.5)\n\nTest status: uv run --frozen pytest -q -m \"not scenario\": 9920 passed, 337 skipped, 8 deselected.\n\nThis release is a patch on v0.9.4. It hardens the app on Lakebase Autoscaling\n\n(synced tables, bare branch names, a clear error when the app role cannot use the\n\ngraph schema, resilient global-config reads while compute wakes), stops the Cohort\n\nBuilder from taking the app down, prevents TaskManager cleanup from crashing\n\nunder bursts of active tasks, fixes Graph Chat for users with non-ASCII display\n\nnames, closes several smaller gaps in deploy, Unity Catalog metadata and\n\nExplorer search, and hardens dependencies (filelock>=4.3.0) and internal code\n\nquality. No registry schema migration and no breaking MCP tool names.\n\nHighlights\n\n- Cohort Builder can no longer OOM-kill the app — editing rules fired three live\n\ncounters per edit, and each request loaded a private, uncapped copy of the whole\n\ngraph, so a burst of edits exhausted memory. Previews now share one single-flight\n\ntriple cache, run behind a concurrency gate, and fail closed when the graph size is\n\nunknown. The designer makes one counters call per edit and aborts the stale one.\n\n(#323)\n\n- Lakebase synced tables work on Autoscaling — they were registered through the\n\nlegacy /api/2.0/database endpoints, which answer \"Database instance is not found\"\n\nfor a project. Autoscaling projects now use /api/2.0/postgres/synced_tables;\n\nLakebase Provisioned keeps the exact previous behaviour.\n\n(#316)\n\n- Bare Lakebase branch names resolve against the project — Settings → Graph DB\n\npre-fills the branch from LAKEBASE_BRANCH (for example production) next to a full…",
+    "category": "Governance",
+    "tags": [
+      "databrickslabs/ontobricks"
+    ]
+  },
+  {
     "id": "b17017743642ab22",
     "source": "github_release",
     "source_label": "GitHub · mlflow/mlflow",
@@ -121,6 +135,18 @@
     "first_seen": "2026-12-12",
     "summary": "You can now set parameters, such as a table or a threshold, when you install a Lakewatch Content library rule. A Content library rule's SQL is now read-only. To edit it, clone the rule as a custom rule. See Set parameter values.",
     "category": "Platform Overview",
+    "tags": []
+  },
+  {
+    "id": "8d0b3d259fa4ba89",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "OpenAI GPT-6.3 Astra is now available on Unity Gateway",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#openai-gpt-63-astra-is-now-available-on-unity-gateway",
+    "published": "2026-12-11",
+    "first_seen": "2026-12-13",
+    "summary": "OpenAI GPT-6.3 Astra is now available on Unity Gateway. You can access this model using Foundation Model APIs.\n\nThe model supports text and image inputs, function calling, reasoning, and priority pay-per-token.\n\nCustomers are responsible for ensuring their compliance with applicable terms.",
+    "category": "Governance",
     "tags": []
   },
   {
@@ -8022,36 +8048,5 @@
     "summary": "You can now access Amazon Bedrock Mantle models through Unity Gateway model provider services, with Unity Catalog permissions, rate limits, budgets, and inference tables. See Model providers external to Databricks.",
     "category": "Governance",
     "tags": []
-  },
-  {
-    "id": "d3e16e5779e8539f",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Announcing Workday Data Connect federation in Unity Catalog",
-    "url": "https://www.databricks.com/blog/announcing-workday-data-connect-federation-unity-catalog",
-    "published": "2026-10-08",
-    "first_seen": "2026-10-08",
-    "summary": "Workday Data Connect federation is now in Beta on Databricks. Query Workday HR and finance data in place. Govern access through Unity Catalog, and join HR and finance data with the rest of your enterprise data.",
-    "category": "Governance",
-    "tags": [
-      "Platform",
-      "Partners",
-      "Unity Catalog"
-    ]
-  },
-  {
-    "id": "4e5d15a89e0bf337",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "How to build governed enterprise apps on Databricks with Replit and Lakebase",
-    "url": "https://www.databricks.com/blog/how-build-governed-enterprise-apps-databricks-replit-and-lakebase",
-    "published": "2026-10-08",
-    "first_seen": "2026-10-08",
-    "summary": "The combination of R",
-    "category": "Database",
-    "tags": [
-      "Platform",
-      "Partners"
-    ]
   }
 ]
