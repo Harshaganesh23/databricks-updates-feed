@@ -1,5 +1,22 @@
 [
   {
+    "id": "7828fec8b3aa63b1",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Placer.ai goes real-time with Databricks",
+    "url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
+    "published": "2026-12-13",
+    "first_seen": "2026-12-14",
+    "summary": "See how Placer.ai serves real-time analytics from governed Unity Catalog tables with Lakehouse//RT, getting about 5-6x faster responses at lower serving cost.",
+    "category": "Governance",
+    "tags": [
+      "Platform",
+      "Customers",
+      "Lakehouse",
+      "Data Warehousing"
+    ]
+  },
+  {
     "id": "04fdf86109f972e7",
     "source": "github_release",
     "source_label": "GitHub · delta-io/delta",
@@ -8036,17 +8053,5 @@
       "Company",
       "Customers"
     ]
-  },
-  {
-    "id": "8673b6df0377dd7a",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Unity Gateway supports Amazon Bedrock Mantle",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#unity-gateway-supports-amazon-bedrock-mantle",
-    "published": "2026-10-09",
-    "first_seen": "2026-10-12",
-    "summary": "You can now access Amazon Bedrock Mantle models through Unity Gateway model provider services, with Unity Catalog permissions, rate limits, budgets, and inference tables. See Model providers external to Databricks.",
-    "category": "Governance",
-    "tags": []
   }
 ]
