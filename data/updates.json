@@ -48,6 +48,18 @@
     "tags": []
   },
   {
+    "id": "860a803aa6c1fbbc",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Search optimization is now generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#search-optimization-is-now-generally-available",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-16",
+    "summary": "Search optimization speeds up search_substring, search_word, contains, LIKE, and ILIKE on Unity Catalog managed tables on Databricks Runtime 19 and above. CREATE SEARCH INDEX and the search and isearch functions are deprecated. See Search optimization for Unity Catalog managed tables.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
     "id": "a1d4fd85d0e2f508",
     "source": "databricks_blog",
     "source_label": "Databricks Blog",
@@ -98,6 +110,98 @@
     "first_seen": "2026-12-16",
     "summary": "Lakehouse Real-Time (Lakehouse//RT) is now in Public Preview. Lakehouse//RT is a serverless SQL warehouse type built for low-latency, high-concurrency workloads, delivering sub-second SQL read queries against Unity Catalog tables. Use it to serve analytical data to applications, run operational analytics, and power dashboards for hundreds to thousands of concurrent users. Workspace admins can control access with the Lakehouse RT toggle on the Previews page. See Lakehouse Real-Time.",
     "category": "Business Intelligence",
+    "tags": []
+  },
+  {
+    "id": "c9b84ed429afd1e0",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Introducing Unity Ontology: the open, governed context layer for enterprise AI",
+    "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+    "published": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "summary": "Unity Ontology, the evolution of Genie Ontology, gives every AI agent one open, governed model of your business, learned from all of your data.",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "Platform",
+      "Announcements"
+    ]
+  },
+  {
+    "id": "18bdce8acf2d476b",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Introducing Ontology Manager: The control plane for your enterprise ontology",
+    "url": "https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology",
+    "published": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "summary": "Ontology Manager is now Generally Available, letting you build, explore and continuously improve your enterprise ontology.",
+    "category": "Platform Overview",
+    "tags": [
+      "Platform",
+      "Announcements"
+    ]
+  },
+  {
+    "id": "1ad96ee8e1248f25",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/impulse",
+    "title": "databrickslabs/impulse: v0.14.0",
+    "url": "https://github.com/databrickslabs/impulse/releases/tag/v0.14.0",
+    "published": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "summary": "What's Changed\n\n- test(e2e): add fleet tests on the benchmark dataset by @tombonfert in #163\n\n- fix(e2e): skip the e2e workflow for runs triggered by Dependabot by @tombonfert in #168\n\n- chore(deps-dev): bump @tailwindcss/typography from 0.5.19 to 0.5.20 in /docs/impulse by @dependabot[bot] in #164\n\n- fix(benchmark): wait for idle Python workers before each cluster scenario by @tombonfert in #169\n\n- feat(query-engine): compose pushdown rules so comparisons of resampled channels run in Spark by @tombonfert in #161\n\n- Feature/mdf data sources by @jonathanb-db in #69\n\n- chore(docs): upgrade Docusaurus to 3.10.2, build the docs in CI and add missing API pages by @tombonfert in #170\n\n- refactor(query-engine): declare an explicit link contract for pushdown rules and decode results per shape by @tombonfert in #174\n\n- fix(docs): render NumPy docstrings completely in the API reference by @tombonfert in #176\n\n- test(benchmark): add channel aliases and unit conversion to the benchmark dataset and e2e tests by @tombonfert in #178\n\n- refactor(query-engine): move the pushdown rules into optimizer/rules by @tombonfert in #181\n\n- chore(deps-dev): bump autoprefixer from 10.4.24 to 10.7.1 in /docs/impulse by @dependabot[bot] in #172\n\n- chore(deps): bump the react group across 1 directory with 2 updates by @dependabot[bot] in #175\n\n- fix(benchmark): gate memory regressions only above a 0.25 GiB noise allowance by @tombonfert in #183\n\n- chore(deps): ignore TypeScript major updates for the docs in Dependabot by @tombonfert in #184\n\n- chore(deps): fix the css-what and websocket-driver security alerts in the docs by @tombonfert in #185\n\n- ci: skip lint, unit and e2e tests for changes that touch only docs/ by @tombonfert in #189…",
+    "category": "Platform Overview",
+    "tags": [
+      "databrickslabs/impulse"
+    ]
+  },
+  {
+    "id": "6f1f981e75a0ca75",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Pages are now available by default for workspaces with the compliance security profile enabled",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#pages-are-now-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+    "published": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "summary": "Pages are now available by default for workspaces with the compliance security profile enabled. This applies to workspaces with no compliance standard selected or with the HIPAA, PCI-DSS, C5, TISAX, or HITRUST compliance standard selected. Workspaces with any other compliance standard can't use Pages.\n\nPages are governed definitions of business concepts, such as critical terms, entities, and acronyms, organized by domain on the Discover page. Genie One prioritizes Page definitions over context it infers automatically and cites the Page in its answers.\n\nSee Pages.",
+    "category": "Business Intelligence",
+    "tags": []
+  },
+  {
+    "id": "df21336ef7133b4a",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Ontology Manager is generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ontology-manager-is-generally-available",
+    "published": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "summary": "Ontology Manager is generally available. Use the Ontology tab on the Discover page to explore your organization's Unity Ontology by domain, build domains and Pages directly or with Genie Code, track how Genie conversations use each domain, and review suggested improvements.",
+    "category": "AI Assistant",
+    "tags": []
+  },
+  {
+    "id": "a06e1479bbdd6ace",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Ingest Anthropic audit activities, chats, and messages into Lakewatch (Beta)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ingest-anthropic-audit-activities-chats-and-messages-into-lakewatch-beta",
+    "published": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "summary": "You can now use the Anthropic connector to ingest audit activities, chats, and messages from the Anthropic Compliance API into Lakewatch. See Anthropic.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "b7eb6cb428b7d65d",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Immutable deployments for Declarative Automation Bundles are now in Public Preview",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#immutable-deployments-for-declarative-automation-bundles-are-now-in-public-preview",
+    "published": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "summary": "Set workspace.sync_mode to immutable to deploy bundle files to a read-only snapshot. A deployment can't change the files of a job run that is in progress. See Immutable deployments.",
+    "category": "Application Development",
     "tags": []
   },
   {
@@ -7938,117 +8042,5 @@
     "tags": [
       "databricks/cli"
     ]
-  },
-  {
-    "id": "1d6311685fc67d02",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/dqx",
-    "title": "databrickslabs/dqx: studio-v0.1.0",
-    "url": "https://github.com/databrickslabs/dqx/releases/tag/studio-v0.1.0",
-    "published": "2026-10-14",
-    "first_seen": "2026-10-14",
-    "summary": "DQX Studio 0.1.0",
-    "category": "Governance",
-    "tags": [
-      "databrickslabs/dqx"
-    ]
-  },
-  {
-    "id": "44c7eb822981b712",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Unlock powerful insights and forecasts with Predictive AI Functions",
-    "url": "https://www.databricks.com/blog/unlock-powerful-insights-and-forecasts-predictive-ai-functions",
-    "published": "2026-10-14",
-    "first_seen": "2026-10-15",
-    "summary": "Predictive AI Functions bring high-quality ML predictions — forecasting, anomaly detection, top drivers, and value/class prediction to dashboards, Genie, and SQL",
-    "category": "Business Intelligence",
-    "tags": [
-      "Platform",
-      "Product"
-    ]
-  },
-  {
-    "id": "b3a0405976db6881",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "How FactSet cut model training and deployment from days to hours with Databricks AI Runtime",
-    "url": "https://www.databricks.com/blog/how-factset-cut-model-training-and-deployment-days-hours-databricks-ai-runtime",
-    "published": "2026-10-14",
-    "first_seen": "2026-10-15",
-    "summary": "Fact",
-    "category": "Platform Overview",
-    "tags": [
-      "Company",
-      "Customers"
-    ]
-  },
-  {
-    "id": "7db4ea8a8ec5cc6c",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Power real-time applications and agents with Document Intelligence",
-    "url": "https://www.databricks.com/blog/power-real-time-applications-and-agents-document-intelligence",
-    "published": "2026-10-14",
-    "first_seen": "2026-10-15",
-    "summary": "Parse, classify, and extract information from documents as they arrive, so your applications and agents can extract insights, route work, and make more accurate business decisions immediately.",
-    "category": "Artificial Intelligence",
-    "tags": [
-      "Platform",
-      "Product",
-      "Research"
-    ]
-  },
-  {
-    "id": "1c3ae698f334bbdf",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Reducing Qwen training time by 6x on AI Runtime",
-    "url": "https://www.databricks.com/blog/reducing-qwen-training-time-6x-ai-runtime",
-    "published": "2026-10-14",
-    "first_seen": "2026-10-15",
-    "summary": "High GPU utilization does not always translate into high GPU performance. This blog post shows two common performance issues encountered when training LLMs at scale. Even when GPU utilization is high, missing GPU kernels and excessive waste in the input pipeline can make your training slower. This blog post shows examples of these issues, how to diagnose them with AI runtime, and fix them.",
-    "category": "Artificial Intelligence",
-    "tags": [
-      "Engineering",
-      "AI Engineering",
-      "Data Science and ML"
-    ]
-  },
-  {
-    "id": "c0b6ee36a3107c8d",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Transactions support both managed Delta Lake and Apache Iceberg tables",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#transactions-support-both-managed-delta-lake-and-apache-iceberg-tables",
-    "published": "2026-10-14",
-    "first_seen": "2026-10-20",
-    "summary": "Transactions are generally available for both Unity Catalog managed Delta Lake tables and Unity Catalog managed Apache Iceberg tables. Group multiple SQL statements across one or more managed Delta Lake or managed Apache Iceberg tables into a single atomic transaction using BEGIN ATOMIC ... END; or BEGIN TRANSACTION; ... COMMIT; syntax. Transactions require catalog commits enabled on participating tables.\n\nSee Transactions.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "36550e506bf54584",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Data Classification API is now generally available",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#data-classification-api-is-now-generally-available",
-    "published": "2026-10-14",
-    "first_seen": "2026-10-20",
-    "summary": "The Data Classification API and its Terraform resource are now generally available. Auto-tagging configuration (auto_tag_configs) remains in Public Preview. See the API reference.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "c84697cb4ace4733",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Genie agentic capabilities are now processed in India",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#genie-agentic-capabilities-are-now-processed-in-india",
-    "published": "2026-10-14",
-    "first_seen": "2026-10-27",
-    "summary": "Genie Code agentic capabilities, Genie Agents Agent mode, and chat in Genie One now process data within India for workspaces in India regions, without cross-Geo processing. For where each AI assistive feature processes data, see Databricks Designated Services.",
-    "category": "AI Assistant",
-    "tags": []
   }
 ]
