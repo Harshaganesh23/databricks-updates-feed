@@ -60,6 +60,115 @@
     "tags": []
   },
   {
+    "id": "a581b72cd0e058e9",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "How Databricks runs 700+ software factories on Omnigent",
+    "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "summary": "How engineering teams run software factories on Omnigent with orchestration tools, automations, workflows, Kanban boards, and cross-harness memory.",
+    "category": "Data Engineering",
+    "tags": [
+      "Platform",
+      "Announcements"
+    ]
+  },
+  {
+    "id": "631c83c2b33f209a",
+    "source": "github_release",
+    "source_label": "GitHub · mlflow/mlflow",
+    "title": "mlflow/mlflow: MLflow 3.18.2",
+    "url": "https://github.com/mlflow/mlflow/releases/tag/v3.18.2",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "summary": "3.18.2 (2026-12-16)\n\nMLflow 3.18.2 is a patch release that fixes gateway judge and Spark UDF environment archive issues.\n\nBug fixes:\n\n- [Evaluation / Gateway] Fix gateway:/ judges with an explicit base_url failing when the tracking URI is a non-HTTP backend (#28919, @B-Step62)\n\n- [Scoring] Fix spark_udf environment archive extraction when symlink targets contain .. (#28625, @joshuawong-db)",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "mlflow/mlflow"
+    ]
+  },
+  {
+    "id": "ab0f48e824b6a5d6",
+    "source": "github_release",
+    "source_label": "GitHub · mlflow/mlflow",
+    "title": "mlflow/mlflow: MLflow 3.13.1",
+    "url": "https://github.com/mlflow/mlflow/releases/tag/v3.13.1",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "summary": "MLflow 3.13.1 is a patch release that includes bug fixes for Databricks runtime version parsing in spark_udf.\n\nBug fixes:\n\n- [Scoring] Fix mlflow.pyfunc.spark_udf raising InvalidVersion on Databricks Serverless {major}.x runtime image strings (#28931, @joshuawong-db)\n\n- [Scoring] Handle uncut {major}.x minor versions in DatabricksRuntimeVersion.parse (#28932, @joshuawong-db)\n\nSmall bug fixes and documentation updates:\n\n#28945, #28946, @joshuawong-db",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "mlflow/mlflow"
+    ]
+  },
+  {
+    "id": "aca983e79ce0973d",
+    "source": "github_release",
+    "source_label": "GitHub · databricks/databricks-sdk-py",
+    "title": "databricks/databricks-sdk-py: v0.178.0",
+    "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.178.0",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "summary": "## Release v0.178.0 (2026-12-17)\n\n### API Changes\n\n* Add `rollback()` method for [w.apps](https://databricks-sdk-py.readthedocs.io/en/latest/workspace/apps/apps.html) workspace-level service.\n\n* Add `warnings` field for `databricks.sdk.service.aisearch.Endpoint`.\n\n* Add `source` field for `databricks.sdk.service.bundledeployments.Version`.\n\n* Add `overrides` field for `databricks.sdk.service.jobs.TriggerConfiguration`.\n\n* Add `refresh_cutoff_offset` field for `databricks.sdk.service.ml.SawtoothWindow`.\n\n* Add `cross_workspace_policy` field for `databricks.sdk.service.settings.AccountNetworkPolicy`.\n\n* [Breaking] Remove `release_notes` and `revision` fields for `databricks.sdk.service.lakewatch.ContentLibraryRule`.\n\n### Bug Fixes\n\n* Concurrent first calls to a data-plane method, such as `w.serving_endpoints_data_plane.query(...)`, now share one control-plane lookup of the endpoint instead of each sending their own. Failures are not cached: if the lookup fails, the next waiting call looks the endpoint up again. A call that waits more than 5 minutes for a lookup sends its own.",
+    "category": "Application Development",
+    "tags": [
+      "databricks/databricks-sdk-py"
+    ]
+  },
+  {
+    "id": "d69bd81398499ebd",
+    "source": "github_release",
+    "source_label": "GitHub · databricks/cli",
+    "title": "databricks/cli: v1.32.0",
+    "url": "https://github.com/databricks/cli/releases/tag/v1.32.0",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "summary": "Notable Changes\n\n- Reject resource keys containing * (bundle destroy, bundle deployment unbind and bundle summary only warn); such resources can't be referenced or have permissions. Renaming a deployed resource recreates it; to keep it, unbind it, rename the key and bind it again. (#8601)\n\nCLI\n\n- The usage telemetry of the automatic installation of Databricks AI tools now records the skills release a machine was on, the release it ended on, and the release the run checked against. (#8876)\n\n- aitools automatic updates now check for new skills releases at most once every 24 hours instead of once per CLI version. (#8692)\n\n- databricks aitools install run from the home directory no longer offers or accepts the project scope, which would have used the same directory as the global scope, and update, uninstall, list, and version no longer treat a global installation there as also a project one. (#8606)\n\n- databricks aitools install now suggests --path <dir> when it finds no coding agent, for environments without one. (#8729)\n\n- databricks aitools version and databricks aitools update --check now report a Databricks plugin installed with the agent's own CLI, such as claude plugin install, instead of saying that nothing is installed. (#8706)…",
+    "category": "Application Development",
+    "tags": [
+      "databricks/cli"
+    ]
+  },
+  {
+    "id": "7783b6917f44d8e8",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/dqx",
+    "title": "databrickslabs/dqx: v0.18.0",
+    "url": "https://github.com/databrickslabs/dqx/releases/tag/v0.18.0",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "summary": "DQX Core\n\n- Added fuzzy matching checks (#1735). The row-level is_similar_to check compares values with a literal or another column, and the dataset-level has_fuzzy_match check looks for a sufficiently similar value in reference columns. Matching methods based on vector_cosine_similarity or vector_l2_distance require Databricks Runtime 18.1 or later.\n\n- Added row-level checks on array elements (#1699). Add [*] to the column argument (e.g. users[*].events[*].payload.event_date) to check every element of an array, at any nesting depth, without flattening the data. A row fails if any element fails, and the message shows how many values failed, with the first 10 distinct ones.\n\n- Added Unity Catalog metadata to AI-assisted rule generation (#1572). When generate_dq_rules_ai_assisted is given a Unity Catalog table, the prompt now includes its table and column comments and tags, upstream column lineage and external lineage.\n\n- Added latency checks generated from ODCS slaProperties (#1802). A latency SLA becomes an is_data_fresh check per row by default, or a whole-table freshness check with the new sla_checks_mode=\"full_table\" argument of generate_rules_from_contract.…",
+    "category": "Governance",
+    "tags": [
+      "databrickslabs/dqx"
+    ]
+  },
+  {
+    "id": "3a7f16c08edd139d",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "The deprecated all-apis scope is no longer offered in the UI",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#the-deprecated-all-apis-scope-is-no-longer-offered-in-the-ui",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "summary": "The UI no longer offers the all-apis scope for personal access tokens, OAuth secrets, or app connections. Select specific scopes, or auto-scope tokens. Existing all-apis credentials keep working, and the APIs still accept it. See Auto-scoping for personal access tokens.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "132b70cfbbefa0b3",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Request-level cost tracking (Beta)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#request-level-cost-tracking-beta",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "summary": "Use system.ai_gateway.cost to analyze request-level spend through Unity Gateway, including charges for Databricks-hosted models and estimated external model spend. Join costs with usage records and traces to investigate spend by model, user, or coding agent session. See Unity Gateway cost system table.",
+    "category": "Artificial Intelligence",
+    "tags": []
+  },
+  {
     "id": "a1d4fd85d0e2f508",
     "source": "databricks_blog",
     "source_label": "Databricks Blog",
@@ -202,6 +311,71 @@
     "first_seen": "2026-12-16",
     "summary": "Set workspace.sync_mode to immutable to deploy bundle files to a read-only snapshot. A deployment can't change the files of a job run that is in progress. See Immutable deployments.",
     "category": "Application Development",
+    "tags": []
+  },
+  {
+    "id": "b82294779227f608",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
+    "url": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
+    "published": "2026-12-16",
+    "first_seen": "2026-12-17",
+    "summary": "Trigger Iterable campaigns 3½ minutes after a click with CustomerLake, Databricks' Agentic CDP. Stream events with Zerobus Ingest, no Kafka needed. Benchmarks inside.",
+    "category": "Application Development",
+    "tags": [
+      "Engineering",
+      "Marketing",
+      "Partners",
+      "Best Practices"
+    ]
+  },
+  {
+    "id": "ce0d56b62b7b4a2b",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "TypeSafe AI Jev 1.16.0 is now available on Unity Gateway",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#typesafe-ai-jev-1160-is-now-available-on-unity-gateway",
+    "published": "2026-12-16",
+    "first_seen": "2026-12-17",
+    "summary": "TypeSafe AI Jev 1.16.0 is now available on Unity Gateway. TypeSafe AI hosts it, and an account admin must enable the TypeSafe AI Models preview. TypeSafe's terms govern its use.",
+    "category": "Platform Overview",
+    "tags": []
+  },
+  {
+    "id": "7e9522f4d55c877b",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "ServiceNow notification destinations are generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#servicenow-notification-destinations-are-generally-available",
+    "published": "2026-12-16",
+    "first_seen": "2026-12-17",
+    "summary": "Send notifications, such as job run failures and SQL alerts, to a ServiceNow table. Databricks authenticates with OAuth 2.0 client credentials. See ServiceNow destination.",
+    "category": "Business Intelligence",
+    "tags": []
+  },
+  {
+    "id": "45a358e90236e7f6",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Lakewatch scheduled detection rule time limits follow the schedule",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-scheduled-detection-rule-time-limits-follow-the-schedule",
+    "published": "2026-12-16",
+    "first_seen": "2026-12-17",
+    "summary": "The time limit for each SQL statement in a Lakewatch scheduled detection rule now follows the rule's schedule interval, with a minimum of 10 minutes. For example, a rule that runs every hour can run its query for up to 1 hour. Previously, the limit was 10 minutes for every rule. See Execution time limits.",
+    "category": "Platform Overview",
+    "tags": []
+  },
+  {
+    "id": "44c1916b54d6407a",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Asana notification destinations are generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#asana-notification-destinations-are-generally-available",
+    "published": "2026-12-16",
+    "first_seen": "2026-12-17",
+    "summary": "Send notifications, such as job run failures and SQL alerts, to Asana. Each notification creates a task in an Asana project or triggers an Asana rule. See Asana destination.",
+    "category": "Business Intelligence",
     "tags": []
   },
   {
@@ -546,6 +720,18 @@
     "tags": []
   },
   {
+    "id": "5aab1f30c87d3f50",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Inbound Private Link for account-level resources is now generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#inbound-private-link-for-account-level-resources-is-now-generally-available",
+    "published": "2026-12-14",
+    "first_seen": "2026-12-17",
+    "summary": "Inbound Private Link for account-level resources is now generally available. Users in your private networks can reach the account console and account APIs without using the public internet. See Configure inbound Private Link for account-level resources.",
+    "category": "Security",
+    "tags": []
+  },
+  {
     "id": "7828fec8b3aa63b1",
     "source": "databricks_blog",
     "source_label": "Databricks Blog",
@@ -772,6 +958,42 @@
     "first_seen": "2026-12-15",
     "summary": "The ai_top_drivers function is now generally available in Databricks SQL and Databricks Runtime. Use it to find the dimension values that contribute most to a change in a metric between a control group and a test group. See ai_top_drivers function.",
     "category": "Data Warehousing",
+    "tags": []
+  },
+  {
+    "id": "1477c3188a387950",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "GPT-5 is retired",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#gpt-5-is-retired",
+    "published": "2026-12-11",
+    "first_seen": "2026-12-17",
+    "summary": "OpenAI GPT-5 is retired and no longer available. API calls to GPT-5 are not redirected. OpenAI GPT-6.1 Sol is the recommended replacement. See Legacy, deprecated, and retired models for migration guidance.",
+    "category": "Artificial Intelligence",
+    "tags": []
+  },
+  {
+    "id": "f9410ed2a552dcb0",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "GPT-5 nano is retired",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#gpt-5-nano-is-retired",
+    "published": "2026-12-11",
+    "first_seen": "2026-12-17",
+    "summary": "OpenAI GPT-5 nano is retired and no longer available. API calls to GPT-5 nano are not redirected. OpenAI GPT-6 Luna is the recommended replacement. See Legacy, deprecated, and retired models for migration guidance.",
+    "category": "Artificial Intelligence",
+    "tags": []
+  },
+  {
+    "id": "069bc0788951f439",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "GPT-5 mini is retired",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#gpt-5-mini-is-retired",
+    "published": "2026-12-11",
+    "first_seen": "2026-12-17",
+    "summary": "OpenAI GPT-5 mini is retired and no longer available. API calls to GPT-5 mini are not redirected. OpenAI GPT-6.1 Terra is the recommended replacement. See Legacy, deprecated, and retired models for migration guidance.",
+    "category": "Artificial Intelligence",
     "tags": []
   },
   {
@@ -1138,6 +1360,18 @@
     "first_seen": "2026-12-16",
     "summary": "Lakewatch can now ingest Netskope event and alert logs, including administrator audit logs, application activity, network traffic, and security alerts, through an API connector. See Netskope.",
     "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "92e72818fb4c46ca",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Git sidebar (Preview) is available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#git-sidebar-preview-is-available",
+    "published": "2026-12-09",
+    "first_seen": "2026-12-17",
+    "summary": "The Git sidebar (Preview) brings Git operations into the editor, alongside the notebooks and files youâre working on. Open a notebook or file in a Git folder and select Git in the editor sidebar to review changed files and diffs, choose files for a commit, create or switch branches, pull, and commit and push. The full Git dialog remains available.\n\nAs the Preview rolls out to your workspace, enable Git sidebar (Preview) under Settings > Developer > Experimental features, or select it from the sidebar introduction. You can turn it off in Settings. See Create and manage Git folders.",
+    "category": "Application Development",
     "tags": []
   },
   {
@@ -3328,6 +3562,18 @@
     "first_seen": "2026-11-25",
     "summary": "Moonshot AI Kimi K3.1 Pro Fast is now available on Unity Gateway. It serves the same model as Kimi K3.1 Pro on a separate endpoint, with native vision and reasoning for coding, knowledge work, and agentic tool use. It's available on pay-per-token endpoints in us-east-1.\n\nTo query the model and see supported regions, see Use foundation models.",
     "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "97dc37d8c263623b",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "DeepSeek V4.1 Flash is retired",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#deepseek-v41-flash-is-retired",
+    "published": "2026-11-19",
+    "first_seen": "2026-12-17",
+    "summary": "DeepSeek V4.1 Flash is retired and no longer available. DeepSeek V4.1 Flash (1017) is the recommended replacement. See Legacy, deprecated, and retired models for migration guidance.",
+    "category": "Platform Overview",
     "tags": []
   },
   {
@@ -7587,6 +7833,20 @@
     "tags": []
   },
   {
+    "id": "1d6311685fc67d02",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/dqx",
+    "title": "databrickslabs/dqx: studio-v0.1.0",
+    "url": "https://github.com/databrickslabs/dqx/releases/tag/studio-v0.1.0",
+    "published": "2026-10-20",
+    "first_seen": "2026-12-17",
+    "summary": "DQX Studio 0.1.0",
+    "category": "Governance",
+    "tags": [
+      "databrickslabs/dqx"
+    ]
+  },
+  {
     "id": "142d8e4400f2baac",
     "source": "release_notes",
     "source_label": "Release Notes",
@@ -7777,270 +8037,5 @@
     "summary": "The READ METADATA privilege now supports all compliance security profile standards supported by Databricks and is available by default for workspaces with the compliance security profile enabled.\n\nFor a full list of supported compliance standards, see Compliance security profile.",
     "category": "Security",
     "tags": []
-  },
-  {
-    "id": "e0bd1667988fab03",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Transactions are Generally Available, advancing warehousing on the Lakehouse",
-    "url": "https://www.databricks.com/blog/transactions-are-generally-available-advancing-warehousing-lakehouse",
-    "published": "2026-10-16",
-    "first_seen": "2026-10-17",
-    "summary": "Multi-statement transactions are now Generally Available on Delta Lake and Apache Iceberg, letting teams run scalable, governed, and performant warehouse workloads on Lakehouse",
-    "category": "Data Warehousing",
-    "tags": [
-      "Lakehouse"
-    ]
-  },
-  {
-    "id": "0e6dc34361a16667",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "TypeSafe AI Jev 1.14.0 is now available on Unity Gateway",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#typesafe-ai-jev-1140-is-now-available-on-unity-gateway",
-    "published": "2026-10-16",
-    "first_seen": "2026-10-17",
-    "summary": "TypeSafe AI Jev 1.14.0 is now available on Unity Gateway. TypeSafe AI hosts it, and an account admin must enable the Externally-hosted TypeSafe AI Models preview. TypeSafe's terms govern its use.",
-    "category": "Platform Overview",
-    "tags": []
-  },
-  {
-    "id": "4ba4fb170fd7855e",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Delegate budget access with access control lists (ACLs)",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#delegate-budget-access-with-access-control-lists-acls",
-    "published": "2026-10-16",
-    "first_seen": "2026-10-20",
-    "summary": "Budgets now support access control lists (ACLs). Account and workspace admins can grant the Budget Manager or Budget Viewer role to users, groups, or Databricks service principals, delegating who can view and manage a budget. See Manage budget permissions.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "e0d1f6cdce633695",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/lakebridge",
-    "title": "databrickslabs/lakebridge: Release v0.15.2",
-    "url": "https://github.com/databrickslabs/lakebridge/releases/tag/v0.15.2",
-    "published": "2026-10-16",
-    "first_seen": "2026-11-22",
-    "summary": "Release v0.15.2\n\nProfilers\n\nTeradata\n\n- Simplified pdcr workload extraction (#2654)\n\nThe pdcr BI workload extract now groups by just QueryType and WorkloadBucket instead of thirteen dimensions, dropping the PDCRINFO.UserInfo join and the organizational/user/hourly breakdowns that the migration model doesn't need. This eliminates the join spool that could stall production runs on large repositories. Adds a new td_pdcr_bi_concurrency_extract tracking total BI queries and average BI query starts per minute over a 180-day window.\n\nReconcile\n\n- Fixed BigQuery timestamp fidelity (#2594)\n\nBigQuery TIMESTAMP and DATETIME columns are now formatted explicitly (FORMAT_TIMESTAMP/FORMAT_DATETIME) so their row hashes match Spark's, instead of relying on a plain CAST(... AS STRING) that emitted timezone offsets and different fractional-second precision. This clears false row/data/all mismatches on any correctly-migrated table containing those types. Also fixes false schema mismatches on multi-field STRUCTs, and adds warnings for width-lossy types (INT64, FLOAT64, DATETIME) that BigQuery cannot distinguish from narrower targets.\n\n- Extracted column transformations into a ColumnTransformer service (#2601)\n\nRefactors the reconcile query builders so column transforms are resolved by a dedicated ColumnTransformer service that holds both the source and target sides, replacing the inline per-type logic previously scattered across the builders. No change to query output — this is a structural change that gives cross-engine numeric rendering a place to live.\n\nFull Changelog: v0.15.1...v0.15.2\n\nFull Changelog: v0.15.1...v0.15.2",
-    "category": "Platform Overview",
-    "tags": [
-      "databrickslabs/lakebridge"
-    ]
-  },
-  {
-    "id": "22e0c664486bf1fc",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Sizing Lakebase Search: lessons from a real app and 4 million passages",
-    "url": "https://www.databricks.com/blog/sizing-lakebase-search-lessons-real-app-and-4-million-passages",
-    "published": "2026-10-15",
-    "first_seen": "2026-10-14",
-    "summary": "Slide Hub is an inte",
-    "category": "Database",
-    "tags": [
-      "Lakebase"
-    ]
-  },
-  {
-    "id": "f80f5fdd02d3df4d",
-    "source": "github_release",
-    "source_label": "GitHub · databricks/databricks-sdk-py",
-    "title": "databricks/databricks-sdk-py: v0.153.0",
-    "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.153.0",
-    "published": "2026-10-15",
-    "first_seen": "2026-10-15",
-    "summary": "## Release v0.153.0 (2026-10-15)\n\n### API Changes\n\n* Add `create_issue()`, `get_issue()`, `search_issues()` and `update_issue()` methods for [w.experiments](https://databricks-sdk-py.readthedocs.io/en/latest/workspace/ml/experiments.html) workspace-level service.\n\n* Add `reveal_role_password()` method for [w.postgres](https://databricks-sdk-py.readthedocs.io/en/latest/workspace/postgres/postgres.html) workspace-level service.\n\n* Add `attachment` field for `databricks.sdk.service.jobs.Subscription`.\n\n* Add `replication_config` field for `databricks.sdk.service.sharing.CreateShare`.\n\n* Add `replication_config` field for `databricks.sdk.service.sharing.ShareInfo`.\n\n* Add `realtime` enum value for `databricks.sdk.service.sql.CreateWarehouseRequestWarehouseType`.\n\n* Add `realtime` enum value for `databricks.sdk.service.sql.EditWarehouseRequestWarehouseType`.\n\n* Add `realtime` enum value for `databricks.sdk.service.sql.EndpointInfoWarehouseType`.\n\n* Add `realtime` enum value for `databricks.sdk.service.sql.GetWarehouseResponseWarehouseType`.\n\n* Add `realtime` enum value for `databricks.sdk.service.sql.WarehouseTypePairWarehouseType`.\n\n* [Breaking] Remove `effective_serverless_compute_id` field for `databricks.sdk.service.jobs.RunTask`.\n\n### Bug Fixes\n\n* Allow protobuf 7.x in the core SDK and sandbox extra to support current gRPC packages.",
-    "category": "Application Development",
-    "tags": [
-      "databricks/databricks-sdk-py"
-    ]
-  },
-  {
-    "id": "eb6210d05e81a8a7",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "How our AI Research team uses AI Runtime",
-    "url": "https://www.databricks.com/blog/how-our-ai-research-team-uses-ai-runtime",
-    "published": "2026-10-15",
-    "first_seen": "2026-10-16",
-    "summary": "At D",
-    "category": "Platform Overview",
-    "tags": [
-      "Engineering",
-      "Research"
-    ]
-  },
-  {
-    "id": "977f193b894971fc",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Reducing the noise: How Atlassian built an OCSF security lakehouse on Databricks",
-    "url": "https://www.databricks.com/blog/reducing-noise-how-atlassian-built-ocsf-security-lakehouse-databricks",
-    "published": "2026-10-15",
-    "first_seen": "2026-10-16",
-    "summary": "The challenge: Two",
-    "category": "Platform Overview",
-    "tags": [
-      "Cybersecurity",
-      "Customers",
-      "Security"
-    ]
-  },
-  {
-    "id": "bb9f2c631f3f6887",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Geospatial queries are up to 38X faster with Lakehouse//RT",
-    "url": "https://www.databricks.com/blog/geospatial-queries-are-38x-faster-lakehousert",
-    "published": "2026-10-15",
-    "first_seen": "2026-10-16",
-    "summary": "Spatial SQL and spatial joins are now supported in Lakehouse//RT and can run up to 38x faster than traditional data warehouses with ultra low latency at scale.",
-    "category": "Data Warehousing",
-    "tags": [
-      "Lakehouse"
-    ]
-  },
-  {
-    "id": "6ee8deb7ba064448",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "ADBC driver for Power BI is now generally available",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#adbc-driver-for-power-bi-is-now-generally-available",
-    "published": "2026-10-15",
-    "first_seen": "2026-10-16",
-    "summary": "The Arrow Database Connectivity (ADBC) driver for the Databricks connector for Power BI is now generally available. ADBC is the default driver for new connections in Power BI Desktop and the Power BI service. See Configure ADBC or ODBC driver for Power BI.",
-    "category": "Data Engineering",
-    "tags": []
-  },
-  {
-    "id": "88a7ece3cdd98638",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "MySQL integrated CDC pipeline is now generally available",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#mysql-integrated-cdc-pipeline-is-now-generally-available",
-    "published": "2026-10-15",
-    "first_seen": "2026-10-16",
-    "summary": "The integrated CDC pipeline for MySQL is now generally available. An integrated CDC pipeline ingests change data from MySQL into Databricks using a single pipeline, combining extraction and application into one pipeline update. Unlike the standard gateway-based architecture, an integrated CDC pipeline requires no separate ingestion gateway. See Create an integrated CDC pipeline for MySQL.",
-    "category": "Data Engineering",
-    "tags": []
-  },
-  {
-    "id": "e5da8065f293ed46",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Consumer access to query Unity Gateway services is generally available",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#consumer-access-to-query-unity-gateway-services-is-generally-available",
-    "published": "2026-10-15",
-    "first_seen": "2026-10-16",
-    "summary": "Users with the consumer access entitlement no longer need an account admin to enable the \"Consumer access to Unity Gateway\" preview to query the model services and model provider services shared with them, or to use Unity Gateway coding agent features. See Consumer access capabilities.\n\nThis change can increase model traffic from consumer access users, including traffic to external providers. To control this traffic, account admins can set budgets and rate limits, or disable direct model access, for consumer access users. See Manage budgets for Unity Gateway, Apply rate limits to model and MCP services, and Manage entitlements.",
-    "category": "Artificial Intelligence",
-    "tags": []
-  },
-  {
-    "id": "2ada10b0fa4200e4",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "The agentic code converter is generally available for SQL conversion",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#the-agentic-code-converter-is-generally-available-for-sql-conversion",
-    "published": "2026-10-15",
-    "first_seen": "2026-10-16",
-    "summary": "The agentic code converter is now generally available for the SQL target framework. Powered by Genie Code, it converts SQL from dialects such as T-SQL, Snowflake, Redshift, Oracle, BigQuery, and Teradata into Databricks SQL queries. You organize the work in a migration project, and the converter validates the output and fixes errors before writing the results to a workspace folder. After a conversion, you can continue chatting with Genie Code about the converted files to address action items or summarize the changes.\n\nSee Convert SQL with the agentic code converter.",
-    "category": "AI Assistant",
-    "tags": []
-  },
-  {
-    "id": "31741ef5470d82e9",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Stripe Data Pipeline now syncs real-time Stripe data to Lakebase Postgres",
-    "url": "https://www.databricks.com/blog/stripe-data-pipeline-now-syncs-real-time-stripe-data-lakebase-postgres",
-    "published": "2026-10-15",
-    "first_seen": "2026-10-17",
-    "summary": "Stripe Data Pipeline now syncs real-time payment and subscription data to Lakebase Postgres without APIs or webhooks to build. Power your app logic with live Stripe data.",
-    "category": "Database",
-    "tags": [
-      "Platform",
-      "Partners"
-    ]
-  },
-  {
-    "id": "1ae98c20d5c93ba1",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Redesigned MLflow Logs tab for AI Runtime runs",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#redesigned-mlflow-logs-tab-for-ai-runtime-runs",
-    "published": "2026-10-15",
-    "first_seen": "2026-10-20",
-    "summary": "The MLflow run page Logs tab for AI Runtime runs now supports searching and filtering logs by node, level, and time range, following a running workload as new output arrives, and downloading logs. For new runs, it replaces the log files previously stored on the run's Artifacts tab, which are deprecated. Logs are available for 60 days. Logs for existing runs remain on the Artifacts tab. See View logs in the MLflow Logs tab.",
-    "category": "Artificial Intelligence",
-    "tags": []
-  },
-  {
-    "id": "9365ed227d3b4877",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Data Classification adds 50 new classes and support for 16 more countries and regions",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#data-classification-adds-50-new-classes-and-support-for-16-more-countries-and-regions",
-    "published": "2026-10-15",
-    "first_seen": "2026-10-22",
-    "summary": "Data Classification now detects 50 new classes of sensitive data, along with new regional support for 16 countries and regions:\n\n- Payment card and financial data: Card security codes, card expiration dates, card track data, card PINs, SWIFT codes, and credit scores.\n\n- Personal and employee data: Gender, residency status, disability data, sexual data, street addresses, geographic coordinates, compensation, and employment status.\n\n- Software security secrets: Credentials and secrets used by software.\n\n- Regional identifiers: Added 35 new classes and expanded coverage in existing classes across 18 countries and regions, including China, Mexico, the UK, other European countries, and more. See the documentation for details.\n\nRegional tags are available in select regions. See Supported classification tags.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "429aa76448ebe398",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Genie Migrate is generally available for SQL conversion",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#genie-migrate-is-generally-available-for-sql-conversion",
-    "published": "2026-10-15",
-    "first_seen": "2026-10-28",
-    "summary": "Genie Migrate, formerly the agentic code converter, is now generally available for the SQL target framework. Powered by Genie Code, it converts SQL from dialects such as T-SQL, Snowflake, Redshift, Oracle, BigQuery, and Teradata into Databricks SQL queries. You organize the work in a migration project, and Genie Migrate validates the output and fixes errors before writing the results to a workspace folder. After a conversion, you can continue chatting with Genie Code about the converted files to address action items or summarize the changes.\n\nSee Convert SQL with Genie Migrate.",
-    "category": "AI Assistant",
-    "tags": []
-  },
-  {
-    "id": "f8442aa3efbae64f",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Workspace-level package repositories for Databricks Apps are generally available",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#workspace-level-package-repositories-for-databricks-apps-are-generally-available",
-    "published": "2026-10-14",
-    "first_seen": "2026-10-08",
-    "summary": "Workspace admins can now configure default Python and npm package repositories for Databricks Apps. Apps inherit the workspace configuration while still allowing app-level overrides.\n\nSee Configure default package repositories.",
-    "category": "Application Development",
-    "tags": []
-  },
-  {
-    "id": "e49a398e91e184fc",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Introducing Private Network Gateway",
-    "url": "https://www.databricks.com/blog/introducing-private-network-gateway",
-    "published": "2026-10-14",
-    "first_seen": "2026-10-14",
-    "summary": "Learn how Private Network Gateway gives one secure, easy connection to your entire network — replacing dozens of private endpoints with a single setup.",
-    "category": "Platform Overview",
-    "tags": [
-      "Platform",
-      "Security and Trust"
-    ]
-  },
-  {
-    "id": "41db9ef43a18fdab",
-    "source": "github_release",
-    "source_label": "GitHub · databricks/cli",
-    "title": "databricks/cli: v1.21.0",
-    "url": "https://github.com/databricks/cli/releases/tag/v1.21.0",
-    "published": "2026-10-14",
-    "first_seen": "2026-10-14",
-    "summary": "## Release v1.21.0\n\n### CLI\n\n* Support pipeline IDs in `pipelines history`. ([#6995](#6995))\n\n* Show a hint for previewing more rows in `pipelines show`. ([#6995](#6995))\n\n* `databricks environments setup-local` now uses the environment in `UV_PROJECT_ENVIRONMENT` when it is set, as `uv sync` does. ([#7026](#7026))\n\n* `databricks environments setup-local` now supports uv workspace members: it uses the shared `.venv` at the workspace root and writes the dependency constraints to the root `pyproject.toml`. ([#7018](#7018))\n\n### AI Runtime\n\n* Limit `databricks air run` submission preflight validation to one five-second attempt before continuing when the service is unavailable. ([#6994](#6994))\n\n### Bundles\n\n* Bundle file uploads now use the multipart `POST /api/2.0/workspace/import` endpoint instead of the deprecated `POST /api/2.0/workspace-files/import-file`, raising the per-workspace upload rate limit and improving deploy throughput under concurrency. ([#6149](#6149))\n\n* Diagnostic paths now quote map keys that are not identifiers, e.g. `resources.jobs['${var.env}_job']`. ([#6980](#6980))\n\n* No longer include `CLAUDE.md` in the bundle templates, now that Claude supports `AGENTS.md`. ([#7000](#7000))\n\n* Fix `bundle deployment bind` silently binding over a deployment state it could not read, which could take over a resource that was already managed by the bundle. ([#6331](#6331))\n\n* `databricks bundle deploy`, `databricks bundle sync` and `databricks sync` now retry file, library, state and metadata uploads that fail with a transient server error (5xx or 408), instead of failing. ([#7014](#7014))…",
-    "category": "Application Development",
-    "tags": [
-      "databricks/cli"
-    ]
   }
 ]
