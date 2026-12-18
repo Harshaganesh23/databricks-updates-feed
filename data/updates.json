@@ -24,6 +24,51 @@
     "tags": []
   },
   {
+    "id": "027d7df8ea48dcc0",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Using Lakebase to make Lakebase more reliable",
+    "url": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
+    "published": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "summary": "We built an AI software factory that investigates Lakebase availability issues and proposes fixes. Every hour, it finds availability dips in production telemetry, and agents automatically investigate their root causes.",
+    "category": "Database",
+    "tags": [
+      "Engineering",
+      "Lakebase",
+      "Databricks Apps"
+    ]
+  },
+  {
+    "id": "b20067c2a68ee113",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
+    "url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
+    "published": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "summary": "Search Optimization is now generally available on Databricks. It speeds up substring and word searches on text columns in Unity Catalog managed tables. Learn how it works and see it used in a log investigation example.",
+    "category": "Governance",
+    "tags": [
+      "Platform"
+    ]
+  },
+  {
+    "id": "8a33382c3f2eb3e4",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+    "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
+    "published": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "summary": "The Databricks Decisions API is generally available. Classify, score, and route requests at sub 100 ms latency and 10x lower cost than frontier LLMs.",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "Platform",
+      "Announcements"
+    ]
+  },
+  {
     "id": "da95dd0b9bfa1c0d",
     "source": "release_notes",
     "source_label": "Release Notes",
@@ -166,6 +211,143 @@
     "first_seen": "2026-12-17",
     "summary": "Use system.ai_gateway.cost to analyze request-level spend through Unity Gateway, including charges for Databricks-hosted models and estimated external model spend. Join costs with usage records and traces to investigate spend by model, user, or coding agent session. See Unity Gateway cost system table.",
     "category": "Artificial Intelligence",
+    "tags": []
+  },
+  {
+    "id": "d5f889b8315d4878",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
+    "url": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18",
+    "summary": "Every commit in Lakebase Postgres is confirmed by a Paxos quorum of safekeepers spread across three availability zones. Losing one node doesn't lose committed data, but the lost node still has to be replaced so the database doesn't stay one failure away from being unable to accept writes.",
+    "category": "Database",
+    "tags": [
+      "Engineering",
+      "Lakebase"
+    ]
+  },
+  {
+    "id": "2cccf021170af487",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
+    "url": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18",
+    "summary": "Explore collaboration with the development of OfficeQA, NVIDIA’s agent architecture and the accuracy gains Databricks reported when evaluating selected techniques in Genie.",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "Engineering",
+      "Data Streaming"
+    ]
+  },
+  {
+    "id": "fcaeef7ef081be09",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Context is an enterprise-wide project, not a departmental one",
+    "url": "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18",
+    "summary": "Matt Kixmoeller explains why enterprise AI needs a horizontal ontology, deep context, and governance to move from automating work to rethinking it.",
+    "category": "Platform Overview",
+    "tags": [
+      "Data Strategy",
+      "Executive Lens"
+    ]
+  },
+  {
+    "id": "74760a08125d1582",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "How we upgraded thousands of databases to MySQL 8.4 at Databricks",
+    "url": "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18",
+    "summary": "How Databricks upgraded its multi-cloud MySQL fleet to 8.4 with durable workflows, AI-assisted fixes, and validated reverse-replication failback.",
+    "category": "Platform Overview",
+    "tags": [
+      "Engineering",
+      "Open Source"
+    ]
+  },
+  {
+    "id": "3d37158506ecbbe6",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "AI for investment research, built on your own data",
+    "url": "https://www.databricks.com/blog/ai-investment-research-built-your-own-data",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18",
+    "summary": "Genie for Financial Services launches with the Investment Research Intelligence Genie Kit: governed answers for Heads of Research, CIOs and PMs from the firm's own holdings, estimates and ratings, plus the partner data they license.",
+    "category": "Platform Overview",
+    "tags": [
+      "Industries",
+      "Financial Services"
+    ]
+  },
+  {
+    "id": "6052b818eb6777b9",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "The Most Underestimated Dataset In Your Data Estate",
+    "url": "https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18",
+    "summary": "AI agent traces are a proprietary record of how work gets done. Learn why to retain, govern and analyze them like any other critical data asset.",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "Data Strategy"
+    ]
+  },
+  {
+    "id": "a8544b1865b6048d",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Ingest SentinelOne activity logs with Lakewatch (Beta)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ingest-sentinelone-activity-logs-with-lakewatch-beta",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18",
+    "summary": "You can now ingest SentinelOne management console activities into Lakewatch with an API connector. See SentinelOne activity logs.",
+    "category": "Data Engineering",
+    "tags": []
+  },
+  {
+    "id": "1753db6a92c0cd54",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Manage MCP connector access through Okta",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#manage-mcp-connector-access-through-okta",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18",
+    "summary": "You can now manage access to supported Model Context Protocol (MCP) connectors through Okta with enterprise-managed authorization. Users sign in with their work account in Genie One and Genie Code. See Admin-managed authentication.",
+    "category": "AI Assistant",
+    "tags": []
+  },
+  {
+    "id": "40826da72116c61f",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Improved Lakeflow Performance Observability is now on by default for workspaces with the compliance security profile enabled",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#improved-lakeflow-performance-observability-is-now-on-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18",
+    "summary": "Improved Lakeflow Performance Observability is now on by default for eligible workspaces with the compliance security profile enabled.\n\nSee View query performance metrics for serverless jobs.",
+    "category": "Security",
+    "tags": []
+  },
+  {
+    "id": "e53a041ea386833a",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Code execution in Genie One (GA)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#code-execution-in-genie-one-ga",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18",
+    "summary": "Genie One can now run Python in a secure, isolated sandbox to take on work that goes beyond SQL, such as more advanced analyses. Code runs on your behalf using your existing permissions, so Unity Catalog governance and data access controls continue to apply. See Code execution in Genie One.",
+    "category": "Business Intelligence",
     "tags": []
   },
   {
@@ -379,6 +561,18 @@
     "tags": []
   },
   {
+    "id": "051e419c4ee9ceff",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "External access to views through the Iceberg REST catalog is generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#external-access-to-views-through-the-iceberg-rest-catalog-is-generally-available",
+    "published": "2026-12-16",
+    "first_seen": "2026-12-18",
+    "summary": "You can use Apache Spark and other compatible engines to query Unity Catalog views over Iceberg-compatible tables in commercial regions. See External access to views.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
     "id": "82629037185c52fc",
     "source": "databricks_blog",
     "source_label": "Databricks Blog",
@@ -528,6 +722,18 @@
     "first_seen": "2026-12-16",
     "summary": "The system.ai_gateway.usage system table now records AI Functions usage, including who ran each function and request latency and failures. For ai_parse_document, it also records succeeded and failed page counts. See Track model usage.",
     "category": "Artificial Intelligence",
+    "tags": []
+  },
+  {
+    "id": "ad86de6e458ed21c",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Power BI task for jobs is generally available with incremental refresh",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#power-bi-task-for-jobs-is-generally-available-with-incremental-refresh",
+    "published": "2026-12-15",
+    "first_seen": "2026-12-18",
+    "summary": "The Power BI task in Databricks Jobs is generally available. The task type now supports incremental refresh for Import models. See Power BI task for jobs.",
+    "category": "Platform Overview",
     "tags": []
   },
   {
@@ -7830,212 +8036,6 @@
     "first_seen": "2026-10-20",
     "summary": "The managed Asana connector is now available in Lakeflow Connect in Beta. Workspace admins can control access to this feature from the Previews page.\n\nUse the connector to ingest work management data such as workspaces, teams, projects, tasks, portfolios, and goals from Asana into Databricks. The connector uses OAuth user-to-machine (U2M) authentication.",
     "category": "Data Engineering",
-    "tags": []
-  },
-  {
-    "id": "1d6311685fc67d02",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/dqx",
-    "title": "databrickslabs/dqx: studio-v0.1.0",
-    "url": "https://github.com/databrickslabs/dqx/releases/tag/studio-v0.1.0",
-    "published": "2026-10-20",
-    "first_seen": "2026-12-17",
-    "summary": "DQX Studio 0.1.0",
-    "category": "Governance",
-    "tags": [
-      "databrickslabs/dqx"
-    ]
-  },
-  {
-    "id": "142d8e4400f2baac",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Saving an unchanged job no longer adds rows to the jobs system tables",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#saving-an-unchanged-job-no-longer-adds-rows-to-the-jobs-system-tables",
-    "published": "2026-10-19",
-    "first_seen": "2026-10-16",
-    "summary": "Saving a job without changing its settings no longer adds rows to system.lakeflow.jobs or system.lakeflow.job_tasks, and change_time stays at the last change. This applies to saves from the UI, the Jobs API, and Declarative Automation Bundles. See Jobs table schema.",
-    "category": "Application Development",
-    "tags": []
-  },
-  {
-    "id": "0eba3393317fa56a",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Databricks Is Doubling Down On New York City As A Premier AI Talent Hub",
-    "url": "https://www.databricks.com/blog/databricks-doubling-down-new-york-city-premier-ai-talent-hub",
-    "published": "2026-10-19",
-    "first_seen": "2026-10-19",
-    "summary": "Databricks is doubling its NYC R&D hub at 5 Bryant Park, expanding AI research, infrastructure and applications teams. Explore open roles.",
-    "category": "Platform Overview",
-    "tags": [
-      "Company",
-      "Culture"
-    ]
-  },
-  {
-    "id": "a431220d19da5104",
-    "source": "github_release",
-    "source_label": "GitHub · databricks/databricks-sdk-py",
-    "title": "databricks/databricks-sdk-py: v0.154.0",
-    "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.154.0",
-    "published": "2026-10-19",
-    "first_seen": "2026-10-19",
-    "summary": "## Release v0.154.0 (2026-10-19)\n\n### API Changes\n\n* Add `create_directory()`, `delete_path()`, `get_metadata()`, `list_directory_contents()` and `rename_path()` methods for [w.sandbox](https://databricks-sdk-py.readthedocs.io/en/latest/workspace/sandbox/sandbox.html) workspace-level service.\n\n* Add `secrets` field for `databricks.sdk.service.catalog.ConnectionInfo`.\n\n* Add `secrets` field for `databricks.sdk.service.catalog.CreateConnection`.\n\n* Add `governed_tags` field for `databricks.sdk.service.catalog.PolicyInfo`.\n\n* Add `secrets` field for `databricks.sdk.service.catalog.UpdateConnection`.\n\n* Add `has_replication_point_blocking_errors` and `initial_replication_progress` fields for `databricks.sdk.service.disasterrecovery.FailoverGroup`.\n\n* Add `duration_target` field for `databricks.sdk.service.jobs.BaseRun`.\n\n* Add `duration_target` field for `databricks.sdk.service.jobs.CreateJob`.\n\n* Add `duration_target` field for `databricks.sdk.service.jobs.JobSettings`.\n\n* Add `duration_target` field for `databricks.sdk.service.jobs.RepairRun`.\n\n* Add `duration_target` field for `databricks.sdk.service.jobs.Run`.\n\n* Add `duration_target` field for `databricks.sdk.service.jobs.RunNow`.\n\n* Add `duration_target` field for `databricks.sdk.service.jobs.SubmitRun`.",
-    "category": "Application Development",
-    "tags": [
-      "databricks/databricks-sdk-py"
-    ]
-  },
-  {
-    "id": "9a2009b11593851a",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "CustomerLake enters Beta: Leading enterprises going live with the Agentic CDP",
-    "url": "https://www.databricks.com/blog/customerlake-beta",
-    "published": "2026-10-19",
-    "first_seen": "2026-10-20",
-    "summary": "Early results with Databricks CustomerLake, the Agentic CDP: 10-point conversion lift, 90% faster audience turnaround, and potential 40% CDP cost savings.",
-    "category": "Artificial Intelligence",
-    "tags": [
-      "Platform & Products & Announcements",
-      "Marketing"
-    ]
-  },
-  {
-    "id": "3245e854a36bf05e",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "What makes a catalog open? Unity Catalog Advances the Open Lakehouse",
-    "url": "https://www.databricks.com/blog/what-makes-catalog-open-unity-catalog-advances-open-lakehouse",
-    "published": "2026-10-19",
-    "first_seen": "2026-10-20",
-    "summary": "Learn what makes a catalog open and why Unity Catalog is the most open, with storage you own and tables you can move to other catalogs without copying data.",
-    "category": "Governance",
-    "tags": [
-      "Platform & Products & Announcements"
-    ]
-  },
-  {
-    "id": "c76e7ee2f6448870",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "How to get the most out of running dbt on Databricks",
-    "url": "https://www.databricks.com/blog/how-get-most-out-running-dbt-databricks",
-    "published": "2026-10-19",
-    "first_seen": "2026-10-20",
-    "summary": "Make dbt pipelines on Databricks cheaper, faster and simpler to operate.",
-    "category": "Data Engineering",
-    "tags": [
-      "Platform & Partners",
-      "Lakehouse",
-      "Partners"
-    ]
-  },
-  {
-    "id": "0a52d46943368b4d",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Filter data per end user with OAuth custom identity claims",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#filter-data-per-end-user-with-oauth-custom-identity-claims",
-    "published": "2026-10-19",
-    "first_seen": "2026-10-20",
-    "summary": "You can now add a custom identity claim to a service principal's OAuth token and filter rows by it in a dynamic view or ABAC policy. Serve many end users through one service principal while each sees only their own data.\n\nSee Filter data per end user with OAuth custom identity claims.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "ac270e94a75a5e86",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "DeepSeek V4.1 Flash is scheduled for retirement",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#deepseek-v41-flash-is-scheduled-for-retirement",
-    "published": "2026-10-19",
-    "first_seen": "2026-10-20",
-    "summary": "DeepSeek V4.1 Flash will be retired on November 19, 2026. DeepSeek V4.1 Flash (1017) is the recommended replacement. See Deprecated and retired models for migration guidance.",
-    "category": "Platform Overview",
-    "tags": []
-  },
-  {
-    "id": "79ef4fcbee8d593a",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "DeepSeek V4.1 Flash (1017) is now available on Unity Gateway",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#deepseek-v41-flash-1017-is-now-available-on-unity-gateway",
-    "published": "2026-10-19",
-    "first_seen": "2026-10-20",
-    "summary": "DeepSeek V4.1 Flash (1017) is now available on Unity Gateway with text and image inputs. See supported regions. You can access this model using Foundation Model APIs.\n\nCustomers are responsible for ensuring their compliance with applicable terms.",
-    "category": "Security",
-    "tags": []
-  },
-  {
-    "id": "5efa9b6b831d27a3",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Asynchronous processing with transformWithState is now generally available",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#asynchronous-processing-with-transformwithstate-is-now-generally-available",
-    "published": "2026-10-19",
-    "first_seen": "2026-10-20",
-    "summary": "Asynchronous processing for the Python row-based transformWithState API is now generally available. Run state operations and user logic concurrently for higher throughput with only minor code changes. See Asynchronous processing with transformWithState.",
-    "category": "Platform Overview",
-    "tags": []
-  },
-  {
-    "id": "45fb3cf9fc4fcf83",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/lakebridge",
-    "title": "databrickslabs/lakebridge: Release v0.15.3",
-    "url": "https://github.com/databrickslabs/lakebridge/releases/tag/v0.15.3",
-    "published": "2026-10-17",
-    "first_seen": "2026-10-17",
-    "summary": "Release v0.15.3\n\nHighlights\n\n- Choose to skip unredacted profiler steps. The new --excluded unredacted option on execute-database-profiler skips the steps that pull raw query text without redaction. Skipped steps are logged in the run metadata and the run still finishes.\n\n- Less sensitive data in Snowflake extracts. The Snowflake profiler now hashes user names and drops free-text columns and pricing details from its extract.\n\n- More reliable SQL Server profiling. The MSSQL profiler now handles databases with mixed or case-sensitive collations, older SQL Server versions, and passwords that contain special characters.\n\nProfilers\n\nEnhancements\n\n- Step labels and a new --excluded option (#2679)\n\nProfiler pipeline steps can now carry a label. Labels come from a fixed set, and unknown values are rejected when the config loads. Running databricks labs lakebridge execute-database-profiler --excluded unredacted skips every step labelled unredacted. Those steps are recorded as SKIPPED in profiler_run_metadata, and the run still completes. The Snowflake query_samples and Oracle perf_sqltext steps are labelled unredacted.\n\nFixes\n\n- Fixed DuckDB DECIMAL overflow across all profilers (#2657)\n\nSource queries that return DECIMAL/NUMERIC/NUMBER values could fail when loaded into DuckDB, because DuckDB picks a narrow DECIMAL type from a sample of rows and then overflows on larger values. The affected Synapse, Oracle and Teradata queries now cast those values to a floating-point type in the query itself.\n\nSQL Server\n\n- Hardened queries for collations and older versions (#2675)…",
-    "category": "Data Engineering",
-    "tags": [
-      "databrickslabs/lakebridge"
-    ]
-  },
-  {
-    "id": "8034b51df2fb43b6",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/impulse",
-    "title": "databrickslabs/impulse: v0.10.0",
-    "url": "https://github.com/databrickslabs/impulse/releases/tag/v0.10.0",
-    "published": "2026-10-17",
-    "first_seen": "2026-10-17",
-    "summary": "What's Changed\n\n- fix(reporting): reject duplicate event names and same-name event copies in aggregations by @tombonfert in #121\n\n- feat(reporting): make Report.run() the single entry point, deprecate determine_report() and persist_results() by @tombonfert in #122\n\n- Feature/configurable db by @adefabian in #109\n\n- replaced determine_report & persist_results with new interface report… by @adefabian in #125\n\n- chore: bump version to 0.10.0 and ignore local design docs by @tombonfert in #130\n\nFull Changelog: v0.9.0...v0.10.0\n\nWhat's Changed\n\n- fix(reporting): reject duplicate event names and same-name event copies in aggregations by @tombonfert in #121\n\n- feat(reporting): make Report.run() the single entry point, deprecate determine_report() and persist_results() by @tombonfert in #122\n\n- Feature/configurable db by @adefabian in #109\n\n- replaced determine_report & persist_results with new interface report… by @adefabian in #125\n\n- chore: bump version to 0.10.0 and ignore local design docs by @tombonfert in #130\n\nFull Changelog: v0.9.0...v0.10.0",
-    "category": "Platform Overview",
-    "tags": [
-      "databrickslabs/impulse"
-    ]
-  },
-  {
-    "id": "2552bec412d60380",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Closing the Binary Blind Spot: Domain-Knowledge Injection for LLM Malware Triage in npm Packages",
-    "url": "https://www.databricks.com/blog/closing-binary-blind-spot-domain-knowledge-injection-llm-malware-triage-npm-packages",
-    "published": "2026-10-16",
-    "first_seen": "2026-10-16",
-    "summary": "Introductio",
-    "category": "Artificial Intelligence",
-    "tags": [
-      "Cybersecurity",
-      "Security and Trust",
-      "Research",
-      "Security Threat Research",
-      "Security"
-    ]
-  },
-  {
-    "id": "bc26b651b4019a40",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "READ METADATA privilege support for compliance security profile standards",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#read-metadata-privilege-support-for-compliance-security-profile-standards",
-    "published": "2026-10-16",
-    "first_seen": "2026-10-16",
-    "summary": "The READ METADATA privilege now supports all compliance security profile standards supported by Databricks and is available by default for workspaces with the compliance security profile enabled.\n\nFor a full list of supported compliance standards, see Compliance security profile.",
-    "category": "Security",
     "tags": []
   }
 ]
