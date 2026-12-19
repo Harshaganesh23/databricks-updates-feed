@@ -1,5 +1,31 @@
 [
   {
+    "id": "908e8b30ba3e6757",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/geobrix",
+    "title": "databrickslabs/geobrix: GeoBrix v0.6.1",
+    "url": "https://github.com/databrickslabs/geobrix/releases/tag/v0.6.1",
+    "published": "2026-12-19",
+    "first_seen": "2026-12-19",
+    "summary": "GeoBrix v0.6.1\n\nUpdated 2026-12-19: re-published build. The env wheels and the DCS images were rebuilt from commit 78876c648 with one fix: an aggregate over a raster function, such as count(gbx_rst_avg(tile)), works on Spark 4.2 (DBR 19, Serverless environment 6). Before, it failed with AGGREGATE_FUNCTION_WITH_NONDETERMINISTIC_EXPRESSION, in 0.6.0 too. Windowed tile reads got about 3x faster with it. The version stays 0.6.1, and the JAR is unchanged. Reinstall the wheel, or pull the image again, to get the fix. A wheel from the first build works too, if you set os.environ[\"GBX_CAP_SQL_FILE_TYPE\"] = \"0\" before gbx.register(spark). See Aggregates over raster functions.\n\nGeoBrix 0.6.1 adds native spatial types (opt-in), GeoParquet in and out of the lakehouse, tile tables and terrain tiles served from Delta, gbx_st_subdivide, Genie-ready raster functions and three new examples, among them Strata, the end-to-end showcase app. It keeps GDAL 3.13.3, PROJ 9.9.0 and GEOS 3.15.0 from 0.6.0. It has a short list of breaking changes, below. Full change list: Release Notes → v0.6.1.\n\nHighlights\n\n- Native spatial types (opt-in). register(spark, geometry=\"native\") returns GEOMETRY from every geometry function, and every geometry function at the Python level takes GEOMETRY and GEOGRAPHY. The vector readers and writers use native columns, and fix_srid makes a result storable. The default stays WKB. See New in 0.6.1.\n\n- GeoParquet in and out of the lakehouse. gbx_geoparquet_read, gbx_geoparquet_evaluate and gbx_geoparquet_write move GeoParquet 1.x and 2.0 to and from GEOMETRY columns. See GeoParquet.…",
+    "category": "Platform Overview",
+    "tags": [
+      "databrickslabs/geobrix"
+    ]
+  },
+  {
+    "id": "1c3930f083bae31a",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Compromised credential protection for PATs and OAuth secrets",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#compromised-credential-protection-for-pats-and-oauth-secrets",
+    "published": "2026-12-19",
+    "first_seen": "2026-12-19",
+    "summary": "Databricks detects compromised personal access tokens and OAuth secrets, notifies you, and can revoke them or remove high-risk scopes. This protection is on by default. To learn how it works and how to respond to a notice, see Compromised credential protection.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
     "id": "7c107db131187c15",
     "source": "release_notes",
     "source_label": "Release Notes",
@@ -67,6 +93,66 @@
       "Platform",
       "Announcements"
     ]
+  },
+  {
+    "id": "fa4287ca4ce678f1",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Suspend and resume Unity Gateway services",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#suspend-and-resume-unity-gateway-services",
+    "published": "2026-12-18",
+    "first_seen": "2026-12-19",
+    "summary": "You can now suspend an MCP, model, or model provider service to block new requests during an incident, without changing its permissions or configuration, and resume it. Requires metastore admin, ownership, or MANAGE on the service. See Suspend and resume a service.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "102459e041be7253",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Lakewatch auto-pauses scheduled detection rules that keep failing",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-auto-pauses-scheduled-detection-rules-that-keep-failing",
+    "published": "2026-12-18",
+    "first_seen": "2026-12-19",
+    "summary": "Lakewatch now pauses a scheduled detection rule after many consecutive scheduled runs fail, so a broken rule stops using SQL warehouse compute. The rule shows Auto-paused, and Lakewatch opens a system error for it. After you fix the cause, resume the rule from its details page or the rule list, or save a change to how it runs. See Auto-paused rules.",
+    "category": "Data Warehousing",
+    "tags": []
+  },
+  {
+    "id": "ae41fa6b5c0a1e71",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "MCP Apps in Genie One",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#mcp-apps-in-genie-one",
+    "published": "2026-12-18",
+    "first_seen": "2026-12-19",
+    "summary": "Genie One can now display interactive MCP Apps from custom MCP services in chat. When a tool returns an App, Genie One shows it in the conversation, below the tool call. See MCP Apps.",
+    "category": "Business Intelligence",
+    "tags": []
+  },
+  {
+    "id": "e1c1577d3b56ba52",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Zero-downtime deployments are now the default for new Databricks apps",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#zero-downtime-deployments-are-now-the-default-for-new-databricks-apps",
+    "published": "2026-12-18",
+    "first_seen": "2026-12-19",
+    "summary": "New Databricks apps now use zero-downtime deployments, so your app keeps serving traffic until a new deployment starts successfully. New apps don't include pre-installed Python libraries, so declare all dependencies. You can also turn on zero-downtime deployments for existing apps.\n\nSee Zero-downtime deployments for Databricks apps.",
+    "category": "Application Development",
+    "tags": []
+  },
+  {
+    "id": "a5ac5fd1e2274ee8",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Manage MCPs with account-level APIs",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#manage-mcps-with-account-level-apis",
+    "published": "2026-12-18",
+    "first_seen": "2026-12-19",
+    "summary": "Services that authenticate with an account-level identity can now list and get the MCPs in a Unity Catalog metastore, and suspend or resume them, through account-level REST APIs. No workspace is needed. See Account-level APIs.",
+    "category": "Governance",
+    "tags": []
   },
   {
     "id": "da95dd0b9bfa1c0d",
@@ -348,6 +434,42 @@
     "first_seen": "2026-12-18",
     "summary": "Genie One can now run Python in a secure, isolated sandbox to take on work that goes beyond SQL, such as more advanced analyses. Code runs on your behalf using your existing permissions, so Unity Catalog governance and data access controls continue to apply. See Code execution in Genie One.",
     "category": "Business Intelligence",
+    "tags": []
+  },
+  {
+    "id": "fed31650bba64332",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Near real-time Unity Gateway usage tracking",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#near-real-time-unity-gateway-usage-tracking",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-19",
+    "summary": "The system.ai_gateway.usage system table now records usage in near real time. Records are typically available within a few minutes of each request, instead of within one hour. See Track model usage.",
+    "category": "Platform Overview",
+    "tags": []
+  },
+  {
+    "id": "030a71b19cd8939a",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Custom Model Serving is now available in eu-west-3",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#custom-model-serving-is-now-available-in-eu-west-3",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-19",
+    "summary": "You can now create Custom Model Serving endpoints with CPU serving in the eu-west-3 (Paris) region. See Model serving features availability.",
+    "category": "Artificial Intelligence",
+    "tags": []
+  },
+  {
+    "id": "bb925fda2c2be719",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "DeepSeek V4.1 Flash 1214 Fast on Unity Gateway",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1214-fast-on-unity-gateway",
+    "published": "2026-12-17",
+    "first_seen": "2026-12-19",
+    "summary": "You can now query DeepSeek V4.1 Flash 1214 Fast on Unity Gateway in us-east-1. This separate pay-per-token endpoint serves the same 1214 model and supports text and image inputs, adjustable reasoning effort, and tool calls.\n\nSee how to query foundation models and the applicable terms.",
+    "category": "Governance",
     "tags": []
   },
   {
@@ -1006,6 +1128,18 @@
     "first_seen": "2026-12-16",
     "summary": "Simba JDBC Driver (Legacy) 2.9.0 adds TLS 1.3 support, validates Cloud Fetch and Unity Catalog volume storage URLs, fixes reading TIMESTAMP values in year 0000, and updates lz4-java and Netty. To download it, see Download and reference the Simba JDBC Driver (Legacy).",
     "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "99cb8536b04b45d9",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Usage tracking adds identity, budget, trace, and session fields (Public Preview)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#usage-tracking-adds-identity-budget-trace-and-session-fields-public-preview",
+    "published": "2026-12-12",
+    "first_seen": "2026-12-19",
+    "summary": "The system.ai_gateway.usage system table now includes request identities (run_by and run_as), budget decisions, trace and span IDs, MCP service policy results, and coding-agent interaction mode and default model. See Track model usage.",
+    "category": "Artificial Intelligence",
     "tags": []
   },
   {
@@ -7887,155 +8021,5 @@
     "tags": [
       "apache/spark"
     ]
-  },
-  {
-    "id": "e7f07307b7dcde8d",
-    "source": "github_release",
-    "source_label": "GitHub · apache/spark",
-    "title": "apache/spark: v4.1.4",
-    "url": "https://github.com/apache/spark/releases/tag/v4.1.4",
-    "published": "2026-10-21",
-    "first_seen": "2026-10-27",
-    "summary": "Preparing Spark release v4.1.4-rc4",
-    "category": "Data Engineering",
-    "tags": [
-      "apache/spark"
-    ]
-  },
-  {
-    "id": "acc6254c9fe7dbb9",
-    "source": "github_release",
-    "source_label": "GitHub · apache/spark",
-    "title": "apache/spark: v4.0.5",
-    "url": "https://github.com/apache/spark/releases/tag/v4.0.5",
-    "published": "2026-10-21",
-    "first_seen": "2026-10-28",
-    "summary": "Preparing Spark release v4.0.5-rc3",
-    "category": "Data Engineering",
-    "tags": [
-      "apache/spark"
-    ]
-  },
-  {
-    "id": "dca2db5ccf1527ff",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "MemCurrent: Designing Persistent Memory for Production Agents",
-    "url": "https://www.databricks.com/blog/memcurrent-designing-persistent-memory-production-agents",
-    "published": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "summary": "MemCurrent is the persistent memory architecture behind Agent Bricks Memory and Genie. It triples agent pass rate while using 31% fewer tokens.",
-    "category": "Governance",
-    "tags": [
-      "Research"
-    ]
-  },
-  {
-    "id": "137fd72d2030876f",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Introducing Agent Memory on Databricks",
-    "url": "https://www.databricks.com/blog/introducing-agent-memory-databricks",
-    "published": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "summary": "Toda",
-    "category": "Artificial Intelligence",
-    "tags": [
-      "Platform"
-    ]
-  },
-  {
-    "id": "626e063ebdfaf9ff",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "How Hamlet uses Databricks Lakebase Postgres to test changes against production data",
-    "url": "https://www.databricks.com/blog/how-hamlet-uses-databricks-lakebase-postgres-test-changes-against-production-data",
-    "published": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "summary": "Hamlet tests code changes and AI coding agents on Lakebase Postgres branches of production data, reducing the time engineers spend preparing test data.",
-    "category": "Database",
-    "tags": [
-      "Company",
-      "Customers"
-    ]
-  },
-  {
-    "id": "428aebc8c8028dd5",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "How HP Is Building an AI-Ready CDP with Databricks CustomerLake",
-    "url": "https://www.databricks.com/blog/hp-ai-ready-cdp-databricks-customerlake",
-    "published": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "summary": "See how HP uses Databricks CustomerLake and Genie to build audiences in 2 hours, expand marketing data with 90% net-new signals, and cut CDP costs by 40%.",
-    "category": "Platform Overview",
-    "tags": [
-      "Company & Customers",
-      "Marketing"
-    ]
-  },
-  {
-    "id": "dfa6f360803153bb",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/dqx",
-    "title": "databrickslabs/dqx: studio-v0.1.0-pr1607",
-    "url": "https://github.com/databrickslabs/dqx/releases/tag/studio-v0.1.0-pr1607",
-    "published": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "summary": "DQX Studio 0.1.0 test build from PR #1607 (30ad983)",
-    "category": "Governance",
-    "tags": [
-      "databrickslabs/dqx"
-    ]
-  },
-  {
-    "id": "c79b19b8a9619fae",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/dqx",
-    "title": "databrickslabs/dqx: studio-v0.1.0-pr1605",
-    "url": "https://github.com/databrickslabs/dqx/releases/tag/studio-v0.1.0-pr1605",
-    "published": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "summary": "DQX Studio 0.1.0 temp test build from PR #1605 merge 84386f3",
-    "category": "Governance",
-    "tags": [
-      "databrickslabs/dqx"
-    ]
-  },
-  {
-    "id": "170aa7ca10e04cba",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "SurveyMonkey connector is available in Beta",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#surveymonkey-connector-is-available-in-beta",
-    "published": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "summary": "The managed SurveyMonkey connector is now available in Lakeflow Connect in Beta. Workspace admins can control access to this feature from the Previews page.\n\nUse the connector to ingest surveys, survey structure, collectors, survey responses, and contacts from SurveyMonkey into Databricks. The connector uses OAuth user-to-machine (U2M) authentication and supports incremental ingestion, UI-based pipeline authoring, Declarative Automation Bundles, and API-based pipeline authoring.",
-    "category": "Application Development",
-    "tags": []
-  },
-  {
-    "id": "53350af0e73de546",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Oracle Eloqua connector is available in Beta",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#oracle-eloqua-connector-is-available-in-beta",
-    "published": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "summary": "The managed Oracle Eloqua connector is now available in Lakeflow Connect in Beta. Workspace admins can control access to this feature from the Previews page.\n\nUse the connector to ingest marketing data such as contacts, accounts, campaigns, email and form assets, form submissions, events, and website visitors from Oracle Eloqua into Databricks. The connector uses OAuth user-to-machine (U2M) authentication and supports incremental ingestion, UI-based pipeline authoring, Declarative Automation Bundles, and API-based pipeline authoring.",
-    "category": "Application Development",
-    "tags": []
-  },
-  {
-    "id": "07084f8f4cacaa5b",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Asana connector is available in Beta",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#asana-connector-is-available-in-beta",
-    "published": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "summary": "The managed Asana connector is now available in Lakeflow Connect in Beta. Workspace admins can control access to this feature from the Previews page.\n\nUse the connector to ingest work management data such as workspaces, teams, projects, tasks, portfolios, and goals from Asana into Databricks. The connector uses OAuth user-to-machine (U2M) authentication.",
-    "category": "Data Engineering",
-    "tags": []
   }
 ]
