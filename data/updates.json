@@ -1,5 +1,112 @@
 [
   {
+    "id": "499699eeef5d7940",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Insights Powered by Diagnostics",
+    "url": "https://www.databricks.com/blog/insights-powered-diagnostics",
+    "published": "2026-12-21",
+    "first_seen": "2026-12-21",
+    "summary": "What it is: Microhuman.ai is a spin-off of KoHealth Labs and Valor Network. It links diagnostic data that's usually stored separately (imaging, labs, pathology, medications) into curated, de-identified patient records over time, for pharma, health systems, federal programs and AI developers.",
+    "category": "Platform Overview",
+    "tags": [
+      "Industries",
+      "Healthcare & Life Sciences"
+    ]
+  },
+  {
+    "id": "73d35364b0520f1f",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "AI for insurance underwriting, built on your own data",
+    "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+    "published": "2026-12-21",
+    "first_seen": "2026-12-21",
+    "summary": "AI for insurance underwriting on your own data: Underwriting Intelligence in Genie for Financial Services gives governed loss ratio and pricing answers.",
+    "category": "Platform Overview",
+    "tags": [
+      "Industries",
+      "Financial Services",
+      "Genie Ontology",
+      "Genie"
+    ]
+  },
+  {
+    "id": "378ec64a405f6291",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Multi-AI on Databricks: the 2026 models and how to choose",
+    "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
+    "published": "2026-12-21",
+    "first_seen": "2026-12-21",
+    "summary": "Databricks added 70+ models in 2026, from frontier providers and open-model labs, behind the same APIs.",
+    "category": "Platform Overview",
+    "tags": [
+      "Platform",
+      "Partners",
+      "Unity Gateway",
+      "AI Evaluation",
+      "Model Serving",
+      "Models"
+    ]
+  },
+  {
+    "id": "02a8d4389a855fdf",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Production ML for the agentic era: 2026 in review",
+    "url": "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
+    "published": "2026-12-21",
+    "first_seen": "2026-12-21",
+    "summary": "Build ML workflows with Genie Code and train on serverless GPUs with AI Runtime.",
+    "category": "AI Assistant",
+    "tags": [
+      "Platform",
+      "Product",
+      "Data Science and ML"
+    ]
+  },
+  {
+    "id": "0d16c72707f9a0e7",
+    "source": "github_release",
+    "source_label": "GitHub · mlflow/mlflow",
+    "title": "mlflow/mlflow: MLflow 3.19.0",
+    "url": "https://github.com/mlflow/mlflow/releases/tag/v3.19.0",
+    "published": "2026-12-21",
+    "first_seen": "2026-12-21",
+    "summary": "3.19.0 (2026-12-21)\n\nMLflow 3.19.0 helps you investigate agent failures, find relevant traces, and turn production examples into regression tests.\n\nMajor New Features\n\n- Run Issue Detection from Python: Start an experimental issue detection run from a notebook or job, then inspect its progress and trace evidence. A self-hosted server needs SQL, background jobs, and a configured model. (#27639, #27643, #27644, #28525, @tanghaoji; #28154, #28604, #29218, #29226, #29227, #29230, #29235, #29239, @B-Step62)\n\n- Find Traces and Browse Session Hierarchies: Preview AI-generated filters with a configured AI Gateway endpoint, search with trace-name lists or numeric assessment comparisons, and browse configured session groups in the Traces UI. (#28089, #29177, #29197, #29205, #29240, #29175, #29198, #29209, #29202, @B-Step62; #28962, @greglum; #28871, @tanghaoji)\n\n- Turn Traces and Playground Prompts into Regression Tests: Add traces from an experiment to a single-turn evaluation dataset, save examples from the Prompt Playground, and review dataset records in Pretty, JSON, or YAML. (#29228, #29219, @B-Step62; #24347, @joelrobin18)\n\nBreaking Changes\n\n- Use Python 3.11 or newer to install mlflow, mlflow-skinny, or mlflow-tracing. (#27252, @harupy)\n\n- Back workspace listings with explicit resource read grants. A workspace-level USE grant alone no longer gives callers visibility of resources they cannot read. (#27280, @a-gajam)\n\n- Embedded MCP server, registered-model, and prompt version details now respect version-tier DENY grants. Use an account with the applicable version permissions when retrieving those details. (#28776, @mlflow-app)\n\n- Manage direct user permissions through the user permission API. The role API rejects updates to reserved per-user roles. (#28780, @mlflow-app)…",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "mlflow/mlflow"
+    ]
+  },
+  {
+    "id": "7197bae697d561e0",
+    "source": "github_release",
+    "source_label": "GitHub · databricks/databricks-sdk-py",
+    "title": "databricks/databricks-sdk-py: v0.179.0",
+    "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.179.0",
+    "published": "2026-12-21",
+    "first_seen": "2026-12-21",
+    "summary": "## Release v0.179.0 (2026-12-21)\n\n### API Changes\n\n* Add `databricks.sdk.service.knowledge` package.\n\n* Add [w.knowledge](https://databricks-sdk-py.readthedocs.io/en/latest/workspace/knowledge/knowledge.html) workspace-level service.\n\n* Add `target_qps_increase` and `target_qps_recommendation` fields for `databricks.sdk.service.aisearch.EndpointGuidance`.\n\n* Add `include_warnings` and `include_target_qps_recommendation` fields for `databricks.sdk.service.aisearch.GetEndpointRequest`.\n\n* Add `scan_integrity_protected`, `scan_suppressed_findings_count` and `scan_vulnerability_db_update_time` fields for `databricks.sdk.service.apps.AppDeployment`.\n\n* Add `aliases`, `category`, `cvss_score`, `cvss_vector`, `fixed_version`, `installed_version`, `purl` and `suppressed_in_source` fields for `databricks.sdk.service.apps.AppDeploymentScanFinding`.\n\n* Add `serving_endpoint_ids` field for `databricks.sdk.service.dashboards.GetPublishedDashboardTokenInfoRequest`.\n\n* Add `effective_event_recovery_queue`, `effective_health_checks`, `event_recovery_queue` and `health_checks` fields for `databricks.sdk.service.lakewatch.Datasource`.\n\n* Add `managed_client_application` field for `databricks.sdk.service.settings.CustomerFacingIngressNetworkPolicyPublicRequestOrigin`.\n\n* Add `use_path` enum value for `databricks.sdk.service.catalog.Privilege`.\n\n* Add `cost_optimized` enum value for `databricks.sdk.service.jobs.PerformanceTarget`.\n\n* [Breaking] Change `state` field for `databricks.sdk.service.sharing.AssetGlobalDistributionStatus` to type `databricks.sdk.service.sharing.AssetGlobalDistributionStatusState` dataclass.…",
+    "category": "Application Development",
+    "tags": [
+      "databricks/databricks-sdk-py"
+    ]
+  },
+  {
+    "id": "f060ba87cce39ae9",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Lakehouse//RT uses Java regular expression semantics (Public Preview)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakehousert-uses-java-regular-expression-semantics-public-preview",
+    "published": "2026-12-21",
+    "first_seen": "2026-12-21",
+    "summary": "Lakehouse//RT now evaluates regular expressions with Java semantics instead of RE2, to match Databricks SQL and Databricks Runtime. Lookarounds and backreferences now work, and some patterns and results change. This change is rolling out gradually. See Regular expressions.",
+    "category": "Data Warehousing",
+    "tags": []
+  },
+  {
     "id": "908e8b30ba3e6757",
     "source": "github_release",
     "source_label": "GitHub · databrickslabs/geobrix",
@@ -151,6 +258,42 @@
     "published": "2026-12-18",
     "first_seen": "2026-12-19",
     "summary": "Services that authenticate with an account-level identity can now list and get the MCPs in a Unity Catalog metastore, and suspend or resume them, through account-level REST APIs. No workspace is needed. See Account-level APIs.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "bdcb31552a75b232",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Register and unregister Iceberg tables in Unity Catalog (Beta)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#register-and-unregister-iceberg-tables-in-unity-catalog-beta",
+    "published": "2026-12-18",
+    "first_seen": "2026-12-21",
+    "summary": "You can now register an existing Apache Iceberg table as a Unity Catalog managed Iceberg table without copying data, and unregister a managed Iceberg table so another catalog can take it over. Workspace admins can turn on the Register Iceberg Tables as Unity Catalog Managed Iceberg Tables and Unregister Managed Iceberg Tables from Unity Catalog previews from the Previews page. This feature is in Beta. See Register and unregister Iceberg tables in Unity Catalog.",
+    "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "81d225b5422e9226",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Lakewatch detects datasources that stop receiving data",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-detects-datasources-that-stop-receiving-data",
+    "published": "2026-12-18",
+    "first_seen": "2026-12-21",
+    "summary": "Lakewatch datasources now have a no-data check. Every hour, the check opens a Critical system error when a datasource receives no new data for longer than its threshold, and a Medium system error when the check can't run. The check is on by default for new API connector, cloud storage, and existing-table datasources, with a threshold of 24 hours that you can change from 1 to 720 hours. See Detect when a datasource stops receiving data.",
+    "category": "Data Engineering",
+    "tags": []
+  },
+  {
+    "id": "37b146d91b979edd",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Deployment jobs are now generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deployment-jobs-are-now-generally-available",
+    "published": "2026-12-18",
+    "first_seen": "2026-12-21",
+    "summary": "Deployment jobs are now generally available. They run tasks like evaluation, approval, and deployment whenever a new model version is created in Unity Catalog. See MLflow 3 deployment jobs.",
     "category": "Governance",
     "tags": []
   },
@@ -1057,6 +1200,18 @@
     "first_seen": "2026-12-17",
     "summary": "Inbound Private Link for account-level resources is now generally available. Users in your private networks can reach the account console and account APIs without using the public internet. See Configure inbound Private Link for account-level resources.",
     "category": "Security",
+    "tags": []
+  },
+  {
+    "id": "57d875f9874c3020",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Choose a Lakewatch run-as identity with search and eligibility reasons",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#choose-a-lakewatch-run-as-identity-with-search-and-eligibility-reasons",
+    "published": "2026-12-14",
+    "first_seen": "2026-12-21",
+    "summary": "The Choose run as dialog for Lakewatch datasources and detection rules now lists your own identity and the service principals you can use, and you can search for other users, groups, and service principals in your account. When you can't use an identity, the dialog shows why, for example, that a service principal isn't added to the workspace or that you're missing the USE permission. See Set the run-as identity.",
+    "category": "Governance",
     "tags": []
   },
   {
@@ -7869,154 +8024,6 @@
     "published": "2026-10-21",
     "first_seen": "2026-10-21",
     "summary": "Preparing Spark release v4.0.5-rc3",
-    "category": "Data Engineering",
-    "tags": [
-      "apache/spark"
-    ]
-  },
-  {
-    "id": "8fc5280174e60b9d",
-    "source": "github_release",
-    "source_label": "GitHub · mlflow/mlflow",
-    "title": "mlflow/mlflow: MLflow 3.17.2",
-    "url": "https://github.com/mlflow/mlflow/releases/tag/v3.17.2",
-    "published": "2026-10-21",
-    "first_seen": "2026-10-21",
-    "summary": "MLflow 3.17.2 is a patch release that contains a minor feature enhancement and bug fixes.\n\nFeatures:\n\n- [Evaluation] Record dataset, scorer, and agent lineage on mlflow.genai.evaluate runs (#26543, @joshuawong-db)\n\nBug fixes:\n\n- [Tracking] Reseed sampler and forward batch settings on MlflowSparkStudy executors (#26714, @iyashk)\n\n- [Tracking] Fix MlflowStorage marking Optuna trials finished before their values are saved (#26713, @iyashk)",
-    "category": "Artificial Intelligence",
-    "tags": [
-      "mlflow/mlflow"
-    ]
-  },
-  {
-    "id": "ac3ceee733c580b9",
-    "source": "github_release",
-    "source_label": "GitHub · databricks/databricks-sdk-py",
-    "title": "databricks/databricks-sdk-py: v0.155.0",
-    "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.155.0",
-    "published": "2026-10-21",
-    "first_seen": "2026-10-21",
-    "summary": "## Release v0.155.0 (2026-10-21)\n\n### API Changes\n\n* Add `sdp_source` field for `databricks.sdk.service.ml.DataSource`.\n\n* Add `customer_version_label`, `max_dbu` and `reyden_cluster_size_multiplier` fields for `databricks.sdk.service.sql.CreateWarehouseRequest`.\n\n* Add `customer_version_label`, `max_dbu` and `reyden_cluster_size_multiplier` fields for `databricks.sdk.service.sql.EditWarehouseRequest`.\n\n* Add `customer_version_label`, `max_dbu` and `reyden_cluster_size_multiplier` fields for `databricks.sdk.service.sql.EndpointInfo`.\n\n* Add `customer_version_label`, `max_dbu` and `reyden_cluster_size_multiplier` fields for `databricks.sdk.service.sql.GetWarehouseResponse`.\n\n* [Breaking] Remove `replication_config` field for `databricks.sdk.service.sharing.CreateShare`.\n\n* [Breaking] Remove `replication_config` field for `databricks.sdk.service.sharing.ShareInfo`.",
-    "category": "Application Development",
-    "tags": [
-      "databricks/databricks-sdk-py"
-    ]
-  },
-  {
-    "id": "094978767d554eef",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/dqx",
-    "title": "databrickslabs/dqx: studio-v0.1.1",
-    "url": "https://github.com/databrickslabs/dqx/releases/tag/studio-v0.1.1",
-    "published": "2026-10-21",
-    "first_seen": "2026-10-21",
-    "summary": "DQX Studio 0.1.1",
-    "category": "Governance",
-    "tags": [
-      "databrickslabs/dqx"
-    ]
-  },
-  {
-    "id": "0e1d4d4924c44735",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/ontobricks",
-    "title": "databrickslabs/ontobricks: v0.8.2",
-    "url": "https://github.com/databrickslabs/ontobricks/releases/tag/v0.8.2",
-    "published": "2026-10-21",
-    "first_seen": "2026-10-21",
-    "summary": "OntoBricks — Release Notes V0.8.2\n\nRelease window: October 2026\n\nType: Patch release (v0.8.1 → v0.8.2)\n\nTest status: uv run --frozen pytest -q -m \"not scenario\": 5941 passed, 316 skipped, 9 deselected, 32 warnings. The deselected tests are 6 scenario tests and 3 health tests that open a live SQL warehouse connection (tests/units/api/test_routes.py::TestHealthRoutes::test_health_check and tests/units/core/test_health.py::TestRunReadinessChecks). Without a reachable warehouse they wait in the connector's retry back-off, which is the stall at test_routes.py recorded on 2026-10-01 and 2026-10-12.\n\nHighlights\n\n- Enterprise Initialize no longer 502s on DDL ownership — when the app service principal is DML-only and schema.sql raises must be owner of table, Initialize logs a warning, skips DDL, and still upserts the registry identity row (catalog / schema / volume).\n\n- Ontology generation uses the bound Unity Catalog Volume — generate_with_agent and generate_rules_with_agent pass RegistryCfg.from_domain(...).as_dict() instead of the seeded session dict (OntoBricksRegistry). Document tools no longer look up a non-existent …ontobricksregistry volume.\n\n- Knowledge Graph builds no longer stop at one hour (#201) — SQL connections refresh their OAuth token during long statements, a failed triple count fails the build with the real error instead of reporting \"no triples generated\", and materialized builds read the mapped sources once instead of twice.\n\n- Table descriptions load without information_schema access — table comments come from the Unity Catalog tables API, which needs only the grants a data source already has.\n\nNo registry schema migration. No breaking MCP tool names.\n\nRegistry (Lakebase Initialize)…",
-    "category": "Data Warehousing",
-    "tags": [
-      "databrickslabs/ontobricks"
-    ]
-  },
-  {
-    "id": "53056cd685a04c1d",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/databricks-network-policy-helper",
-    "title": "databrickslabs/databricks-network-policy-helper: v0.4.0",
-    "url": "https://github.com/databrickslabs/databricks-network-policy-helper/releases/tag/v0.4.0",
-    "published": "2026-10-21",
-    "first_seen": "2026-10-21",
-    "summary": "[0.4.0] - 2026-10-21\n\nAdded\n\n- Front-end PrivateLink is now handled, not refused. ingress no longer aborts on a PrivateLink\n\nworkspace. Public and private access are migrated independently. On AWS/GCP, a non-allow-all\n\nPrivate Access Settings (PAS) — specific registered endpoints — is migrated into the policy's\n\nprivate_access block (endpoint ids mapped across as-is); an allow-all PAS needs no migration (CBI\n\nalready defaults to allowing all registered endpoints). On Azure, front-end PrivateLink is not\n\nmigrated at all (the databricks_ui_api endpoints are default-allowed and additive, and the\n\npublic-access flag isn't being retired) — Azure simply migrates IP ACLs into public access.\n\n- Existing CBI ingress is reused/retained per dimension. Public, private and cross-workspace\n\naccess are independent: each is either built/migrated or carried forward from the workspace's\n\ncurrently-assigned CBI policy (deep-copied, restrictive blocks only). Public is built net-new from\n\nobserved traffic + IP ACLs (an existing restrictive public block is preserved only when this run\n\nhas nothing of its own to build); private is migrated from a non-allow-all PAS or carried forward\n\n(an allow-all PAS never loosens a stricter existing private block); cross-workspace is always\n\ncarried forward verbatim (this tool doesn't build cross-workspace rules). Aligns the existing-\n\npolicy handling with the databricks-migrate-ip-acls sibling tool.\n\n- Partner-platform IP detection. Observed inbound IPs are matched against published partner\n\nranges — Power BI (dynamic, from the Azure Service Tags PowerBI tag) and dbt platform\n\n(curated) — labelled as that partner and recommended for allow-listing. The CLI also points you at…",
-    "category": "Application Development",
-    "tags": [
-      "databrickslabs/databricks-network-policy-helper"
-    ]
-  },
-  {
-    "id": "3539217af526eafa",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/migrate-ip-acls",
-    "title": "databrickslabs/migrate-ip-acls: v0.2.0",
-    "url": "https://github.com/databrickslabs/migrate-ip-acls/releases/tag/v0.2.0",
-    "published": "2026-10-21",
-    "first_seen": "2026-10-21",
-    "summary": "dbx-migrate-ip-acls 0.2.0",
-    "category": "Platform Overview",
-    "tags": [
-      "databrickslabs/migrate-ip-acls"
-    ]
-  },
-  {
-    "id": "681bdd647e89d0a9",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Screen MCP tool calls and results for jailbreaks (Beta)",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#screen-mcp-tool-calls-and-results-for-jailbreaks-beta",
-    "published": "2026-10-21",
-    "first_seen": "2026-10-21",
-    "summary": "You can now screen MCP tool calls and their results in Unity Gateway for jailbreak and prompt injection attempts. Apply the Jailbreak guardrail on input, output, or both. See Attach a built-in policy.",
-    "category": "Platform Overview",
-    "tags": []
-  },
-  {
-    "id": "333a9e573e1339c5",
-    "source": "github_release",
-    "source_label": "GitHub · apache/spark",
-    "title": "apache/spark: v4.2.1-rc3",
-    "url": "https://github.com/apache/spark/releases/tag/v4.2.1-rc3",
-    "published": "2026-10-21",
-    "first_seen": "2026-10-22",
-    "summary": "Preparing Spark release v4.2.1-rc3",
-    "category": "Data Engineering",
-    "tags": [
-      "apache/spark"
-    ]
-  },
-  {
-    "id": "1ee18e9f30376a12",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Lakeflow pipelines system tables are now generally available (GA)",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#lakeflow-pipelines-system-tables-are-now-generally-available-ga",
-    "published": "2026-10-21",
-    "first_seen": "2026-10-22",
-    "summary": "The lakeflow system tables pipelines and pipeline_update_timeline are now generally available. These tables record the pipelines and pipeline updates in your account.\n\nFor a reference of these tables, see Jobs system table reference.",
-    "category": "Data Engineering",
-    "tags": []
-  },
-  {
-    "id": "a56605b06d452618",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Genie Code tasks in Lakeflow Jobs are now generally available",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#genie-code-tasks-in-lakeflow-jobs-are-now-generally-available",
-    "published": "2026-10-21",
-    "first_seen": "2026-10-22",
-    "summary": "Genie Code tasks in Lakeflow Jobs are now generally available. A Genie Code task runs your prompt autonomously as part of a job. It can read upstream task outputs and call tools as needed, and it returns a link to the resulting Genie Code chat with its response. See Genie Code task for jobs.",
-    "category": "AI Assistant",
-    "tags": []
-  },
-  {
-    "id": "0c5bbc6afc21729c",
-    "source": "github_release",
-    "source_label": "GitHub · apache/spark",
-    "title": "apache/spark: v4.2.1",
-    "url": "https://github.com/apache/spark/releases/tag/v4.2.1",
-    "published": "2026-10-21",
-    "first_seen": "2026-10-27",
-    "summary": "Preparing Spark release v4.2.1-rc3",
     "category": "Data Engineering",
     "tags": [
       "apache/spark"
