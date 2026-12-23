@@ -1,5 +1,33 @@
 [
   {
+    "id": "4505cb70d59a6f33",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Mind the gap between rocket ships and reality",
+    "url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+    "published": "2026-12-23",
+    "first_seen": "2026-12-23",
+    "summary": "Databricks CCO Mina Alaghband on why a trust gap, not model intelligence, holds back AI's economic impact, how to build trust, and what to expect in 2027.",
+    "category": "Platform Overview",
+    "tags": [
+      "Data Strategy",
+      "Data Leader",
+      "Executive Lens"
+    ]
+  },
+  {
+    "id": "3be61ed0b8ac8517",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Zerobus Ingest persistent streams are in Beta",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#zerobus-ingest-persistent-streams-are-in-beta",
+    "published": "2026-12-23",
+    "first_seen": "2026-12-23",
+    "summary": "Persistent streams for Zerobus Ingest in Lakeflow Connect are in Beta. They support exactly-once semantics and let your client resume ingestion after a failure. See Persistent streams.",
+    "category": "Application Development",
+    "tags": []
+  },
+  {
     "id": "6587d59cab095755",
     "source": "github_release",
     "source_label": "GitHub · databricks/databricks-sdk-py",
@@ -49,6 +77,54 @@
     "first_seen": "2026-12-22",
     "summary": "Lakewatch can now send alerts and system errors to Microsoft Teams and PagerDuty through a workspace notification destination. In Lakewatch Settings > Alerts, set Alert destination to Databricks notification destination, and then choose a Microsoft Teams or PagerDuty notification destination. Lakewatch posts at most one Teams card for each new alert, and opens one PagerDuty incident for each new alert. See Microsoft Teams and PagerDuty.",
     "category": "Platform Overview",
+    "tags": []
+  },
+  {
+    "id": "089031f980471fff",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Restrict workspace admins across every workspace in an account",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#restrict-workspace-admins-across-every-workspace-in-an-account",
+    "published": "2026-12-22",
+    "first_seen": "2026-12-23",
+    "summary": "Account admins can now set the RestrictWorkspaceAdmins setting at the account level to apply it to every workspace in the account, including new workspaces. See Apply the setting to the whole account. The setting can also prevent workspace admins from creating domains, in Public Preview. See Prevent workspace admins from creating domains.",
+    "category": "Platform Overview",
+    "tags": []
+  },
+  {
+    "id": "daac45b0ec71405b",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "DeepSeek V4.1 Flash (1017) will be retired on February 19, 2027",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1017-will-be-retired-on-february-19-2027",
+    "published": "2026-12-22",
+    "first_seen": "2026-12-23",
+    "summary": "DeepSeek V4.1 Flash (1017) will be retired on February 19, 2027. DeepSeek V4.1 Flash (1214) is the recommended replacement. See Legacy, deprecated, and retired models for migration guidance.",
+    "category": "Platform Overview",
+    "tags": []
+  },
+  {
+    "id": "4400f5141b2e3754",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "DeepSeek V4.1 Flash 1017 Fast will be retired on January 22, 2027",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1017-fast-will-be-retired-on-january-22-2027",
+    "published": "2026-12-22",
+    "first_seen": "2026-12-23",
+    "summary": "DeepSeek V4.1 Flash 1017 Fast will be retired on January 22, 2027. DeepSeek V4.1 Flash 1214 Fast is the recommended replacement. See Legacy, deprecated, and retired models for migration guidance.",
+    "category": "Platform Overview",
+    "tags": []
+  },
+  {
+    "id": "428abf192639f2ff",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "AI Functions Asynchronous API is now generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ai-functions-asynchronous-api-is-now-generally-available",
+    "published": "2026-12-22",
+    "first_seen": "2026-12-23",
+    "summary": "The AI Functions Asynchronous API is now generally available and supports ai_decide. Use it to run batch workloads from external applications and orchestrators. For batch pipelines on Databricks, Databricks recommends AI Function tasks (Beta) in Lakeflow Jobs for ai_parse_document, ai_extract, and ai_classify. Tasks read from and write to Delta tables and handle batching for you.",
+    "category": "Artificial Intelligence",
     "tags": []
   },
   {
@@ -228,6 +304,42 @@
     "first_seen": "2026-12-22",
     "summary": "Anthropic Claude Opus 5.6 is now available on Unity Gateway. You can access this model using Foundation Model APIs.\n\nCustomers are responsible for ensuring their compliance with applicable terms.",
     "category": "Security",
+    "tags": []
+  },
+  {
+    "id": "ddc7bd8eac846a8c",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Control who receives email notifications from your account (Beta)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#control-who-receives-email-notifications-from-your-account-beta",
+    "published": "2026-12-21",
+    "first_seen": "2026-12-23",
+    "summary": "Account admins can now control which email addresses outside the account receive Databricks email notifications, such as job, pipeline, and alert notifications. Approve email domains, and allow or block individual recipients, on the Notifications tab of the account console settings. Existing recipients keep receiving notifications. Account admins can turn on the Notification Recipient Admin Controls preview from the account console Previews page. This feature is in Beta.\n\nSee Control who receives email notifications.",
+    "category": "Data Engineering",
+    "tags": []
+  },
+  {
+    "id": "bf9e6793a945d2a3",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Unwrap Cribl text logs in Lakewatch",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#unwrap-cribl-text-logs-in-lakewatch",
+    "published": "2026-12-21",
+    "first_seen": "2026-12-23",
+    "summary": "Lakewatch Cribl unwrapping now supports the Text input format, for Cribl records whose _raw value is a single line of text. Extract fields from each line with a text-extraction parser. You set the Text input format when you create a JSON or JSONL cloud storage datasource. See Unwrap Cribl records.",
+    "category": "Platform Overview",
+    "tags": []
+  },
+  {
+    "id": "e2ad384d8198ec87",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Adobe Analytics connector is available in Beta",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#adobe-analytics-connector-is-available-in-beta",
+    "published": "2026-12-21",
+    "first_seen": "2026-12-23",
+    "summary": "The managed Adobe Analytics connector is now available in Beta in Lakeflow Connect. Workspace admins can enable Lakeflow Connect for Adobe Analytics on the Previews page.\n\nUse the connector to ingest custom reports from Adobe Analytics into Databricks. Define each report's report suites, metrics, calculated metrics, dimensions, and segments, and the connector fetches the data from the Adobe Analytics Reporting API 2.0 at an aggregation window you choose, such as hourly or daily.",
+    "category": "Data Engineering",
     "tags": []
   },
   {
@@ -7879,129 +7991,5 @@
     "summary": "DataFrame caching on serverless compute is now in Public Preview. You can cache a DataFrame with df.cache() or df.persist() on serverless compute to reuse an expensive result for the rest of your session. Caching requires serverless environment version 5 or above, Databricks Connect for Python 18.1.8 or above, or Databricks Connect for Scala 18.1.5 or above. The preview is enabled by default for most workspaces. Workspace admins can disable it from the Previews page. See Cache DataFrames on serverless compute.",
     "category": "Platform Overview",
     "tags": []
-  },
-  {
-    "id": "c2f59e1f8a3f3c3c",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Box Audit Logs managed ingestion connector (Beta)",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#box-audit-logs-managed-ingestion-connector-beta",
-    "published": "2026-10-23",
-    "first_seen": "2026-10-22",
-    "summary": "The Box Audit Logs connector in Lakeflow Connect is now available in Beta. Use the connector to ingest enterprise audit events from Box into Databricks. See Box Audit Logs connector.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "ef77d0b3741861e9",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Built for Agents: The Case for Spark Declarative Pipelines",
-    "url": "https://www.databricks.com/blog/built-agents-case-spark-declarative-pipelines",
-    "published": "2026-10-23",
-    "first_seen": "2026-10-24",
-    "summary": "A 528-build benchmark shows that declarative pipeline authoring catches structural faults before execution, cutting cluster time on the builds we measured by ~34x compared to procedural PySpark.",
-    "category": "Artificial Intelligence",
-    "tags": [
-      "Engineering",
-      "Data Engineering",
-      "AI Research",
-      "Open Source"
-    ]
-  },
-  {
-    "id": "c8ee78ab609dc9a1",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Real-time energy trading and analytics on Databricks",
-    "url": "https://www.databricks.com/blog/real-time-energy-trading-and-analytics-databricks",
-    "published": "2026-10-23",
-    "first_seen": "2026-10-24",
-    "summary": "See how Databricks combines real-time energy trading, risk monitoring, machine learning, and historical analytics in one governed workflow.",
-    "category": "Platform Overview",
-    "tags": [
-      "Industries",
-      "Energy"
-    ]
-  },
-  {
-    "id": "a50f65e4393fe4fe",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/lakebridge",
-    "title": "databrickslabs/lakebridge: Release v0.15.4",
-    "url": "https://github.com/databrickslabs/lakebridge/releases/tag/v0.15.4",
-    "published": "2026-10-23",
-    "first_seen": "2026-10-24",
-    "summary": "Release v0.15.4\n\nHighlight\n\n- Create a new in-workspace agentic migration project from the desktop app newest versions!\n\nProfilers\n\n- Fix SQL Server profiler row counts, system objects and procedure names by @m-abulazm in #2686\n\nReconciliation\n\n- Support Redshift Spectrum external tables in Reconcile by @theorandolph-db in #2682\n\nNew Contributors\n\n- @theorandolph-db made their first contribution\n\nFull Changelog: v0.15.3...v0.15.4",
-    "category": "Artificial Intelligence",
-    "tags": [
-      "databrickslabs/lakebridge"
-    ]
-  },
-  {
-    "id": "9535746059878702",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/databricks-network-policy-helper",
-    "title": "databrickslabs/databricks-network-policy-helper: v0.5.0",
-    "url": "https://github.com/databrickslabs/databricks-network-policy-helper/releases/tag/v0.5.0",
-    "published": "2026-10-23",
-    "first_seen": "2026-10-24",
-    "summary": "Fixed\n\n- Back-end PrivateLink endpoints are now included in a migrated restricted private policy (AWS / GCP). When a workspace's front-end PrivateLink is endpoint-scoped, the generated private_access block is RESTRICTED_ACCESS, which gates all private ingress — not just the front-end. Previously the block was built from the Private Access Settings alone, so the workspace's back-end data-plane endpoints (SCC relay + REST, which live in the network config, not the PAS) were left out and the restricted policy blocked the data plane. The ingress run now reads them from network.vpc_endpoints (AWS VPC endpoints / GCP PSC) and adds them as a distinct allow rule alongside the front-end endpoints, deduped. A workspace with no back-end PrivateLink migrates unchanged.\n\nAdded\n\n- Tableau Cloud partner-platform ranges (previously deferred). Observed inbound IPs in Tableau Cloud's published Hyperforce pod egress ranges are labelled and recommended for allow-listing, matching the Power BI / dbt platform behaviour. Curated in-repo from the Tableau Cloud IP authorization doc.\n\nChanged\n\n- Truncation gate now offers a way back. On interactive ingress runs, declining the policy-limit \"continue?\" prompt now lets you return to the allow-rule selection (full rule set restored) or abort, instead of only aborting. --yes / scripted runs are unchanged.\n\n- Documented that the tor_exit threat feed (check.torproject.org) is often unreachable from corporate/cloud networks — the \"connection reset\" warning is a network block, not a dead/moved feed, and is safe to ignore or deselect.\n\nFull changelog: https://github.com/databrickslabs/databricks-network-policy-helper/blob/v0.5.0/CHANGELOG.md",
-    "category": "Application Development",
-    "tags": [
-      "databrickslabs/databricks-network-policy-helper"
-    ]
-  },
-  {
-    "id": "7135d82e6f00eee6",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/migrate-ip-acls",
-    "title": "databrickslabs/migrate-ip-acls: v0.2.1",
-    "url": "https://github.com/databrickslabs/migrate-ip-acls/releases/tag/v0.2.1",
-    "published": "2026-10-23",
-    "first_seen": "2026-10-24",
-    "summary": "Bug-fix release (patch).\n\nFixed\n\n- Back-end PrivateLink endpoints are now included in a restricted private policy (AWS / GCP). When front-end PrivateLink is endpoint-scoped, the generated private_access block is RESTRICTED_ACCESS — which gates all private ingress, not just the front-end. Previously the block was built from the Private Access Settings (front-end) alone, so the workspace's back-end data-plane endpoints (SCC relay + REST) — which live in the network configuration, not the PAS — were left out and the restricted policy blocked the data plane (notebook commands failing \"against the workspace's ingress policy\"). The migration now reads those back-end endpoints from the workspace's network config (network.vpc_endpoints: AWS VPC endpoints / GCP PSC) and adds them as a distinct allow rule alongside the front-end endpoints. Service-direct PrivateLink endpoints, when access is endpoint-restricted, are already carried over verbatim via the PAS. A workspace with no back-end PrivateLink (e.g. front-end only, with back-end reaching the control plane via the compute-plane NAT gateway) migrates unchanged, with a note that none was detected.\n\nFull details in CHANGELOG.md.",
-    "category": "Application Development",
-    "tags": [
-      "databrickslabs/migrate-ip-acls"
-    ]
-  },
-  {
-    "id": "7a4c5ff16542c460",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Google Analytics Aggregated connector is available in Beta",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#google-analytics-aggregated-connector-is-available-in-beta",
-    "published": "2026-10-23",
-    "first_seen": "2026-10-24",
-    "summary": "The managed Google Analytics Aggregated connector is now available in Lakeflow Connect in Beta. Workspace admins can control access to this feature from the Previews page.\n\nUse the connector to ingest aggregated Google Analytics 4 report data, such as user activity, acquisition, engagement, monetization, demographics, and tech reports, into Databricks. You can also define custom reports with your own dimensions, metrics, and aggregation level. The connector supports incremental ingestion and both service account and OAuth user-to-machine (U2M) authentication.",
-    "category": "Data Engineering",
-    "tags": []
-  },
-  {
-    "id": "0495e737c17494b4",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Files API 3.0 for Unity Catalog volumes is now in Beta",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#files-api-30-for-unity-catalog-volumes-is-now-in-beta",
-    "published": "2026-10-23",
-    "first_seen": "2026-10-24",
-    "summary": "Files API 3.0 is in Beta and introduces two new capabilities:\n\n- Multipart uploads: Upload files larger than 5 GB to Unity Catalog volumes.\n\n- Conditional operations: Upload, download, and delete files based on their current version to prevent unintended changes.\n\nFor more information, see What is Files API?.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "3539217af526eafa",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/migrate-ip-acls",
-    "title": "databrickslabs/migrate-ip-acls: v0.2.0",
-    "url": "https://github.com/databrickslabs/migrate-ip-acls/releases/tag/v0.2.0",
-    "published": "2026-10-23",
-    "first_seen": "2026-12-22",
-    "summary": "Recreate a workspace's front-end PrivateLink (AWS / GCP) into the CBI policy, with per-dimension public/private handling.\n\nAdded\n\n- Front-end PrivateLink migration (AWS / GCP). A workspace with a Private Access Settings (PAS) object is no longer rejected — its front-end PrivateLink (GCP: Private Service Connect, via the same PAS object) is recreated as-is in the new policy's private_access block: private_access_level=ACCOUNT → ALLOW_ALL_REGISTERED_ENDPOINTS; ENDPOINT → a RESTRICTED_ACCESS rule listing the registered endpoint ids. The PAS and the public-network-access toggle are read, never modified.\n\n- PrivateLink-only workspaces. A workspace with public access disabled can now be migrated: the IP access lists aren't recreated as public rules (they aren't in effect), the public_access block becomes an explicit deny-all, and a workspace with no IP access lists is no longer treated as \"nothing to migrate\" when it has front-end PrivateLink.\n\n- Preserve existing CBI rules for non-migrated dimensions. Public and private ingress are independent. The generated policy now preserves (copies verbatim) the workspace's existing assigned CBI policy's private_access / public_access / cross_workspace_access for any dimension this migration doesn't itself produce. An account-level (allow-all) PAS never loosens a stricter existing CBI private policy.\n\nFixed\n\n- Dormant IP access lists are no longer migrated. When the workspace master toggle enableIpAccessLists is off, its IP access lists are not enforced — even if individual lists have enabled=true. The tool now migrates IP access lists only when enforcement is on, or the operator re-enables it in this run.\n\nChanged…",
-    "category": "Platform Overview",
-    "tags": [
-      "databrickslabs/migrate-ip-acls"
-    ]
   }
 ]
