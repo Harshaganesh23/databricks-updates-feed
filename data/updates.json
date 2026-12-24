@@ -1,5 +1,19 @@
 [
   {
+    "id": "16f6169625f0518f",
+    "source": "github_release",
+    "source_label": "GitHub · apache/spark",
+    "title": "apache/spark: v4.0.6-rc2",
+    "url": "https://github.com/apache/spark/releases/tag/v4.0.6-rc2",
+    "published": "2026-12-24",
+    "first_seen": "2026-12-24",
+    "summary": "Preparing Spark release v4.0.6-rc2",
+    "category": "Data Engineering",
+    "tags": [
+      "apache/spark"
+    ]
+  },
+  {
     "id": "4505cb70d59a6f33",
     "source": "databricks_blog",
     "source_label": "Databricks Blog",
@@ -343,6 +357,18 @@
     "tags": []
   },
   {
+    "id": "3c5ea9456efefffe",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Google Ads connector (GA)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#google-ads-connector-ga",
+    "published": "2026-12-21",
+    "first_seen": "2026-12-24",
+    "summary": "The managed Google Ads connector in Lakeflow Connect is now generally available. See Google Ads connector.",
+    "category": "Data Engineering",
+    "tags": []
+  },
+  {
     "id": "908e8b30ba3e6757",
     "source": "github_release",
     "source_label": "GitHub · databrickslabs/geobrix",
@@ -567,6 +593,18 @@
     "first_seen": "2026-12-22",
     "summary": "Lakewatch datasources now have an Event Recovery Queue. Instead of dropping records that no parser matches, records the source reader can't parse, and envelopes that can't be unwrapped, Lakewatch keeps them in a recovery table for the datasource. Review them on the datasource's Event Recovery Queue tab, or query the recovery table with SQL. The queue is on by default for new cloud storage and existing-table datasources. See Event Recovery Queue.",
     "category": "Platform Overview",
+    "tags": []
+  },
+  {
+    "id": "bfc28ed2c4cfbc52",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "System managed jobs and pipelines in the Jobs & Pipelines list are generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#system-managed-jobs-and-pipelines-in-the-jobs--pipelines-list-are-generally-available",
+    "published": "2026-12-18",
+    "first_seen": "2026-12-24",
+    "summary": "The System Managed tab in Jobs & Pipelines is generally available. Standalone materialized view and streaming table pipelines now appear there instead of on the Pipelines tab. These workloads are read-only and use the owning asset's permissions. In some workspaces, a workspace admin must turn on the System Managed workloads in the Jobs & Pipelines list preview from the Previews page. See View system managed jobs and pipelines in the Jobs & Pipelines list.\n\nLakeflow pipelines that you author, along with ingestion and Database Table Sync pipelines, stay on the Pipelines tab.\n\nNotifications and performance mode for scheduled refreshes are also generally available.",
+    "category": "Governance",
     "tags": []
   },
   {
@@ -7955,41 +7993,5 @@
     "tags": [
       "databricks/databricks-sdk-py"
     ]
-  },
-  {
-    "id": "db53464ce2b83350",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "PayPal connector is available in Beta",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#paypal-connector-is-available-in-beta",
-    "published": "2026-10-24",
-    "first_seen": "2026-10-26",
-    "summary": "The managed PayPal connector is now available in Beta in Databricks Lakeflow Connect.\n\nUse the connector to ingest payments data such as transactions, disputes, invoices, balances, catalog products, and billing plans from PayPal into Databricks. The connector uses OAuth client credentials and supports incremental ingestion.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "e8ce42d209abd6be",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Use Claude desktop and ChatGPT desktop work agents with Unity Gateway",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#use-claude-desktop-and-chatgpt-desktop-work-agents-with-unity-gateway",
-    "published": "2026-10-24",
-    "first_seen": "2026-11-02",
-    "summary": "You can now use ug to configure the Claude desktop and ChatGPT desktop work agents with governed models, MCP servers, and skills. Subscription relay is available only in Claude desktop. Learn more.",
-    "category": "Artificial Intelligence",
-    "tags": []
-  },
-  {
-    "id": "ba6f6e7a584a4376",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "DataFrame caching on serverless compute is now in Public Preview",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#dataframe-caching-on-serverless-compute-is-now-in-public-preview",
-    "published": "2026-10-23",
-    "first_seen": "2026-10-22",
-    "summary": "DataFrame caching on serverless compute is now in Public Preview. You can cache a DataFrame with df.cache() or df.persist() on serverless compute to reuse an expensive result for the rest of your session. Caching requires serverless environment version 5 or above, Databricks Connect for Python 18.1.8 or above, or Databricks Connect for Scala 18.1.5 or above. The preview is enabled by default for most workspaces. Workspace admins can disable it from the Previews page. See Cache DataFrames on serverless compute.",
-    "category": "Platform Overview",
-    "tags": []
   }
 ]
