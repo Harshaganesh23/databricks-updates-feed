@@ -1,5 +1,17 @@
 [
   {
+    "id": "1800094281759af1",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Cross-workspace access is now generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#cross-workspace-access-is-now-generally-available",
+    "published": "2026-12-28",
+    "first_seen": "2026-12-28",
+    "summary": "Cross-workspace access for serverless workloads is now generally available. Account admins configure allow and deny rules between workspaces on the Cross-workspace tab of a network policy. Accounts that use the Beta cross-workspace settings keep them until an upcoming upgrade. See Cross-workspace access.",
+    "category": "Platform Overview",
+    "tags": []
+  },
+  {
     "id": "16f6169625f0518f",
     "source": "github_release",
     "source_label": "GitHub · apache/spark",
@@ -369,6 +381,18 @@
     "tags": []
   },
   {
+    "id": "c40ce16be8041067",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "TypeSafe AI Jev 1.14.0 is now a legacy model",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#typesafe-ai-jev-1140-is-now-a-legacy-model",
+    "published": "2026-12-21",
+    "first_seen": "2026-12-28",
+    "summary": "TypeSafe AI Jev 1.14.0 is now a legacy model. It is no longer recommended for new workloads and is available only to workspaces that already use it. Databricks recommends migrating to TypeSafe AI Jev 1.16.0.",
+    "category": "Platform Overview",
+    "tags": []
+  },
+  {
     "id": "908e8b30ba3e6757",
     "source": "github_release",
     "source_label": "GitHub · databrickslabs/geobrix",
@@ -404,6 +428,18 @@
     "first_seen": "2026-12-22",
     "summary": "Google Gemini Helium is now available on Unity Gateway. You can access this model using Foundation Model APIs.\n\nCustomers are responsible for ensuring their compliance with applicable terms.",
     "category": "Security",
+    "tags": []
+  },
+  {
+    "id": "5ca2329bcfbbf288",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Ingest PagerDuty audit records and incident log entries into Lakewatch (Beta)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ingest-pagerduty-audit-records-and-incident-log-entries-into-lakewatch-beta",
+    "published": "2026-12-19",
+    "first_seen": "2026-12-28",
+    "summary": "You can now use an API connector to ingest PagerDuty audit records and incident log entries into Lakewatch. See PagerDuty audit and incident logs.",
+    "category": "Governance",
     "tags": []
   },
   {
@@ -7955,43 +7991,5 @@
     "summary": "Lakeflow Jobs now show query performance metrics and insights at the job level for supported tasks. You can view job-level data volume metrics and use the Optimize button to open Genie Code to help improve queries with performance insights. See View query performance metrics for serverless jobs.",
     "category": "AI Assistant",
     "tags": []
-  },
-  {
-    "id": "11ec4ad5c3e4d173",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Account-level security features are now available by default at GA",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#account-level-security-features-are-now-available-by-default-at-ga",
-    "published": "2026-10-26",
-    "first_seen": "2026-10-28",
-    "summary": "Going forward, account-level security features will be available to all accounts immediately upon General Availability (GA), without requiring account admins to manually enable them on the Previews page. Account admins must still configure these features before they take effect.\n\nThis includes features for network connectivity (such as private connectivity), network security (such as ingress and egress controls), encryption, and enhanced security and compliance.\n\nWhy are we making this change?\n\nThis change makes it easier for platform teams to discover and adopt security best practices as soon as new security capabilities become generally available. Making these features available does not automatically change an account's security configuration or enforce new controls. Account admins retain full control over whether and how to adopt them.",
-    "category": "Security",
-    "tags": []
-  },
-  {
-    "id": "58bdb3ee8458e963",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Check budget usage with the Spend Status API",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#check-budget-usage-with-the-spend-status-api",
-    "published": "2026-10-26",
-    "first_seen": "2026-10-29",
-    "summary": "Use the Spend Status API to check your usage against Unity Gateway budget limits. Retrieve a single budget's spend status or list statuses across budgets. See Budget Spend Status API.",
-    "category": "Platform Overview",
-    "tags": []
-  },
-  {
-    "id": "335dbb6690fc805c",
-    "source": "github_release",
-    "source_label": "GitHub · databricks/databricks-sdk-py",
-    "title": "databricks/databricks-sdk-py: v0.157.0",
-    "url": "https://github.com/databricks/databricks-sdk-py/releases/tag/v0.157.0",
-    "published": "2026-10-24",
-    "first_seen": "2026-10-24",
-    "summary": "## Release v0.157.0 (2026-10-24)\n\n### API Changes\n\n* Add `get_memory_store_permission()`, `get_session_store_permission()`, `grant_memory_store_permission()`, `grant_session_store_permission()`, `list_memory_store_permissions()`, `list_session_store_permissions()`, `revoke_memory_store_permission()` and `revoke_session_store_permission()` methods for [w.agent_kit](https://databricks-sdk-py.readthedocs.io/en/latest/workspace/agentkit/agent_kit.html) workspace-level service.\n\n* Add `create_materialization_set()`, `delete_materialization_set()`, `get_materialization_set()` and `update_materialization_set()` methods for [w.feature_engineering](https://databricks-sdk-py.readthedocs.io/en/latest/workspace/ml/feature_engineering.html) workspace-level service.\n\n* Add `notification_settings` field for `databricks.sdk.service.dataquality.AnomalyDetectionConfig`.\n\n* Add `destination_ids` and `destination_user_ids` fields for `databricks.sdk.service.dataquality.NotificationDestination`.\n\n* Add `on_unhealthy_table` field for `databricks.sdk.service.dataquality.NotificationSettings`.\n\n* Add `file_output` field for `databricks.sdk.service.jobs.SqlOutput`.\n\n* Add `materialization_set_id` field for `databricks.sdk.service.ml.MaterializedFeature`.\n\n* Add `delete_rows` field for `databricks.sdk.service.ml.PurgeFeatureEntitiesRequest`.\n\n* Add `full_refresh_selection_by_path` and `refresh_selection_by_path` fields for `databricks.sdk.service.pipelines.StartUpdate`.\n\n* Add `full_refresh_selection_by_path` and `refresh_selection_by_path` fields for `databricks.sdk.service.pipelines.UpdateInfo`.\n\n* Add `metadata` field for `databricks.sdk.service.sandbox.Sandbox`.\n\n### Security\n\n* Require certifi 2026.10.19 or newer to use an updated CA trust bundle.",
-    "category": "Application Development",
-    "tags": [
-      "databricks/databricks-sdk-py"
-    ]
   }
 ]
