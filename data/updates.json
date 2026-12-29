@@ -1,5 +1,36 @@
 [
   {
+    "id": "414d90c2b347239d",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "How a global trading firm runs real-time dashboards on 100x more data",
+    "url": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+    "published": "2026-12-29",
+    "first_seen": "2026-12-29",
+    "summary": "A global trading firm moved its trading dashboards to Lakehouse//RT, and they now cover 100x more data in the same amount of time.",
+    "category": "Business Intelligence",
+    "tags": [
+      "Platform",
+      "Customers",
+      "Lakehouse",
+      "Data Warehousing"
+    ]
+  },
+  {
+    "id": "dac4c3303036084f",
+    "source": "github_release",
+    "source_label": "GitHub · databricks/cli",
+    "title": "databricks/cli: v1.34.0",
+    "url": "https://github.com/databricks/cli/releases/tag/v1.34.0",
+    "published": "2026-12-29",
+    "first_seen": "2026-12-29",
+    "summary": "CLI\n\n- account network-policies create-network-policy-rpc, get-network-policy-rpc, list-network-policies-rpc and update-network-policy-rpc run on the modular Go SDK (github.com/databricks/sdk-go) with DATABRICKS_CLI_GO_SDK=modular since v1.33.0, which shipped them on networking v0.18.0, though its notes said they stayed on the classic SDK. (#9277, #9283)\n\n- databricks apps dev-remote now stops the Vite server after a bridge failure on Windows instead of waiting for it forever. (#9215, #9491)\n\n- databricks auth profiles --skip-validate now fills auth_type for a profile without one when its keys identify PAT, basic, OAuth M2M, Azure MSI or Azure client secret authentication. (#9453)\n\n- databricks completion install and uninstall now edit the file that a symlinked shell rc file (such as ~/.zshrc) points to instead of replacing the link, and refuse a broken link. (#9304)\n\n- Support DATABRICKS_CLI_GO_SDK=modular for experiments commands except update-issue and the four permission commands. The classic Go SDK remains the default. (#9391)\n\n- Run jobs list on the modular Go SDK when DATABRICKS_CLI_GO_SDK=modular. (#9361)\n\n- databricks labs show NAME now fails with not found: NAME when no installed project matches, instead of printing nothing and exiting 0. (#9327)\n\n- With DATABRICKS_CLI_GO_SDK=modular, --json now warns unknown field: <name> and leaves out fields that the request sends in its query, as on the classic SDK. (#8851)\n\n- Run postgres commands on the modular Go SDK with DATABRICKS_CLI_GO_SDK=modular, except for create-branch, create-role, generate-database-credential, and all update-* commands. The classic SDK remains the default. (#9397)…",
+    "category": "Application Development",
+    "tags": [
+      "databricks/cli"
+    ]
+  },
+  {
     "id": "1800094281759af1",
     "source": "release_notes",
     "source_label": "Release Notes",
@@ -10,6 +41,21 @@
     "summary": "Cross-workspace access for serverless workloads is now generally available. Account admins configure allow and deny rules between workspaces on the Cross-workspace tab of a network policy. Accounts that use the Beta cross-workspace settings keep them until an upcoming upgrade. See Cross-workspace access.",
     "category": "Platform Overview",
     "tags": []
+  },
+  {
+    "id": "9a075f8a3e9b5d8e",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Deconstructing Lakebase",
+    "url": "https://www.databricks.com/blog/deconstructing-lakebase",
+    "published": "2026-12-28",
+    "first_seen": "2026-12-29",
+    "summary": "Lakebase separates Postgres compute from multi-AZ storage that lives in the lake, which enables sub-second provisioning, instant zero-copy branching, read replicas without data copies, and compute that autoscales down to zero.",
+    "category": "Database",
+    "tags": [
+      "Engineering",
+      "Lakebase"
+    ]
   },
   {
     "id": "16f6169625f0518f",
@@ -440,6 +486,18 @@
     "first_seen": "2026-12-28",
     "summary": "You can now use an API connector to ingest PagerDuty audit records and incident log entries into Lakewatch. See PagerDuty audit and incident logs.",
     "category": "Governance",
+    "tags": []
+  },
+  {
+    "id": "e55126c8fb25d506",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Run OpenAI, Cursor, and LangChain agents in Databricks Sandbox (Beta)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#run-openai-cursor-and-langchain-agents-in-databricks-sandbox-beta",
+    "published": "2026-12-19",
+    "first_seen": "2026-12-29",
+    "summary": "You can now run agents from the OpenAI Agents API and Agents SDK, Cursor Cloud Agents, and LangChain Deep Agents in Databricks Sandbox, so their tool calls run in isolated serverless compute in your workspace. See Agent framework integrations for Databricks Sandbox.",
+    "category": "Application Development",
     "tags": []
   },
   {
@@ -7933,63 +7991,6 @@
     "first_seen": "2026-10-26",
     "summary": "The managed QuickBooks connector is now available in Beta in Databricks Lakeflow Connect.\n\nUse the connector to ingest accounting data such as accounts, customers, vendors, items, invoices, bills, payments, and journal entries from QuickBooks Online into Databricks. The connector uses OAuth user authorization and supports incremental ingestion with delete capture.",
     "category": "Data Engineering",
-    "tags": []
-  },
-  {
-    "id": "6617a6ebccf54ee8",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Unify your productivity and AI data with Lakeflow Connect",
-    "url": "https://www.databricks.com/blog/unify-your-productivity-and-ai-data-lakeflow-connect",
-    "published": "2026-10-26",
-    "first_seen": "2026-10-27",
-    "summary": "This is the seco",
-    "category": "Data Engineering",
-    "tags": [
-      "Platform",
-      "Product",
-      "Lakeflow"
-    ]
-  },
-  {
-    "id": "9f48d98541a6a7a6",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "How to teach with Databricks Free Edition",
-    "url": "https://www.databricks.com/blog/how-teach-databricks-free-edition",
-    "published": "2026-10-26",
-    "first_seen": "2026-10-27",
-    "summary": "A practical guide for faculty: map your courses to the right tools, distribute assignments, and get students building on real production data and AI infrastructure, for free.",
-    "category": "Platform Overview",
-    "tags": [
-      "Industries",
-      "Public Sector"
-    ]
-  },
-  {
-    "id": "abe1054ae5ce803b",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Building live intelligence: Databricks AI Search supports Streaming Tables, Materialized Views, and Managed tables using Iceberg",
-    "url": "https://www.databricks.com/blog/building-live-intelligence-databricks-ai-search-supports-streaming-tables-materialized-views",
-    "published": "2026-10-26",
-    "first_seen": "2026-10-27",
-    "summary": "AI S",
-    "category": "Data Engineering",
-    "tags": [
-      "Platform & Products & Announcements"
-    ]
-  },
-  {
-    "id": "40c115887f941311",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Improved Lakeflow Performance Observability is now generally available",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#improved-lakeflow-performance-observability-is-now-generally-available",
-    "published": "2026-10-26",
-    "first_seen": "2026-10-27",
-    "summary": "Lakeflow Jobs now show query performance metrics and insights at the job level for supported tasks. You can view job-level data volume metrics and use the Optimize button to open Genie Code to help improve queries with performance insights. See View query performance metrics for serverless jobs.",
-    "category": "AI Assistant",
     "tags": []
   }
 ]
