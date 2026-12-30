@@ -1,5 +1,19 @@
 [
   {
+    "id": "f859d0c47fb03fcd",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/ontobricks",
+    "title": "databrickslabs/ontobricks: v0.10.0",
+    "url": "https://github.com/databrickslabs/ontobricks/releases/tag/v0.10.0",
+    "published": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "summary": "OntoBricks — Release Notes V0.10.0\n\nRelease window: October 22 – December 30, 2026\n\nTest status: architecture suite (tests/units/architecture): 11 passed, 0 failed; non-scenario suite (uv run --frozen pytest -q -m \"not scenario\"): 14693 passed, 336 skipped, 10 deselected, 0 failed; Sphinx docs build: 0 warnings; Help Center sync tests: 22 passed. Validated on the deployed app (https://ontobricks-10x-2508734981122804.aws.databricksapps.com) on December 30, 2026: scenario campaign (scenarios 0 to 7 and validation, including virtual entities) 9 passed, 0 failed; live integration app and MCP smoke tests 17 passed, 0 failed; browser E2E suite (tests/e2e, dev sandbox) 317 passed, 1 skipped (Auto-Map requires an LLM serving endpoint), 0 failed after fixing the flaky visual map click test (10/10 isolated runs passed).\n\nHighlights\n\n- Intelligence workspace — a new top-level Intelligence menu groups graph analysis into Configuration, Discovery, and Simulation: Communities, Cohorts, Patterns, and what-if Sandbox scenarios, with Simulation, Community, and Pattern run history under Settings → Runs.\n\n- What-if Simulation sandbox — assert hypothetical facts on a sandbox copy of a graph slice, re-run reasoning there, and compare Live vs Sandbox before and after. The Original Graph is never written. Sandboxes work on Lakebase, Lakehouse Delta, and Neo4j.\n\n- Pattern detection — discover recurring typed neighbourhoods for an entity type on a dedicated serverless job, then save, reopen, and explore them with layered diagrams, KPIs (Patterns, Entities, Coverage), and a Matching-entities modal.…",
+    "category": "Database",
+    "tags": [
+      "databrickslabs/ontobricks"
+    ]
+  },
+  {
     "id": "414d90c2b347239d",
     "source": "databricks_blog",
     "source_label": "Databricks Blog",
@@ -31,6 +45,35 @@
     ]
   },
   {
+    "id": "c48a6bd6fd957d15",
+    "source": "databricks_blog",
+    "source_label": "Databricks Blog",
+    "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+    "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+    "published": "2026-12-29",
+    "first_seen": "2026-12-30",
+    "summary": "Genie Migrate inventories your legacy SQL estate and turns your business priorities into an editable, phased migration plan to Databricks.",
+    "category": "Platform Overview",
+    "tags": [
+      "Platform",
+      "Data Warehousing",
+      "Lakehouse",
+      "Genie"
+    ]
+  },
+  {
+    "id": "e1f83d602156d399",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Lakeflow Designer updates for December 29, 2026",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakeflow-designer-updates-for-december-29-2026",
+    "published": "2026-12-29",
+    "first_seen": "2026-12-30",
+    "summary": "The following updates are now available in Lakeflow Designer:\n\n- Sort by SQL expressions or all columns: A Sort operator row can now be a SQL expression, such as length(name), and All N columns sorts by every input column. Existing Sort operators show an upgrade banner. Row order can change after you upgrade. See Sort.\n\n- Parameter changes apply right away: The Parameters panel no longer has an Apply button. A changed value takes effect, and the preview refreshes, as soon as you make the change. See Define parameters.",
+    "category": "Data Engineering",
+    "tags": []
+  },
+  {
     "id": "1800094281759af1",
     "source": "release_notes",
     "source_label": "Release Notes",
@@ -56,6 +99,18 @@
       "Engineering",
       "Lakebase"
     ]
+  },
+  {
+    "id": "d342a6e6e26ec5e0",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Outlook connector (GA)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#outlook-connector-ga",
+    "published": "2026-12-27",
+    "first_seen": "2026-12-30",
+    "summary": "The managed Outlook connector in Lakeflow Connect is now generally available. See Outlook connector.",
+    "category": "Data Engineering",
+    "tags": []
   },
   {
     "id": "16f6169625f0518f",
@@ -97,6 +152,18 @@
     "first_seen": "2026-12-23",
     "summary": "Persistent streams for Zerobus Ingest in Lakeflow Connect are in Beta. They support exactly-once semantics and let your client resume ingestion after a failure. See Persistent streams.",
     "category": "Application Development",
+    "tags": []
+  },
+  {
+    "id": "d1dc2eb3717f3b51",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Lakebase system tables are now generally available",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakebase-system-tables-are-now-generally-available",
+    "published": "2026-12-23",
+    "first_seen": "2026-12-30",
+    "summary": "You can query Postgres logs, query performance statistics, and compute metrics in system.lakebase. A workspace admin can enable Lakebase Observability in System Tables on the Previews page. See Lakebase system table reference.",
+    "category": "Database",
     "tags": []
   },
   {
@@ -436,6 +503,18 @@
     "first_seen": "2026-12-28",
     "summary": "TypeSafe AI Jev 1.14.0 is now a legacy model. It is no longer recommended for new workloads and is available only to workspaces that already use it. Databricks recommends migrating to TypeSafe AI Jev 1.16.0.",
     "category": "Platform Overview",
+    "tags": []
+  },
+  {
+    "id": "b968ac26e0ff441d",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "GPU serving for Custom Model Serving is now available in eu-west-3",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#gpu-serving-for-custom-model-serving-is-now-available-in-eu-west-3",
+    "published": "2026-12-21",
+    "first_seen": "2026-12-30",
+    "summary": "You can now create Custom Model Serving endpoints with GPU serving in the eu-west-3 (Paris) region, on the GPU_SMALL (1xT4) compute type. See Model serving features availability.",
+    "category": "Artificial Intelligence",
     "tags": []
   },
   {
@@ -7911,86 +7990,5 @@
     "tags": [
       "apache/spark"
     ]
-  },
-  {
-    "id": "4f7e839dad4be223",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Lakeflow Designer October release",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#lakeflow-designer-october-release",
-    "published": "2026-10-27",
-    "first_seen": "2026-11-02",
-    "summary": "The Lakeflow Designer October release adds new AI Function and Prepare capabilities, an HTML operator, shareable full-screen previews, and tools for organizing large flows. The following updates are now available:\n\n- Find operators by category: The Operators pane groups operators into input and output, clean, combine, transform, code, report, and canvas tools. See Built-in operators in Lakeflow Designer.\n\n- Use ai_decide in the AI Function operator (Beta): Answer questions about text or parsed documents with probabilities, choices, or scores. See ai_decide function.\n\n- Publish a custom operator to your workspace: In the operator panel, open a custom operator's actions menu and select Publish. The file switches to the published copy so you can reuse the operator in other visual data prep files. See Custom operators in Lakeflow Designer. _Note: user-defined operators are now called custom operators. See _Custom operators.\n\n- Auto layout a group: Use Auto layout group in the group toolbar to arrange only the operators inside that group and leave the rest of the canvas unchanged. See Group.\n\n- Parameter usage in the Parameters panel: The Parameters side panel now shows which operators use each parameter. Select an operator name to focus it on the canvas. See Parameters.\n\n- Favorite operators: Right-click an operator or click in the table of contents to add it to your favorites. To show only favorites, select Filter by > Status > Favorited in the table of contents. See Use the table of contents in Lakeflow Designer.\n\n- HTML operator: Render a custom HTML page, including embedded CSS and JavaScript, in the output pane. Connect upstream operators to display their data as charts, tables, or other views. See HTML.…",
-    "category": "Application Development",
-    "tags": []
-  },
-  {
-    "id": "097628ee6459aa75",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "The media industry is becoming a prediction economy",
-    "url": "https://www.databricks.com/blog/media-industry-becoming-prediction-economy",
-    "published": "2026-10-26",
-    "first_seen": "2026-10-26",
-    "summary": "For",
-    "category": "Platform Overview",
-    "tags": [
-      "Industries",
-      "Media & Entertainment"
-    ]
-  },
-  {
-    "id": "4889b769743374c5",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/kasal",
-    "title": "databrickslabs/kasal: marketplace-v2.0.0",
-    "url": "https://github.com/databrickslabs/kasal/releases/tag/marketplace-v2.0.0",
-    "published": "2026-10-26",
-    "first_seen": "2026-10-26",
-    "summary": "Marketplace deployment version 2.0.0",
-    "category": "Platform Overview",
-    "tags": [
-      "databrickslabs/kasal"
-    ]
-  },
-  {
-    "id": "5b336eabdda4eb6a",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/databricks-network-policy-helper",
-    "title": "databrickslabs/databricks-network-policy-helper: v0.7.0",
-    "url": "https://github.com/databrickslabs/databricks-network-policy-helper/releases/tag/v0.7.0",
-    "published": "2026-10-26",
-    "first_seen": "2026-10-26",
-    "summary": "Three fixes from testing feedback.\n\nChanged\n\n- IP access list migration shows the full inventory and lets you include disabled lists. The ingress picker lists every IP access list with its status (enabled/disabled) and IPs; enabled entries are pre-checked, disabled ones offered unchecked so you can consciously migrate a dormant list (which activates it — with a warning). Non-interactive / --yes runs migrate enabled lists only.\n\n- The threat-intel deny-list cap is now a Y/N decision point, not a pass-through warning — the 5,000-CIDR prioritisation is recorded as a truncation and gated like the per-policy 2,000-CIDR trim, with the message pointing at --threat-deny-rules matched_only / --threat-feeds for curation.\n\nRemoved\n\n- Dropped the --threat-feed (singular) egress alias added in 0.6.0 — use --threat-feeds (consistent with ingress).\n\nFull changelog: https://github.com/databrickslabs/databricks-network-policy-helper/blob/v0.7.0/CHANGELOG.md",
-    "category": "Application Development",
-    "tags": [
-      "databrickslabs/databricks-network-policy-helper"
-    ]
-  },
-  {
-    "id": "5ed5f7b2d51cc83f",
-    "source": "github_release",
-    "source_label": "GitHub · databrickslabs/databricks-network-policy-helper",
-    "title": "databrickslabs/databricks-network-policy-helper: v0.6.0",
-    "url": "https://github.com/databrickslabs/databricks-network-policy-helper/releases/tag/v0.6.0",
-    "published": "2026-10-26",
-    "first_seen": "2026-10-26",
-    "summary": "Expands the threat-intel feeds per security-team recommendations; feeds are now a selectable list on both sides with keyless defaults.\n\nAdded\n\n- C2IntelFeeds — validated C2 IPs (ingress c2intel) and domains (egress c2intel, keyless; VPN files excluded).\n\n- dan.me.uk Tor fallback for tor_exit when check.torproject.org is unreachable — rate-limit-guarded (≤1 fetch / 30 min, even under --refresh-feeds).\n\n- abuse.ch URLhaus (urlhaus) egress domain feed.\n\n- Selectable egress feeds: egress --threat-feeds (comma-separated c2intel/threatfox/urlhaus; --threat-feed alias) + guided checkbox.\n\n- Popularity/allowlist review (flag-only): --domain-allowlist (on by default) cross-checks block-candidates against Tranco + MISP warninglists and flags overlaps for review — never auto-unblocks (popular ≠ benign).\n\n- Opt-in abuse.ch Auth-Key: --abuse-ch-auth-key / DBX_NWP_ABUSE_CH_AUTH_KEY enables ThreatFox + URLhaus via their JSON APIs.\n\nFixed\n\n- ThreatFox egress feed was silently dead — abuse.ch retired its keyless bulk downloads (410 Gone), so --block-threat-domains had been blocking nothing. It now loads via the authenticated API, and the keyless default is c2intel.\n\nFull changelog: https://github.com/databrickslabs/databricks-network-policy-helper/blob/v0.6.0/CHANGELOG.md",
-    "category": "Application Development",
-    "tags": [
-      "databrickslabs/databricks-network-policy-helper"
-    ]
-  },
-  {
-    "id": "de5f4b8809011aa3",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "QuickBooks connector is available in Beta",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#quickbooks-connector-is-available-in-beta",
-    "published": "2026-10-26",
-    "first_seen": "2026-10-26",
-    "summary": "The managed QuickBooks connector is now available in Beta in Databricks Lakeflow Connect.\n\nUse the connector to ingest accounting data such as accounts, customers, vendors, items, invoices, bills, payments, and journal entries from QuickBooks Online into Databricks. The connector uses OAuth user authorization and supports incremental ingestion with delete capture.",
-    "category": "Data Engineering",
-    "tags": []
   }
 ]
