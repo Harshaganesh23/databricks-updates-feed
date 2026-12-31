@@ -1,5 +1,33 @@
 [
   {
+    "id": "4de4f77a3f7d1e78",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/ontobricks",
+    "title": "databrickslabs/ontobricks: marketplace-v0.11.0-rc2",
+    "url": "https://github.com/databrickslabs/ontobricks/releases/tag/marketplace-v0.11.0-rc2",
+    "published": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "summary": "OntoBricks v0.11.0-rc2 for Databricks Marketplace (source 5d2e891…",
+    "category": "Platform Overview",
+    "tags": [
+      "databrickslabs/ontobricks"
+    ]
+  },
+  {
+    "id": "837ba1a3b2097b93",
+    "source": "github_release",
+    "source_label": "GitHub · databrickslabs/ontobricks",
+    "title": "databrickslabs/ontobricks: marketplace-v0.11.0-rc1",
+    "url": "https://github.com/databrickslabs/ontobricks/releases/tag/marketplace-v0.11.0-rc1",
+    "published": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "summary": "OntoBricks v0.11.0-rc1 for Databricks Marketplace (source 160e24a…",
+    "category": "Platform Overview",
+    "tags": [
+      "databrickslabs/ontobricks"
+    ]
+  },
+  {
     "id": "f859d0c47fb03fcd",
     "source": "github_release",
     "source_label": "GitHub · databrickslabs/ontobricks",
@@ -12,6 +40,18 @@
     "tags": [
       "databrickslabs/ontobricks"
     ]
+  },
+  {
+    "id": "12906002b307f08b",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Pass task values up to 8 MB between Lakeflow Jobs tasks",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#pass-task-values-up-to-8-mb-between-lakeflow-jobs-tasks",
+    "published": "2026-12-30",
+    "first_seen": "2026-12-31",
+    "summary": "Task values in Lakeflow Jobs can now be up to 8 MB, up from 49,344 bytes, on Databricks Runtime 19 and above and on serverless environment version 6 and above.\n\nSee Use task values to pass information between tasks.",
+    "category": "Data Engineering",
+    "tags": []
   },
   {
     "id": "414d90c2b347239d",
@@ -264,6 +304,18 @@
     "first_seen": "2026-12-23",
     "summary": "The AI Functions Asynchronous API is now generally available and supports ai_decide. Use it to run batch workloads from external applications and orchestrators. For batch pipelines on Databricks, Databricks recommends AI Function tasks (Beta) in Lakeflow Jobs for ai_parse_document, ai_extract, and ai_classify. Tasks read from and write to Delta tables and handle batching for you.",
     "category": "Artificial Intelligence",
+    "tags": []
+  },
+  {
+    "id": "fc39b88a3409fa50",
+    "source": "release_notes",
+    "source_label": "Release Notes",
+    "title": "Monitor Genie Agents with the unified trace table (Beta)",
+    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#monitor-genie-agents-with-the-unified-trace-table-beta",
+    "published": "2026-12-22",
+    "first_seen": "2026-12-31",
+    "summary": "You can now view Genie Agent conversations in the Unity Gateway unified trace table and query prompts, responses, SQL, tool calls, errors, and latency by agent. This feature is in Beta. See Monitor Genie Agents with the unified trace table.",
+    "category": "Business Intelligence",
     "tags": []
   },
   {
@@ -7933,62 +7985,5 @@
     "summary": "ChatGPT, Codex, Claude, Claude Code, and Cursor can now connect to Databricks MCP servers, including the Genie One MCP server, using default OAuth client IDs. An account admin doesn't need to create an OAuth app. See Default OAuth client IDs.",
     "category": "Business Intelligence",
     "tags": []
-  },
-  {
-    "id": "40a31bfd3adf5599",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "AI Functions Unity Catalog permissions is now generally available",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#ai-functions-unity-catalog-permissions-is-now-generally-available",
-    "published": "2026-10-27",
-    "first_seen": "2026-10-27",
-    "summary": "AI Functions Unity Catalog permissions is now generally available. Metastore admins can use Unity Catalog permissions on the system.ai schema to control which task-specific AI Functions users in your organization can run. Contact your Databricks account team to enable this feature. See AI Functions Unity Catalog permissions.",
-    "category": "Governance",
-    "tags": []
-  },
-  {
-    "id": "7a2b5b2f758e7c8b",
-    "source": "databricks_blog",
-    "source_label": "Databricks Blog",
-    "title": "Vital Skills: Upskilling Genie Code with Healthcare and Life Sciences skills",
-    "url": "https://www.databricks.com/blog/vital-skills-upskilling-genie-code-healthcare-and-life-sciences-skills",
-    "published": "2026-10-27",
-    "first_seen": "2026-10-28",
-    "summary": "The blog highlights what Vital Skills, a skill library built by Databricks industry experts, can do for analytical and scientific development with Genie Code. We explain the development and evaluation process, highlight some specific skills, and show how customers can find and use these skills.",
-    "category": "AI Assistant",
-    "tags": [
-      "Industries",
-      "Solutions",
-      "News",
-      "Best Practices",
-      "Healthcare & Life Sciences",
-      "Solution Accelerators"
-    ]
-  },
-  {
-    "id": "f639718a3f1798ca",
-    "source": "release_notes",
-    "source_label": "Release Notes",
-    "title": "Unity Gateway Usage Dashboard v1.0",
-    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october#unity-gateway-usage-dashboard-v10",
-    "published": "2026-10-27",
-    "first_seen": "2026-10-28",
-    "summary": "The Unity Gateway Usage Dashboard v1.0 is now available. Explore coding-agent adoption, harness usage, and estimated session spend. The dashboard offers expanded model and user spend analysis and tag-based spend attribution.\n\nSee Usage dashboard.",
-    "category": "Business Intelligence",
-    "tags": []
-  },
-  {
-    "id": "429377dd50f788ab",
-    "source": "github_release",
-    "source_label": "GitHub · apache/spark",
-    "title": "apache/spark: v4.3.0",
-    "url": "https://github.com/apache/spark/releases/tag/v4.3.0",
-    "published": "2026-10-27",
-    "first_seen": "2026-10-30",
-    "summary": "Preparing Spark release v4.3.0-rc3",
-    "category": "Data Engineering",
-    "tags": [
-      "apache/spark"
-    ]
   }
 ]
